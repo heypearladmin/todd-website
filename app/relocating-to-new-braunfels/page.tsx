@@ -7,7 +7,7 @@ import { breadcrumbSchema, faqSchema, howToSchema, servicePageSchema } from "@/l
 export const metadata: Metadata = {
   title: "Relocating to New Braunfels, TX | Neighborhood Guide",
   description:
-    "Moving to New Braunfels? Best neighborhoods by lifestyle, real home prices, school zones, and what nobody tells you until after you've moved. Local expert, no pressure.",
+    "Moving to New Braunfels? Best neighborhoods by lifestyle, real home prices, and school zones — from a local expert, no pressure.",
   alternates: {
     canonical: `${site.websiteUrl}/relocating-to-new-braunfels`,
   },

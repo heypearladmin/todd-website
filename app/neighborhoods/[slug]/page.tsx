@@ -139,15 +139,24 @@ export default async function NeighborhoodPage({
             </span>
           </p>
           <p className="dek mt-8 max-w-2xl !text-paper/80">{n.dek}</p>
-          {blogSlug && (
-            <Link
-              href={`/blog/${blogSlug}`}
-              className="mt-8 inline-flex items-center gap-2.5 text-sm font-medium text-paper/85 transition-colors duration-300 ease-editorial hover:text-paper"
-            >
-              Read the full {n.title} neighborhood guide
-              <span aria-hidden>→</span>
+          <div className="mt-8 flex flex-wrap items-center gap-6">
+            <Link href={site.contactPath} className="btn-primary">
+              Talk to Todd about {n.title}
+              <span aria-hidden className="text-base">→</span>
             </Link>
-          )}
+            {blogSlug && (
+              <Link
+                href={`/blog/${blogSlug}`}
+                className="inline-flex items-center gap-2.5 text-sm font-medium text-paper/85 transition-colors duration-300 ease-editorial hover:text-paper"
+              >
+                Read the full {n.title} neighborhood guide
+                <span aria-hidden>→</span>
+              </Link>
+            )}
+          </div>
+          <p className="mt-6 text-sm font-medium text-paper/60">
+            Backed by 120+ five-star Google reviews from New Braunfels buyers and sellers.
+          </p>
         </div>
       </section>
 
@@ -418,6 +427,21 @@ export default async function NeighborhoodPage({
               <h2 className="display-lg mt-6 text-ink">Tour {n.title} with Todd.</h2>
               <p className="dek mt-6 max-w-[42rem]">
                 No script. No pressure. We walk the streets, talk through the trade offs, and you decide what fits. Most first tours are an hour and a coffee.
+              </p>
+              <p className="mt-6 text-sm text-ink/60">
+                Prefer to start with a conversation first?{" "}
+                <Link href="/new-braunfels-real-estate-agent" className="font-medium text-primary hover:text-copper">
+                  Meet your New Braunfels real estate agent
+                </Link>
+                {(n.slug === "canyon-lake" || n.slug === "riverchase" || n.slug === "veramendi") && (
+                  <>
+                    {" "}or{" "}
+                    <Link href="/buying-a-home-in-new-braunfels" className="font-medium text-primary hover:text-copper">
+                      see how buying in {n.title} works
+                    </Link>
+                    .
+                  </>
+                )}
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-5 lg:col-span-4 lg:justify-end">

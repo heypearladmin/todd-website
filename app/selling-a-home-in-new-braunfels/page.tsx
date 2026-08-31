@@ -5,7 +5,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbSchema, faqSchema, howToSchema, servicePageSchema } from "@/lib/seo/schemas";
 
 export const metadata: Metadata = {
-  title: { absolute: "Sell Your Home in New Braunfels — Todd Spencer" },
+  title: { absolute: "Sell Your Home in New Braunfels — Listing Agent Todd Spencer" },
   description:
     "Selling in New Braunfels? Todd Spencer brings local pricing expertise, professional marketing, and 120+ five-star reviews to every listing.",
   alternates: {

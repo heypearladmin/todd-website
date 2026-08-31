@@ -140,6 +140,19 @@ export function HomeHero() {
                 {heroContent.secondaryCta.label}
               </Link>
             </motion.div>
+
+            <motion.p
+              variants={fade}
+              transition={t}
+              className="mt-6 text-sm text-paper/75"
+              style={{ textShadow: "0 1px 12px rgba(15, 22, 38, 0.4)" }}
+            >
+              Buying or selling?{" "}
+              <Link href="/new-braunfels-real-estate-agent" className="font-medium text-paper underline underline-offset-2 hover:text-paper/80">
+                Meet your New Braunfels real estate agent
+              </Link>
+              .
+            </motion.p>
           </motion.div>
         </div>
 

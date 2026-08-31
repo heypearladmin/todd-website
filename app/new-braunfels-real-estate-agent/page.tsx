@@ -173,6 +173,23 @@ export default function NewBraunfelsRealEstateAgentPage() {
           </div>
         </section>
 
+        {/* proof */}
+        <section className="section-wrap border-t border-ink/[0.07] py-14 md:py-16">
+          <div className="grid grid-cols-2 gap-8 sm:grid-cols-4">
+            {[
+              { label: "Years in market", value: "15+" },
+              { label: "Closings (rolling)", value: "180+" },
+              { label: "Median days on market", value: "22" },
+              { label: "Five star reviews", value: "120+" },
+            ].map((stat) => (
+              <div key={stat.label}>
+                <p className="display-lg text-ink">{stat.value}</p>
+                <p className="mt-1 text-[0.8125rem] font-medium tracking-wide text-ink/55">{stat.label}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
         {/* intro + why local */}
         <section className="section-wrap py-20 md:py-28">
           <div className="grid gap-x-16 gap-y-12 lg:grid-cols-12">
@@ -229,6 +246,34 @@ export default function NewBraunfelsRealEstateAgentPage() {
                 <h3 className="display-sm text-ink">{s.title}</h3>
                 <p className="mt-4 text-[0.9375rem] leading-[1.72] text-ink/65">{s.description}</p>
               </div>
+            ))}
+          </div>
+        </section>
+
+        {/* neighborhoods */}
+        <section className="section-wrap border-t border-ink/[0.07] py-20 md:py-28">
+          <div className="flex items-center gap-3">
+            <span className="tick" aria-hidden />
+            <p className="eyebrow">Where Todd works</p>
+          </div>
+          <h2 className="display-lg mt-6 text-ink">See homes by neighborhood.</h2>
+          <p className="mt-4 max-w-2xl text-[1.0625rem] leading-[1.78] text-ink/75">
+            Todd works across New Braunfels and Comal County, with particular depth in these
+            neighborhoods.
+          </p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            {[
+              { label: "Canyon Lake", href: "/neighborhoods/canyon-lake" },
+              { label: "River Chase", href: "/neighborhoods/riverchase" },
+              { label: "Veramendi", href: "/neighborhoods/veramendi" },
+            ].map((n) => (
+              <Link
+                key={n.href}
+                href={n.href}
+                className="rounded-full border border-ink/[0.12] bg-paper px-5 py-2.5 text-sm font-medium text-ink transition-colors duration-300 ease-editorial hover:border-primary hover:text-primary"
+              >
+                {n.label}
+              </Link>
             ))}
           </div>
         </section>

@@ -39,6 +39,8 @@ export const neighborhoods: Neighborhood[] = [
     dek: "Limestone bones, hall glow, and front porches that have heard every chorus. Historic, walkable, and rarely quiet on a weekend.",
     vibe: "Historic and lively",
     href: "/neighborhoods/gruene",
+    seoTitle: "Gruene New Braunfels — Historic Homes from $350K, River Access",
+    seoDescription: "Gruene is New Braunfels's historic river district — homes from the $350s, Guadalupe River access, walkable Main Street, and Comal ISD schools. See what buyers should know before making an offer.",
     imageSrc: "/images/neighborhood-gruene-historic-limestone.webp",
     imageAlt:
       "Historic Gruene main street at golden hour with limestone facades and warm bulb lighting.",
@@ -120,6 +122,8 @@ export const neighborhoods: Neighborhood[] = [
     dek: "Plaza weekends, the river a block away, and a Main Street that has quietly leveled up. Restaurants, coffee, and slow Saturdays.",
     vibe: "Walkable and waking up",
     href: "/neighborhoods/downtown-new-braunfels",
+    seoTitle: "Downtown New Braunfels Homes — Walkable Living from the $300Ks",
+    seoDescription: "Downtown New Braunfels offers walkable, historic living from the $300Ks — Main Plaza, Landa Park, Comal River access, and a growing food scene. See what buyers should know before making an offer.",
     imageSrc: "/images/neighborhood-downtown-new-braunfels-plaza.webp",
     imageAlt:
       "Downtown New Braunfels plaza at soft hour with historic architecture and gentle foot traffic.",
@@ -203,6 +207,8 @@ export const neighborhoods: Neighborhood[] = [
     dek: "Dawn pinks on reservoir glass, hill country quiet, and morning views that feel borrowed from a travel annual.",
     vibe: "Lakefront calm",
     href: "/neighborhoods/canyon-lake",
+    seoTitle: "Canyon Lake Homes for Sale — Waterfront from $350K, Inland from $250K",
+    seoDescription: "Canyon Lake real estate ranges from $250K inland Hill Country homes to $1M+ waterfront estates on the 8,240-acre reservoir. See what local buyers should know before making an offer.",
     imageSrc: "/images/neighborhood-canyon-lake-shoreline.webp",
     imageAlt:
       "Aerial dawn photograph of Canyon Lake with folded Hill Country ridges and soft pink water.",
@@ -285,6 +291,8 @@ export const neighborhoods: Neighborhood[] = [
     dek: "Canopy drives, stone walls, and the kind of cul de sacs where kids still bike at dusk.",
     vibe: "Family scale luxury",
     href: "/neighborhoods/vintage-oaks",
+    seoTitle: "Vintage Oaks New Braunfels — Custom Homes from $500K, Comal ISD",
+    seoDescription: "Vintage Oaks is a master-planned Hill Country community with 1-10 acre custom lots from the low $500Ks, resort amenities, and Comal ISD schools. See what buyers should know before making an offer.",
     imageSrc: "/images/neighborhood-vintage-oaks-canopy.webp",
     imageAlt:
       "Canopy drive in Vintage Oaks with mature live oaks arching over a quiet residential lane.",
@@ -455,6 +463,8 @@ export const neighborhoods: Neighborhood[] = [
     dek: "Limestone bluffs, slow river bends, and the kind of evenings where porch light, cicada song, and a slow Hill Country breeze all arrive at once. Quiet acreage minutes from town — upscale, easygoing, and built for the long stay.",
     vibe: "Hill Country river homes",
     href: "/neighborhoods/riverchase",
+    seoTitle: "River Chase New Braunfels — Custom Homes on Acreage from $500K",
+    seoDescription: "River Chase offers custom Hill Country homes on 1-5 acre lots from $500K, with Guadalupe River access and Comal ISD schools. See what buyers should know before making an offer.",
     imageSrc: "/images/insight-real-estate-trends.webp",
     imageAlt:
       "Aerial editorial photograph of a Hill Country residential neighborhood near New Braunfels with rolling oak canopy and soft late afternoon light.",

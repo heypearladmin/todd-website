@@ -1087,7 +1087,7 @@ export const journalPosts: JournalPost[] = [
           },
           {
             heading: "Rural and Acreage Properties",
-            body: "For buyers with multiple large dogs, working dogs, or animals that need significant outdoor space, the acreage properties outside the city limits offer the most freedom. Properties on one to five acres in the New Braunfels corridor are available in the $400K to $700K range depending on improvements and location. No HOA means no breed restrictions and no limits on number of animals. The trade-offs are well infrastructure (versus city water), distance from amenities, and the responsibility of maintaining property that animals can roam. For the right buyer, it is the clear answer.",
+            body: "For buyers with multiple large dogs, working dogs, or animals that need significant outdoor space, the acreage properties outside the city limits offer the most freedom. Properties on one to five acres in the New Braunfels corridor are available in the $400K to $700K range depending on improvements and location. No HOA means no breed restrictions and no limits on number of animals. The trade-offs are well infrastructure (versus city water), distance from amenities, and the responsibility of maintaining property that animals can roam. For the right buyer, it is the clear answer — [talk to a New Braunfels real estate agent](/new-braunfels-real-estate-agent) who can flag HOA pet policies before you write an offer.",
           },
         ],
       },
@@ -3292,7 +3292,7 @@ export const journalPosts: JournalPost[] = [
           },
           {
             heading: "When Veramendi May Not Be the Best Fit",
-            body: "Buyers who prioritize proximity to downtown New Braunfels, the Comal River, or Gruene Historic District may find Veramendi's location a bit removed from those touchstones — it's a short drive, but it doesn't feel walkable to the historic core. Buyers who are sensitive to HOA restrictions, or who want land, privacy, and acreage, will likely be better served by other pockets of Comal County. And buyers who need to commute daily to downtown San Antonio or Austin should model the drive honestly before committing — traffic on IH-35 is real, and it matters more on a five-day-per-week basis than the map distance suggests.",
+            body: "Buyers who prioritize proximity to downtown New Braunfels, the Comal River, or Gruene Historic District may find Veramendi's location a bit removed from those touchstones — it's a short drive, but it doesn't feel walkable to the historic core. Buyers who are sensitive to HOA restrictions, or who want land, privacy, and acreage, will likely be better served by other pockets of Comal County. And buyers who need to commute daily to downtown San Antonio or Austin should model the drive honestly before committing — traffic on IH-35 is real, and it matters more on a five-day-per-week basis than the map distance suggests. Either way, [see how buying in New Braunfels works](/buying-a-home-in-new-braunfels) with a local agent before you tour.",
           },
         ],
       },
@@ -3685,7 +3685,7 @@ export const journalPosts: JournalPost[] = [
       {
         eyebrow: "LOCAL EXPERTISE",
         heading: "Why Working with a New Braunfels Agent Matters for First-Timers",
-        body: "Real estate is hyper-local, and this is especially true in a market as varied as Comal County. New Braunfels has distinct pockets — the historic Gruene area, fast-growing master-planned communities along FM 306, established riverside neighborhoods, and newer subdivisions with MUD overlays — each with different pricing dynamics, tax implications, and resale considerations. A first-time buyer deserves an agent who can explain all of it without jargon and without pressure.",
+        body: "Real estate is hyper-local, and this is especially true in a market as varied as Comal County. New Braunfels has distinct pockets — the historic Gruene area, fast-growing master-planned communities along FM 306, established riverside neighborhoods, and newer subdivisions with MUD overlays — each with different pricing dynamics, tax implications, and resale considerations. A first-time buyer deserves an agent who can explain all of it without jargon and without pressure. Ready to start? [See how buying a home in New Braunfels works](/buying-a-home-in-new-braunfels) with Todd, step by step.",
         bulletPoints: [
           "Todd Spencer lives in New Braunfels and works exclusively in the Comal County market — he is not a part-time agent pulling occasional deals across multiple metros.",
           "He walks first-time buyers through every disclosure, every contract clause, and every negotiation point in plain language — no glossing over the fine print.",
@@ -3942,7 +3942,7 @@ export const journalPosts: JournalPost[] = [
       {
         eyebrow: "PROS AND CONS",
         heading: "The Honest Trade-Off: What HOA Living Actually Means in New Braunfels",
-        body: "HOAs are genuinely polarizing, and for good reason — they represent a real trade-off between individual property autonomy and collective community standards. In New Braunfels, where so many communities are HOA-governed, buyers rarely get to opt out entirely if they want a newer home. Understanding the real upsides and the genuine drawbacks helps buyers make a clear-eyed decision.",
+        body: "HOAs are genuinely polarizing, and for good reason — they represent a real trade-off between individual property autonomy and collective community standards. In New Braunfels, where so many communities are HOA-governed, buyers rarely get to opt out entirely if they want a newer home. Understanding the real upsides and the genuine drawbacks helps buyers make a clear-eyed decision. A [New Braunfels buyer's agent](/buying-a-home-in-new-braunfels) can pull the CC&Rs and financials for any HOA community before you write an offer.",
         bulletPoints: [
           "PRO: Maintained common areas and entry monuments protect curb appeal and property values community-wide",
           "PRO: Amenities like pools, trails, and river access that individual homeowners couldn't afford alone",
@@ -4455,7 +4455,7 @@ export const journalPosts: JournalPost[] = [
       {
         eyebrow: "WORKING WITH TODD",
         heading: "How a Local Agent Makes the Difference on Waterfront Deals",
-        body: "Waterfront transactions require a different level of local knowledge than a standard suburban home purchase. Todd Spencer has spent years in the New Braunfels and Canyon Lake markets and understands the specific due diligence steps, the vendor relationships — elevation certificate companies, flood insurance specialists, dock inspection contacts — and the negotiation dynamics that come with water-adjacent properties. He knows which streets on the Comal flood routinely and which are rarely affected. He knows which Canyon Lake subdivisions have shallow water issues in dry years and which maintain deep-water access even at low lake levels. That local specificity is the difference between a waterfront purchase that performs as expected and one that surfaces expensive surprises after closing. Buyers who work with an agent unfamiliar with these markets often find out what they didn't know the hard way.",
+        body: "Waterfront transactions require a different level of local knowledge than a standard suburban home purchase. Todd Spencer has spent years in the New Braunfels and Canyon Lake markets and understands the specific due diligence steps, the vendor relationships — elevation certificate companies, flood insurance specialists, dock inspection contacts — and the negotiation dynamics that come with water-adjacent properties. He knows which streets on the Comal flood routinely and which are rarely affected. He knows which Canyon Lake subdivisions have shallow water issues in dry years and which maintain deep-water access even at low lake levels. That local specificity is the difference between a waterfront purchase that performs as expected and one that surfaces expensive surprises after closing. Buyers who work with an agent unfamiliar with these markets often find out what they didn't know the hard way. If you already own near the water and are curious what that flood-zone status means for resale, you can [see current New Braunfels home values](/new-braunfels-home-valuation) with a free, no-pressure CMA.",
       },
     ],
     faqs: [
@@ -4716,7 +4716,7 @@ export const journalPosts: JournalPost[] = [
           },
           {
             heading: "Being Emotionally Attached to the Price",
-            body: "The market does not care what a seller paid for the home, what they spent on renovations, or what they need to net to pay off the mortgage. Price is determined by what comparable buyers are willing to pay today. Sellers who price from emotion rather than data extend their days on market, chase the market down through price reductions, and ultimately net less than they would have with correct pricing from the start. The best agents will deliver honest pricing advice even when it's not what the seller wants to hear.",
+            body: "The market does not care what a seller paid for the home, what they spent on renovations, or what they need to net to pay off the mortgage. Price is determined by what comparable buyers are willing to pay today. Sellers who price from emotion rather than data extend their days on market, chase the market down through price reductions, and ultimately net less than they would have with correct pricing from the start. The best agents will deliver honest pricing advice even when it's not what the seller wants to hear. Start with a [free, no-pressure home valuation](/new-braunfels-home-valuation) to see where your home actually stands.",
           },
         ],
       },

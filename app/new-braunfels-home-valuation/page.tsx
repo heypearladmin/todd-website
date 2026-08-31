@@ -8,7 +8,7 @@ import { ValuationForm } from "@/components/ValuationForm";
 export const metadata: Metadata = {
   title: { absolute: "What's My New Braunfels Home Worth? Free CMA by Todd Spencer" },
   description:
-    "Find out what your New Braunfels home is worth right now — free CMA grounded in Comal County data, not Zillow estimates. No pressure. Call (512) 665-3747.",
+    "Find out what your New Braunfels home is worth right now — a free CMA grounded in real Comal County data, not a Zillow guess. No pressure, no obligation.",
   alternates: {
     canonical: `${site.websiteUrl}/new-braunfels-home-valuation`,
   },
@@ -90,6 +90,11 @@ const process = [
 ];
 
 const faqs = [
+  {
+    question: "What is my home worth in New Braunfels?",
+    answer:
+      "Your home's value depends on recent closed sales of genuinely comparable homes in your specific neighborhood, current inventory levels, and the features buyers in that area are actively paying a premium for right now — not a citywide average. Todd prepares a free comparative market analysis (CMA) using real, local data rather than an automated estimate, so the number you get reflects what your home would actually sell for in today's New Braunfels market. Request a valuation below and Todd will follow up personally.",
+  },
   {
     question: "How accurate is Zillow's Zestimate for homes in New Braunfels?",
     answer:
@@ -179,6 +184,9 @@ export default function NewBraunfelsHomeValuationPage() {
                 {site.phone}
               </a>
             </div>
+            <p className="mt-6 text-sm font-medium text-ink/55">
+              Backed by 120+ five-star Google reviews from New Braunfels buyers and sellers.
+            </p>
           </div>
         </section>
 
