@@ -331,6 +331,56 @@ export function howToSchema(opts: {
   } as const;
 }
 
+export function singleFamilyResidenceListingSchema(opts: {
+  streetAddress: string;
+  city: string;
+  state: string;
+  zip: string;
+  description: string;
+  urlPath: string;
+  imageUrls: string[];
+  price: number;
+  bedrooms: number;
+  bathrooms: number;
+  livingAreaSqFt: number;
+  lotSizeAcres: number;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "SingleFamilyResidence",
+    name: `${opts.streetAddress}, ${opts.city}, ${opts.state} ${opts.zip}`,
+    description: opts.description,
+    url: `${BASE}${opts.urlPath}`,
+    image: opts.imageUrls.map((url) => (url.startsWith("http") ? url : `${BASE}${url}`)),
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: opts.streetAddress,
+      addressLocality: opts.city,
+      addressRegion: opts.state,
+      postalCode: opts.zip,
+      addressCountry: "US",
+    },
+    numberOfRooms: opts.bedrooms,
+    numberOfBathroomsTotal: opts.bathrooms,
+    floorSize: {
+      "@type": "QuantitativeValue",
+      value: opts.livingAreaSqFt,
+      unitCode: "FTK",
+    },
+    lotSize: {
+      "@type": "QuantitativeValue",
+      value: opts.lotSizeAcres,
+      unitCode: "ACR",
+    },
+    offers: {
+      "@type": "Offer",
+      price: opts.price,
+      priceCurrency: "USD",
+      availability: "https://schema.org/InStock",
+    },
+  } as const;
+}
+
 export function servicePageSchema(opts: {
   name: string;
   description: string;

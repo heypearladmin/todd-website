@@ -1,6 +1,9 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import Image from "next/image";
+import Link from "next/link";
+import { listings } from "@/lib/content/listings";
 
 declare global {
   interface Window {
@@ -12,6 +15,54 @@ const WIDGET_SCRIPT_ID = "idxwidgetsrc-169131";
 const WIDGET_ELEMENT_ID = "idx-listings-showcase-169131";
 const WIDGET_SRC = "https://todd.homesforeveryday.com/idx/widgets/169131";
 const IDX_DOMAIN = "todd.homesforeveryday.com";
+
+/**
+ * TEMPORARY: the IDX Broker widget below is currently broken (see internal
+ * notes). While true, this renders a manually-built listings grid instead —
+ * currently just 130 Water Park Rd, added one listing at a time as each is
+ * manually rebuilt. Flip back to false to restore the live IDX widget
+ * exactly as it was; none of the widget code below has been removed.
+ */
+const IDX_TEMPORARILY_DISABLED = true;
+
+const currencyFormatter = new Intl.NumberFormat("en-US", {
+  style: "currency",
+  currency: "USD",
+  maximumFractionDigits: 0,
+});
+
+function ManualListingsGrid() {
+  return (
+    <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+      {listings.map((listing) => (
+        <Link
+          key={listing.slug}
+          href={`/listings/${listing.slug}`}
+          className="card-surface group block"
+        >
+          <div className="relative aspect-[4/3] w-full overflow-hidden">
+            <Image
+              src={listing.heroImage.src}
+              alt={listing.heroImage.alt}
+              fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="object-cover transition-transform duration-cinema ease-cinema group-hover:scale-[1.04]"
+            />
+          </div>
+          <div className="p-6">
+            <p className="display-sm text-ink">{currencyFormatter.format(listing.price)}</p>
+            <p className="mt-2 text-[0.9375rem] text-ink/65">
+              {listing.streetAddress}, {listing.city}, {listing.state}
+            </p>
+            <p className="mt-3 text-[0.8125rem] font-medium tracking-wide text-ink/50">
+              {listing.bedrooms} bed · {listing.bathrooms} bath · {listing.lotSizeAcres} acres
+            </p>
+          </div>
+        </Link>
+      ))}
+    </div>
+  );
+}
 
 /**
  * Renders Todd's official IDX Broker Listings Showcase widget (id 169131).
@@ -27,6 +78,8 @@ export function FeaturedListings() {
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    if (IDX_TEMPORARILY_DISABLED) return;
+
     const container = containerRef.current;
     if (!container) return;
 
@@ -67,6 +120,10 @@ export function FeaturedListings() {
       document.getElementById(WIDGET_ELEMENT_ID)?.remove();
     };
   }, []);
+
+  if (IDX_TEMPORARILY_DISABLED) {
+    return <ManualListingsGrid />;
+  }
 
   return <div ref={containerRef} className="min-h-[420px] w-full" />;
 }

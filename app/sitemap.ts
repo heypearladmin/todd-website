@@ -6,6 +6,7 @@ import {
   findJournalPost,
 } from "@/lib/home-content";
 import { getAllFaqSlugs } from "@/lib/blog-utils";
+import { getAllListingSlugs } from "@/lib/content/listings";
 
 const BASE = site.websiteUrl;
 
@@ -129,5 +130,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticPages, ...neighborhoodPages, ...blogPages, ...faqPages];
+  const listingPages: MetadataRoute.Sitemap = getAllListingSlugs().map((slug) => ({
+    url: `${BASE}/listings/${slug}`,
+    lastModified: now,
+    changeFrequency: "weekly",
+    priority: 0.85,
+  }));
+
+  return [...staticPages, ...neighborhoodPages, ...blogPages, ...faqPages, ...listingPages];
 }
