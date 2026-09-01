@@ -83,6 +83,7 @@ export default async function ListingPage({
     { label: "Bathrooms", value: String(listing.bathrooms) },
     { label: "Living area", value: `${numberFormatter.format(listing.livingAreaSqFt)} sq ft` },
     { label: "Lot size", value: `${listing.lotSizeAcres} acres` },
+    ...(listing.yearBuilt ? [{ label: "Year built", value: String(listing.yearBuilt) }] : []),
     { label: "MLS #", value: listing.mlsNumber },
   ];
 
@@ -179,7 +180,7 @@ export default async function ListingPage({
                 <p className="eyebrow">About this property</p>
               </div>
               <h2 className="display-lg mt-6 text-ink">
-                24 acres of Hill Country, minutes from town.
+                {listing.descriptionHeadline}
               </h2>
             </div>
             <div className="lg:col-span-6 lg:col-start-7 space-y-5">
@@ -241,6 +242,41 @@ export default async function ListingPage({
           </div>
         </section>
 
+        {/* community amenities */}
+        {listing.communityAmenities && (
+          <section className="section-wrap border-t border-ink/[0.07] py-20 md:py-28">
+            <div className="flex items-center gap-3">
+              <span className="tick" aria-hidden />
+              <p className="eyebrow">The community</p>
+            </div>
+            <h2 className="display-lg mt-6 text-ink">
+              Life in {listing.communityAmenities.communityName}.
+            </h2>
+            <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {listing.communityAmenities.images.map((image) => (
+                <div key={image.src} className="card-surface relative aspect-[4/3] overflow-hidden">
+                  <Image
+                    src={image.src}
+                    alt={image.alt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover"
+                  />
+                </div>
+              ))}
+            </div>
+            {listing.communityAmenities.neighborhoodPath && (
+              <Link
+                href={listing.communityAmenities.neighborhoodPath}
+                className="mt-8 inline-flex items-center gap-2.5 text-sm font-medium text-primary transition-colors duration-300 ease-editorial hover:text-copper"
+              >
+                Read the full {listing.communityAmenities.communityName} neighborhood guide
+                <span aria-hidden>→</span>
+              </Link>
+            )}
+          </section>
+        )}
+
         {/* details */}
         <section className="section-wrap border-t border-ink/[0.07] py-20 md:py-28">
           <div className="flex items-center gap-3">
@@ -256,6 +292,20 @@ export default async function ListingPage({
               </div>
             ))}
           </dl>
+          {listing.floorPlanImage && (
+            <div className="mt-10 max-w-xl">
+              <p className="mb-3 text-[0.8125rem] font-medium tracking-wide text-ink/55">Floor plan</p>
+              <div className="card-surface overflow-hidden">
+                <Image
+                  src={listing.floorPlanImage.src}
+                  alt={listing.floorPlanImage.alt}
+                  width={1200}
+                  height={900}
+                  className="h-auto w-full"
+                />
+              </div>
+            </div>
+          )}
           {listing.detailsPending.length > 0 && (
             <p className="mt-8 max-w-2xl text-[0.875rem] leading-[1.7] text-ink/50">
               Additional details — {listing.detailsPending.join(", ").toLowerCase()} — are not yet

@@ -15,9 +15,25 @@ export type Listing = {
   bathrooms: number;
   livingAreaSqFt: number;
   lotSizeAcres: number;
+  yearBuilt?: number;
   mlsNumber: string;
   heroImage: ListingImage;
   gallery: ListingImage[];
+  /** Optional floor plan graphic, shown in the Property Details section. */
+  floorPlanImage?: ListingImage;
+  /**
+   * Optional community-level amenity photos (clubhouse, pool, entrance,
+   * etc.) for listings inside an established master-planned community.
+   * Kept separate from `gallery` since these depict the community, not the
+   * specific property.
+   */
+  communityAmenities?: {
+    communityName: string;
+    neighborhoodPath?: string;
+    images: ListingImage[];
+  };
+  /** Short headline for the "About this property" section H2. */
+  descriptionHeadline: string;
   description: string[];
   features: string[];
   /**
@@ -28,6 +44,7 @@ export type Listing = {
 };
 
 const IMAGE_DIR = "/images/listings";
+const IMAGE_DIR_2 = "/images/listings2";
 
 /**
  * The MLS/IDX photo sequence for 130 Water Park Rd is not grouped by room —
@@ -103,6 +120,66 @@ const waterParkGallery: ListingImage[] = WATER_PARK_FILENAMES.map((file, i) => (
   alt: bandAlt(i + 1),
 }));
 
+/**
+ * 1930 Rothschild's photo gallery, ordered by the numeric sequence code
+ * embedded in each filename (the two naming conventions in this folder —
+ * "HD_<timestamp>_<seq>_..." and "Rothschild_<seq>.webp" — both carry the
+ * same underlying 3-digit MLS sequence number at the end).
+ * Alt text is specific for images actually reviewed; the rest use an
+ * accurate-but-general "exterior"/"interior" label based on their position
+ * in a standard MLS gallery (exterior → interior → exterior/grounds).
+ */
+function rothschildAlt(seq: number): string {
+  if (seq === 1) return "Twilight front exterior of the home at 1930 Rothschild, New Braunfels, TX";
+  if (seq === 3) return "Street view of 1930 Rothschild on its cul-de-sac lot in Vintage Oaks, New Braunfels, TX";
+  if (seq <= 6) return "Exterior view of the home at 1930 Rothschild, New Braunfels, TX";
+  if (seq === 7) return "Covered front entry with wrought-iron double doors at 1930 Rothschild, New Braunfels, TX";
+  if (seq === 12) return "Living room with exposed wood beams and a limestone fireplace at 1930 Rothschild, New Braunfels, TX";
+  if (seq === 33) return "Bathroom at 1930 Rothschild, New Braunfels, TX";
+  if (seq <= 38) return "Interior view of the home at 1930 Rothschild, New Braunfels, TX";
+  if (seq === 48) return "Aerial view of the home and lot at 1930 Rothschild, New Braunfels, TX";
+  return "Exterior view of the home at 1930 Rothschild, New Braunfels, TX";
+}
+
+const ROTHSCHILD_FILES: Array<{ file: string; seq: number }> = [
+  { file: "HD_1776366671144_02_1930_Rothschild_001_2.webp", seq: 1 },
+  { file: "Rothschild_003.webp", seq: 3 },
+  { file: "HD_1776366676797_06_1930_Rothschild_005.webp", seq: 5 },
+  { file: "HD_1776366678528_08_1930_Rothschild_007.webp", seq: 7 },
+  { file: "HD_1776366820522_09_1930_Rothschild_008.webp", seq: 8 },
+  { file: "HD_1776366821669_10_1930_Rothschild_009.webp", seq: 9 },
+  { file: "HD_1776366822703_13_1930_Rothschild_012.webp", seq: 12 },
+  { file: "Rothschild_015.webp", seq: 15 },
+  { file: "HD_1776366862238_17_1930_Rothschild_016.webp", seq: 16 },
+  { file: "HD_1776366863449_18_1930_Rothschild_017.webp", seq: 17 },
+  { file: "HD_1776366906017_23_1930_Rothschild_022.webp", seq: 22 },
+  { file: "HD_1776366944501_24_1930_Rothschild_023.webp", seq: 23 },
+  { file: "HD_1776366945044_25_1930_Rothschild_024.webp", seq: 24 },
+  { file: "HD_1776366945567_26_1930_Rothschild_025.webp", seq: 25 },
+  { file: "Rothschild_026.webp", seq: 26 },
+  { file: "HD_1776366908493_31_1930_Rothschild_030.webp", seq: 30 },
+  { file: "HD_1776366907241_33_1930_Rothschild_032.webp", seq: 32 },
+  { file: "HD_1776366907789_34_1930_Rothschild_033.webp", seq: 33 },
+  { file: "Rothschild_035.webp", seq: 35 },
+  { file: "Rothschild_037.webp", seq: 37 },
+  { file: "Rothschild_038.webp", seq: 38 },
+  { file: "HD_1776367069522_44_1930_Rothschild_043.webp", seq: 43 },
+  { file: "Rothschild_048.webp", seq: 48 },
+];
+
+const rothschildGallery: ListingImage[] = ROTHSCHILD_FILES.map(({ file, seq }) => ({
+  src: `${IMAGE_DIR_2}/${file}`,
+  alt: rothschildAlt(seq),
+}));
+
+const rothschildAmenityImages: ListingImage[] = [
+  { file: "Rothschild_Amenities_Vintage_Oaks_entrance.webp", alt: "Vintage Oaks community entrance in New Braunfels, TX" },
+  { file: "Rothschild_Amenities.webp", alt: "Vintage Oaks community clubhouse and pool amenities in New Braunfels, TX" },
+  { file: "Rothschild_Amenities_Lazy_River.webp", alt: "Lazy river amenity at Vintage Oaks in New Braunfels, TX" },
+  { file: "Rothschild_Amenities_Tennis_court.webp", alt: "Tennis courts at Vintage Oaks in New Braunfels, TX" },
+  { file: "Rothschild_Amenities_Playground.webp", alt: "Playground at Vintage Oaks in New Braunfels, TX" },
+].map(({ file, alt }) => ({ src: `${IMAGE_DIR_2}/${file}`, alt }));
+
 export const listings: Listing[] = [
   {
     slug: "130-water-park-rd-wimberley-tx",
@@ -119,6 +196,7 @@ export const listings: Listing[] = [
     mlsNumber: "1950638",
     heroImage: waterParkGallery[5], // front exterior, image 6
     gallery: waterParkGallery,
+    descriptionHeadline: "24 acres of Hill Country, minutes from town.",
     description: [
       "Set back at the end of a long, tree-lined driveway on just over 24 acres, this Hill Country estate pairs serious acreage with a stone-and-timber home built for both everyday living and entertaining. Mature oaks and pecans shade the grounds, and a network of trails winds through the wooded pasture behind the house.",
       "Inside, a vaulted great room centers on a floor-to-ceiling stone fireplace, opening to a chef's kitchen with a center island, granite counters, and stainless appliances. A formal double-door entry, hardwood and stone flooring throughout the main living areas, and a primary suite with a private bath round out a layout built for a full-time residence or a Hill Country retreat.",
@@ -144,6 +222,46 @@ export const listings: Listing[] = [
       "Property tax figures",
       "Full agent remarks from the MLS listing",
     ],
+  },
+  {
+    slug: "1930-rothschild-new-braunfels-tx",
+    status: "Active",
+    streetAddress: "1930 Rothschild",
+    city: "New Braunfels",
+    state: "TX",
+    zip: "78132",
+    price: 784000,
+    bedrooms: 3,
+    bathrooms: 3,
+    livingAreaSqFt: 2700,
+    lotSizeAcres: 1.09,
+    yearBuilt: 2018,
+    mlsNumber: "1959292",
+    heroImage: rothschildGallery[0], // twilight front exterior
+    gallery: rothschildGallery,
+    floorPlanImage: { src: "/images/listings2/Floor_Plan_without_Dim.webp", alt: "Floor plan of 1930 Rothschild, New Braunfels, TX (approximate, for marketing purposes only)" },
+    communityAmenities: {
+      communityName: "Vintage Oaks",
+      neighborhoodPath: "/neighborhoods/vintage-oaks",
+      images: rothschildAmenityImages,
+    },
+    descriptionHeadline: "Single-story living on a wooded acre in Vintage Oaks.",
+    description: [
+      "Hill Country living in Vintage Oaks. Set on 1.09 acres beneath mature oak trees, this custom single-story residence combines generous space, architectural detail, and a distinctive Texas Hill Country setting. Positioned on a cul-de-sac, the property offers more than an acre of land within the Vintage Oaks community.",
+      "Inside, exposed wood beams and a floor-to-ceiling limestone fireplace create a striking focal point in the open living area. The thoughtfully designed kitchen connects with the living and dining spaces, creating a functional layout for everyday living and entertaining. The floor plan includes three bedrooms, three baths, and a dedicated office, providing flexibility while maintaining the convenience of single-story living. The primary suite offers generous space, while the additional bedrooms provide options for guest accommodations, hobbies, or other uses.",
+      "Outside, mature oak trees and the surrounding Hill Country landscape create multiple opportunities for outdoor living and enjoyment. The three-car garage adds additional versatility, with the third bay cooled and currently configured as a workshop suitable for woodworking, hobbies, projects, or year-round workspace.",
+    ],
+    features: [
+      "1.09 acres on a cul-de-sac lot beneath mature oak trees",
+      "Single-story custom floor plan with 3 bedrooms, 3 baths, and a dedicated office",
+      "Exposed wood beam ceilings in the open living area",
+      "Floor-to-ceiling limestone fireplace",
+      "Kitchen open to the living and dining spaces",
+      "Primary suite with generous separate living space",
+      "Three-car garage with a cooled third bay configured as a workshop",
+      "Located within the Vintage Oaks master-planned community",
+    ],
+    detailsPending: ["School district", "HOA fee amount", "Property tax figures"],
   },
 ];
 
