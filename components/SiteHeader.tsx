@@ -34,6 +34,7 @@ const viewAllLinks = {
 } as const;
 
 const links = [
+  { href: "/listings", label: "Listings" },
   { href: "/explore", label: "Explore" },
   { href: site.blogPath, label: "Blog" },
   { href: site.aboutPath, label: "About" },
@@ -269,12 +270,6 @@ export function SiteHeader() {
           >
             {site.phone}
           </a>
-          <Link
-            href={site.contactPath}
-            className="btn-primary hidden whitespace-nowrap !px-5 !py-2.5 sm:inline-flex"
-          >
-            Book a call
-          </Link>
           <button
             type="button"
             onClick={() => setMenuOpen((s) => !s)}
