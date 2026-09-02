@@ -180,6 +180,58 @@ const rothschildAmenityImages: ListingImage[] = [
   { file: "Rothschild_Amenities_Playground.webp", alt: "Playground at Vintage Oaks in New Braunfels, TX" },
 ].map(({ file, alt }) => ({ src: `${IMAGE_DIR_2}/${file}`, alt }));
 
+/**
+ * 3034 Agar Park's photo gallery, ordered by the numeric sequence code
+ * embedded in each filename. Alt text is specific for images actually
+ * reviewed; the rest use an accurate-but-general label based on their
+ * position in a standard MLS gallery (exterior → interior → exterior/yard).
+ */
+function agarParkAlt(seq: number): string {
+  if (seq === 1) return "Front exterior of the home at 3034 Agar Park, Bulverde, TX";
+  if (seq <= 4) return "Exterior view of the home at 3034 Agar Park, Bulverde, TX";
+  if (seq === 5) return "Entry hallway at 3034 Agar Park, Bulverde, TX";
+  if (seq === 7) return "Bedroom at 3034 Agar Park, Bulverde, TX";
+  if (seq === 9) return "Home office at 3034 Agar Park, Bulverde, TX";
+  if (seq === 11) return "Living room and open kitchen at 3034 Agar Park, Bulverde, TX";
+  if (seq <= 24) return "Interior view of the home at 3034 Agar Park, Bulverde, TX";
+  if (seq === 30) return "Backyard and covered patio at 3034 Agar Park, Bulverde, TX";
+  return "Exterior view of the home at 3034 Agar Park, Bulverde, TX";
+}
+
+const AGAR_PARK_FILES: Array<{ file: string; seq: number }> = [
+  { file: "HD_1775231568331_01_3034_Agar_Pk_001.webp", seq: 1 },
+  { file: "HD_1775231567630_03_3034_Agar_Pk_002.webp", seq: 2 },
+  { file: "HD_1775231566906_05_3034_Agar_Pk_004.webp", seq: 4 },
+  { file: "HD_1775231566578_06_3034_Agar_Pk_005.webp", seq: 5 },
+  { file: "HD_1775231566238_07_3034_Agar_Pk_006.webp", seq: 6 },
+  { file: "HD_1775231565857_08_3034_Agar_Pk_007.webp", seq: 7 },
+  { file: "HD_1775231565528_09_3034_Agar_Pk_008.webp", seq: 8 },
+  { file: "HD_1775231565188_10_3034_Agar_Pk_009.webp", seq: 9 },
+  { file: "HD_1775231564797_11_3034_Agar_Pk_010.webp", seq: 10 },
+  { file: "HD_1775231564470_12_11.webp", seq: 11 },
+  { file: "HD_1775231564131_13_3034_Agar_Pk_012.webp", seq: 12 },
+  { file: "HD_1775231563738_14_13.webp", seq: 13 },
+  { file: "HD_1775231563079_16_3034_Agar_Pk_015.webp", seq: 15 },
+  { file: "HD_1775231562694_17_3034_Agar_Pk_016.webp", seq: 16 },
+  { file: "HD_1775231562359_18_3034_Agar_Pk_017.webp", seq: 17 },
+  { file: "HD_1775231562033_19_3034_Agar_Pk_018.webp", seq: 18 },
+  { file: "HD_1775231561319_21_3034_Agar_Pk_020.webp", seq: 20 },
+  { file: "HD_1775231560983_22_3034_Agar_Pk_021.webp", seq: 21 },
+  { file: "HD_1775231560268_24_3034_Agar_Pk_023.webp", seq: 23 },
+  { file: "HD_1775231559935_25_3034_Agar_Pk_024.webp", seq: 24 },
+  { file: "HD_1775231559231_27_3034_Agar_Pk_026.webp", seq: 26 },
+  { file: "HD_1775231558888_28_3034_Agar_Pk_027.webp", seq: 27 },
+  { file: "HD_1775231558513_29_3034_Agar_Pk_028.webp", seq: 28 },
+  { file: "HD_1775231557010_31_3034_Agar_Pk_030.webp", seq: 30 },
+];
+
+const IMAGE_DIR_3 = "/images/listings3";
+
+const agarParkGallery: ListingImage[] = AGAR_PARK_FILES.map(({ file, seq }) => ({
+  src: `${IMAGE_DIR_3}/${file}`,
+  alt: agarParkAlt(seq),
+}));
+
 export const listings: Listing[] = [
   {
     slug: "130-water-park-rd-wimberley-tx",
@@ -260,6 +312,41 @@ export const listings: Listing[] = [
       "Primary suite with generous separate living space",
       "Three-car garage with a cooled third bay configured as a workshop",
       "Located within the Vintage Oaks master-planned community",
+    ],
+    detailsPending: ["School district", "HOA fee amount", "Property tax figures"],
+  },
+  {
+    slug: "3034-agar-park-bulverde-tx",
+    status: "Active",
+    streetAddress: "3034 Agar Park",
+    city: "Bulverde",
+    state: "TX",
+    zip: "78163",
+    price: 549000,
+    bedrooms: 4,
+    bathrooms: 3,
+    livingAreaSqFt: 2551,
+    lotSizeAcres: 0.183,
+    yearBuilt: 2024,
+    mlsNumber: "1955294",
+    heroImage: agarParkGallery[0], // front exterior
+    gallery: agarParkGallery,
+    floorPlanImage: { src: "/images/listings3/HD_1775231633842_02_Floor_Plan_without_Dim.webp", alt: "Floor plan of 3034 Agar Park, Bulverde, TX (approximate, for marketing purposes only)" },
+    descriptionHeadline: "A nearly new home in Ventana, without the construction wait.",
+    description: [
+      "3034 Agar Park is a 2024-built home for sale in the Ventana community offering 4 bedrooms, 3 baths, 2,551 square feet, modern finishes, and the convenience of a completed home without the construction wait. The bright, open-concept floor plan connects the living room, kitchen, and dining areas, creating a functional layout for everyday living and entertaining.",
+      "The flexible design also provides options for a home office, guest room, hobby space, or additional living area. The primary suite offers generous space, while the additional bedrooms and bathrooms provide flexibility throughout the home. Buyers looking for a newer home can enjoy contemporary finishes and a nearly new property without waiting for a new construction timeline.",
+      "Outside, the covered patio and private backyard extend the living space for outdoor dining, entertaining, or relaxing. Located in Ventana, this home offers access to community amenities including pools, fitness facilities, parks, trails, and gathering spaces in a Texas Hill Country setting.",
+    ],
+    features: [
+      "Built in 2024 — nearly new with no construction timeline",
+      "Open-concept living room, kitchen, and dining areas",
+      "Primary suite with generous separate living space",
+      "Dedicated home office / flex room",
+      "Covered patio and private backyard",
+      "Attached 2-car garage",
+      "Located within the Ventana master-planned community",
+      "Community access to pools, fitness facilities, parks, and trails",
     ],
     detailsPending: ["School district", "HOA fee amount", "Property tax figures"],
   },
