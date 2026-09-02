@@ -5,6 +5,19 @@ import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { neighborhoods } from "@/lib/home-content";
+import { exploreTiles } from "@/lib/content/explore";
+
+// River Chase leads the nav's neighborhood list; the rest keep their
+// existing order. Scoped to nav display only — the underlying `neighborhoods`
+// array (used on /neighborhoods, related-neighborhood pairing, etc.) is
+// untouched.
+const navNeighborhoods = [...neighborhoods].sort((a, b) =>
+  a.slug === "riverchase" ? -1 : b.slug === "riverchase" ? 1 : 0
+);
+
+// The Explore tiles minus "neighborhood-guides", which just points back to
+// /neighborhoods — redundant next to the neighborhoods list it now sits beside.
+const exploreLinks = exploreTiles.filter((t) => t.category !== "neighborhood-guides");
 
 const buyingLinks = [
   { href: "/buying-a-home-in-new-braunfels", label: "Buying a Home" },
@@ -35,7 +48,6 @@ const viewAllLinks = {
 
 const links = [
   { href: "/listings", label: "Listings" },
-  { href: "/explore", label: "Explore" },
   { href: site.blogPath, label: "Blog" },
   { href: site.aboutPath, label: "About" },
   { href: site.contactPath, label: "Contact" },
@@ -182,33 +194,64 @@ function NeighborhoodsDropdown() {
         </svg>
       </button>
       <div
-        className={`absolute left-1/2 top-full z-10 mt-3 w-[24rem] -translate-x-1/2 overflow-hidden rounded-2xl border border-ink/[0.08] bg-paper shadow-surface transition-[opacity,transform] duration-cinema ease-cinema ${
+        className={`absolute left-1/2 top-full z-10 mt-3 w-[34rem] -translate-x-1/2 overflow-hidden rounded-2xl border border-ink/[0.08] bg-paper shadow-surface transition-[opacity,transform] duration-cinema ease-cinema ${
           open ? "translate-y-0 opacity-100" : "pointer-events-none -translate-y-1 opacity-0"
         }`}
       >
-        <div className="py-5">
-          <p className="px-6 pb-3 text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-ink/40">
-            Featured Neighborhoods
-          </p>
-          <div className="grid grid-cols-2 gap-x-2 px-3">
-            {neighborhoods.map((n) => (
+        <div className="grid grid-cols-2 divide-x divide-ink/[0.07]">
+          <div className="py-5">
+            <p className="px-6 pb-3 text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-ink/40">
+              Featured Neighborhoods
+            </p>
+            <div className="px-3">
+              {navNeighborhoods.map((n) => (
+                <Link
+                  key={n.href}
+                  href={n.href}
+                  onClick={() => setOpen(false)}
+                  className={`block rounded-lg px-3 py-2 text-[0.8125rem] tracking-wide transition-colors duration-cinema ease-cinema hover:bg-paper-deep hover:text-primary ${
+                    n.slug === "riverchase" ? "font-semibold text-primary" : "font-medium text-ink/75"
+                  }`}
+                >
+                  {n.title}
+                  {n.slug === "riverchase" && (
+                    <span className="ml-2 text-[0.65rem] font-semibold uppercase tracking-[0.15em] text-copper">
+                      Featured
+                    </span>
+                  )}
+                </Link>
+              ))}
+            </div>
+            <div className="mt-2 border-t border-ink/[0.07] px-6 pt-3">
               <Link
-                key={n.href}
-                href={n.href}
+                href={viewAllNeighborhoods.href}
                 onClick={() => setOpen(false)}
-                className="block rounded-lg px-3 py-2 text-[0.8125rem] font-medium tracking-wide text-ink/75 transition-colors duration-cinema ease-cinema hover:bg-paper-deep hover:text-primary"
+                className="block text-[0.75rem] font-semibold tracking-wide text-primary transition-colors duration-cinema ease-cinema hover:text-copper"
               >
-                {n.title}
+                {viewAllNeighborhoods.label} →
+              </Link>
+            </div>
+          </div>
+          <div className="py-5">
+            <p className="px-6 pb-3 text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-ink/40">
+              Explore New Braunfels
+            </p>
+            {exploreLinks.map((t) => (
+              <Link
+                key={t.href}
+                href={t.href}
+                onClick={() => setOpen(false)}
+                className="block px-6 py-2 text-[0.8125rem] font-medium tracking-wide text-ink/75 transition-colors duration-cinema ease-cinema hover:bg-paper-deep hover:text-primary"
+              >
+                {t.category.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())}
               </Link>
             ))}
-          </div>
-          <div className="mt-2 border-t border-ink/[0.07] px-6 pt-3">
             <Link
-              href={viewAllNeighborhoods.href}
+              href="/explore"
               onClick={() => setOpen(false)}
-              className="block text-[0.75rem] font-semibold tracking-wide text-primary transition-colors duration-cinema ease-cinema hover:text-copper"
+              className="mt-2 block px-6 py-2 text-[0.75rem] font-semibold tracking-wide text-primary transition-colors duration-cinema ease-cinema hover:text-copper"
             >
-              {viewAllNeighborhoods.label} →
+              View All Explore Guides →
             </Link>
           </div>
         </div>
@@ -264,12 +307,6 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <a
-            href={site.phoneHref}
-            className="hidden whitespace-nowrap text-[0.78rem] font-medium tracking-wide text-ink/70 transition-colors duration-cinema ease-cinema hover:text-primary xl:inline"
-          >
-            {site.phone}
-          </a>
           <button
             type="button"
             onClick={() => setMenuOpen((s) => !s)}
@@ -337,14 +374,21 @@ export function SiteHeader() {
           <p className="mt-3 px-4 text-[0.7rem] font-medium uppercase tracking-[0.22em] text-ink/40">
             Neighborhoods
           </p>
-          {neighborhoods.map((n) => (
+          {navNeighborhoods.map((n) => (
             <Link
               key={n.href}
               href={n.href}
               onClick={() => setMenuOpen(false)}
-              className="block rounded-2xl px-4 py-2.5 text-[0.9rem] font-medium text-ink/80 transition-colors duration-cinema ease-cinema hover:bg-paper-deep hover:text-primary"
+              className={`block rounded-2xl px-4 py-2.5 text-[0.9rem] transition-colors duration-cinema ease-cinema hover:bg-paper-deep hover:text-primary ${
+                n.slug === "riverchase" ? "font-semibold text-primary" : "font-medium text-ink/80"
+              }`}
             >
               {n.title}
+              {n.slug === "riverchase" && (
+                <span className="ml-2 text-[0.65rem] font-semibold uppercase tracking-[0.15em] text-copper">
+                  Featured
+                </span>
+              )}
             </Link>
           ))}
           <Link
@@ -353,6 +397,27 @@ export function SiteHeader() {
             className="block rounded-2xl px-4 py-2.5 text-[0.85rem] font-semibold text-primary transition-colors duration-cinema ease-cinema hover:text-copper"
           >
             {viewAllNeighborhoods.label} →
+          </Link>
+
+          <p className="mt-3 px-4 text-[0.7rem] font-medium uppercase tracking-[0.22em] text-ink/40">
+            Explore New Braunfels
+          </p>
+          {exploreLinks.map((t) => (
+            <Link
+              key={t.href}
+              href={t.href}
+              onClick={() => setMenuOpen(false)}
+              className="block rounded-2xl px-4 py-2.5 text-[0.9rem] font-medium text-ink/80 transition-colors duration-cinema ease-cinema hover:bg-paper-deep hover:text-primary"
+            >
+              {t.category.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())}
+            </Link>
+          ))}
+          <Link
+            href="/explore"
+            onClick={() => setMenuOpen(false)}
+            className="block rounded-2xl px-4 py-2.5 text-[0.85rem] font-semibold text-primary transition-colors duration-cinema ease-cinema hover:text-copper"
+          >
+            View All Explore Guides →
           </Link>
 
           {links.map((l) => (
