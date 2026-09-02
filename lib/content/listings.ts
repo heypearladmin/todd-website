@@ -5,7 +5,7 @@ export type ListingImage = {
 
 export type Listing = {
   slug: string;
-  status: "Active" | "Pending" | "Sold" | "Coming Soon";
+  status: "Active" | "Price Change" | "Pending" | "Sold" | "Coming Soon";
   streetAddress: string;
   city: string;
   state: string;
@@ -232,6 +232,55 @@ const agarParkGallery: ListingImage[] = AGAR_PARK_FILES.map(({ file, seq }) => (
   alt: agarParkAlt(seq),
 }));
 
+/**
+ * 509 Roadrunner Ave's photo gallery, ordered by the numeric sequence code
+ * embedded in each filename. Alt text is specific for images actually
+ * reviewed; the rest use an accurate-but-general label based on their
+ * position in a standard MLS gallery (exterior → interior → exterior/yard).
+ */
+function roadrunnerAlt(seq: number): string {
+  if (seq === 1) return "Front exterior of the home at 509 Roadrunner Ave, New Braunfels, TX";
+  if (seq <= 5) return "Exterior view of the home at 509 Roadrunner Ave, New Braunfels, TX";
+  if (seq === 6) return "Dining area with an arched window at 509 Roadrunner Ave, New Braunfels, TX";
+  if (seq === 11) return "Kitchen with a view to the living room fireplace at 509 Roadrunner Ave, New Braunfels, TX";
+  if (seq <= 33) return "Interior view of the home at 509 Roadrunner Ave, New Braunfels, TX";
+  if (seq === 37) return "Fenced backyard and covered patio at 509 Roadrunner Ave, New Braunfels, TX";
+  return "Exterior view of the home at 509 Roadrunner Ave, New Braunfels, TX";
+}
+
+const ROADRUNNER_FILES: Array<{ file: string; seq: number }> = [
+  { file: "HD_1786735410414_001_001_curb360_real_estate_photography_535.webp", seq: 1 },
+  { file: "HD_1786735411900_002_002_curb360_real_estate_photography_796.webp", seq: 2 },
+  { file: "HD_1786735413468_004_004_curb360_real_estate_photography_190.webp", seq: 4 },
+  { file: "HD_1786735414017_005_005_curb360_real_estate_photography_508.webp", seq: 5 },
+  { file: "HD_1786735414568_006_006_curb360_real_estate_photography_424.webp", seq: 6 },
+  { file: "HD_1786735415504_008_008_curb360_real_estate_photography_445.webp", seq: 8 },
+  { file: "HD_1786735418923_009_009_curb360_real_estate_photography_413.webp", seq: 9 },
+  { file: "HD_1786735419651_010_010_curb360_real_estate_photography_399.webp", seq: 10 },
+  { file: "HD_1786735420245_011_011_curb360_real_estate_photography_492.webp", seq: 11 },
+  { file: "HD_1786735420810_012_012_curb360_real_estate_photography_87.webp", seq: 12 },
+  { file: "HD_1786735421293_013_013_curb360_real_estate_photography_441.webp", seq: 13 },
+  { file: "HD_1786735422305_015_015_curb360_real_estate_photography_171.webp", seq: 15 },
+  { file: "HD_1786735424308_018_018_curb360_real_estate_photography_265.webp", seq: 18 },
+  { file: "HD_1786735426402_022_022_curb360_real_estate_photography_997.webp", seq: 22 },
+  { file: "HD_1786735427414_023_023_curb360_real_estate_photography_932.webp", seq: 23 },
+  { file: "HD_1786735429215_026_026_curb360_real_estate_photography_216.webp", seq: 26 },
+  { file: "HD_1786735430226_028_028_curb360_real_estate_photography_369.webp", seq: 28 },
+  { file: "HD_1786735430698_029_029_curb360_real_estate_photography_864.webp", seq: 29 },
+  { file: "HD_1786735431749_031_031_curb360_real_estate_photography_393.webp", seq: 31 },
+  { file: "HD_1786735433234_034_034_curb360_real_estate_photography_665.webp", seq: 34 },
+  { file: "HD_1786735433810_035_035_curb360_real_estate_photography_497.webp", seq: 35 },
+  { file: "HD_1786735434381_036_036_curb360_real_estate_photography_508.webp", seq: 36 },
+  { file: "HD_1786735434943_037_037_curb360_real_estate_photography_246.webp", seq: 37 },
+];
+
+const IMAGE_DIR_4 = "/images/listings4";
+
+const roadrunnerGallery: ListingImage[] = ROADRUNNER_FILES.map(({ file, seq }) => ({
+  src: `${IMAGE_DIR_4}/${file}`,
+  alt: roadrunnerAlt(seq),
+}));
+
 export const listings: Listing[] = [
   {
     slug: "130-water-park-rd-wimberley-tx",
@@ -347,6 +396,41 @@ export const listings: Listing[] = [
       "Attached 2-car garage",
       "Located within the Ventana master-planned community",
       "Community access to pools, fitness facilities, parks, and trails",
+    ],
+    detailsPending: ["School district", "HOA fee amount", "Property tax figures"],
+  },
+  {
+    slug: "509-roadrunner-ave-new-braunfels-tx",
+    status: "Price Change",
+    streetAddress: "509 Roadrunner Ave",
+    city: "New Braunfels",
+    state: "TX",
+    zip: "78130",
+    price: 299000,
+    bedrooms: 4,
+    bathrooms: 3.5,
+    livingAreaSqFt: 2550,
+    lotSizeAcres: 0.184,
+    yearBuilt: 2007,
+    mlsNumber: "2008755",
+    heroImage: roadrunnerGallery[0], // front exterior
+    gallery: roadrunnerGallery,
+    descriptionHeadline: "Space, updates, and New Braunfels convenience.",
+    description: [
+      "509 Roadrunner Ave offers approximately 2,550 square feet with 4 bedrooms, 3.5 baths, multiple living areas, a dedicated study, and flexible bonus space for a home office, hobbies, or additional living. The classic brick exterior, mature trees, and attached garage create a welcoming first impression.",
+      "Inside, vaulted ceilings, a fireplace with tile surround, built-in features, ceiling fans, and updated flooring add character and function throughout the home. The kitchen features granite countertops, stainless steel appliances, tile flooring, and built-in appliances including an electric range, microwave, dishwasher, and range hood. An arched window brings natural light into the adjoining dining area.",
+      "Major improvements already completed include foundation work with a transferable lifetime warranty, a newer shingle roof, a brand-new water heater, and flooring updates throughout much of the home. Outside, enjoy a fenced backyard with mature landscaping, a storage shed, manicured lawn, and covered patio.",
+      "Located in New Braunfels, the property offers convenient access to shopping, dining, everyday services, and major roadways. Fischer Park, the city's 62-acre park with more than two miles of trails, fishing ponds, playgrounds, a spray ground, and a nature education center, is also nearby. New Braunfels sits along the I-35 corridor between San Antonio and Austin, offering access to both metro areas, with drive times varying by destination and traffic.",
+    ],
+    features: [
+      "4 bedrooms, 3.5 baths, plus a dedicated study",
+      "Vaulted ceilings and a fireplace with tile surround",
+      "Kitchen with granite countertops and stainless steel appliances",
+      "Arched window bringing natural light into the dining area",
+      "Foundation work completed with a transferable lifetime warranty",
+      "Newer shingle roof and brand-new water heater",
+      "Fenced backyard with mature landscaping, storage shed, and covered patio",
+      "Near Fischer Park (62 acres, trails, fishing ponds, playgrounds)",
     ],
     detailsPending: ["School district", "HOA fee amount", "Property tax figures"],
   },

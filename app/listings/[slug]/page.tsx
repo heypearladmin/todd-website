@@ -76,7 +76,10 @@ export default async function ListingPage({
   ];
 
   const details = [
-    { label: "Status", value: listing.status === "Active" ? "For sale" : listing.status },
+    {
+      label: "Status",
+      value: listing.status === "Active" || listing.status === "Price Change" ? "For sale" : listing.status,
+    },
     { label: "Price", value: currencyFormatter.format(listing.price) },
     { label: "Price per sq ft", value: `≈ ${currencyFormatter.format(pricePerSqFt)}` },
     { label: "Bedrooms", value: String(listing.bedrooms) },
