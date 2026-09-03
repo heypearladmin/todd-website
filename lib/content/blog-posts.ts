@@ -73,6 +73,203 @@ export type JournalPost = {
 
 export const journalPosts: JournalPost[] = [
   {
+    slug: "selling-inherited-house-new-braunfels",
+    eyebrow: "SELLER GUIDE",
+    title: "Selling an Inherited House in New Braunfels, TX: A Step-by-Step Guide",
+    dek: "What to do first, how Texas probate actually works, and how to sell an inherited home in New Braunfels without the process turning into a family fight.",
+    imageSrc: "/images/website-blog-selling-inherited-house.webp",
+    imageAlt: "A quiet New Braunfels Hill Country home exterior in soft late-afternoon light, evoking a family property being considered for sale, no people visible.",
+    category: "Seller Guide",
+    publishDate: "September 5, 2026",
+    isNew: true,
+    intro: "Inheriting a house in New Braunfels rarely comes with a manual. There's the property itself, the paperwork nobody explained in advance, and — more often than not — other family members who each have an opinion about what happens next. This guide walks through what actually needs to happen, in order: confirming you have the legal authority to sell, understanding whether the estate needs to go through Texas probate, handling the tax questions honestly, and getting the property sold without the process becoming harder than it needs to be. This is general information, not legal or tax advice — for anything specific to your situation, a probate attorney or CPA licensed in Texas should have the final word.",
+    sections: [
+      {
+        eyebrow: "FIRST STEPS",
+        heading: "Do You Need to Go Through Probate to Sell?",
+        body: "In most cases, yes — a house cannot be legally sold until the estate has gone through some form of the Texas probate process, because the county clerk's records still show the deceased owner on title, and a title company will not insure a sale until that's resolved. The specific process depends on how the deceased owner's affairs were set up, and Texas actually offers a few paths that are faster and less expensive than the full probate process many people picture.",
+        subsections: [
+          {
+            heading: "If There's a Will: Independent Administration or Muniment of Title",
+            body: "Texas is one of the more efficient states for probate, largely because of independent administration — a process where the court appoints an executor who can then handle the estate, including selling real property, without needing a judge's sign-off on every individual decision. If the deceased left a valid will naming an executor and the will authorizes independent administration (most well-drafted Texas wills do), this is usually the path. In cases where the estate has no unpaid debts and the will simply needs to be entered into the record to establish who inherited the property, Texas also allows a streamlined process called muniment of title — often the fastest and least expensive option when it applies, since it typically doesn't require appointing an executor or opening a full administration at all.",
+          },
+          {
+            heading: "If There's No Will: Heirship and Administration",
+            body: "Without a will, Texas intestacy law determines who inherits the property, and the estate typically needs a court proceeding to formally establish those heirs — either a determination of heirship, dependent administration, or (for smaller, simpler estates that qualify) a small estate affidavit. These paths generally take longer and cost more than independent administration with a will, largely because more heirs typically need to be identified, notified, and in agreement. If this is your situation, an initial consultation with a probate attorney early — before listing anything — will save real time later, since a title company will not close a sale until the estate's legal status is resolved.",
+          },
+        ],
+      },
+      {
+        eyebrow: "THE PROCESS",
+        heading: "Step by Step: What Selling an Inherited Home in New Braunfels Actually Looks Like",
+        body: "Once the legal groundwork is underway, the actual sale of an inherited New Braunfels home follows a fairly predictable sequence. Here's the order that tends to save the most time and avoid the most rework.",
+        bulletPoints: [
+          "Confirm who has legal authority to sell — typically the court-appointed executor or administrator, or all heirs jointly if the property passed by heirship without a formal administration",
+          "Get a realistic property valuation before making any decisions about repairs, pricing, or timeline — see [what your home is actually worth](/new-braunfels-home-valuation) rather than guessing from the county appraisal district's number, which is frequently outdated",
+          "Walk the property with a local agent to decide whether repairs make sense or an as-is sale is the better path — see [Repair or Sell As-Is?](/blog/repair-or-sell-as-is-new-braunfels) for that decision framework",
+          "Clear out and secure the property — inherited homes often sit vacant during probate, and insurance, utilities, and basic upkeep (lawn care, pest control, a working AC in the Texas summer) need to continue the entire time",
+          "Confirm the title is clear of liens tied to the deceased owner — outstanding mortgages, tax liens, or judgment liens all need to be identified before a title company will insure the sale",
+          "List, market, and negotiate the sale the same way as any other listing, once the legal and title questions are resolved",
+          "Close — proceeds are distributed according to the will's terms, the heirship determination, or the agreement among heirs",
+        ],
+      },
+      {
+        eyebrow: "MONEY MATTERS",
+        heading: "Tax Considerations for Heirs Selling in Texas",
+        body: "The tax questions around an inherited property tend to worry people more than they should, mostly because the rules are genuinely more favorable to heirs than most people assume. That said, this is general education, not a substitute for advice from a CPA who can look at your specific numbers.",
+        subsections: [
+          {
+            heading: "The Stepped-Up Basis: Why Most Heirs Owe Little or No Capital Gains Tax",
+            body: "When you inherit property, the IRS generally resets your \"cost basis\" — the number used to calculate taxable gain — to the property's fair market value on the date of death, not what the original owner paid for it decades ago. This is called a stepped-up basis, and it's the single most important tax concept for heirs to understand. In practice, it means that if the home was worth $350,000 when the owner passed and you sell it a year later for $360,000, your taxable gain is roughly $10,000 — not $360,000 minus whatever the original owner paid in 1985. This is a general federal tax rule; confirming the exact basis and any adjustments applies to your situation is a conversation for a CPA, not a blog post.",
+          },
+          {
+            heading: "No Texas State Income or Capital Gains Tax",
+            body: "Texas has no state income tax, which means no state-level capital gains tax on the sale either — any tax exposure on an inherited home sale is a federal question only. That's a meaningful advantage compared to heirs selling inherited property in many other states.",
+          },
+          {
+            heading: "Property Tax Reassessment and the Loss of a Homestead Exemption",
+            body: "If the deceased owner had a homestead exemption on the property, that exemption typically ends once the property changes ownership, and Comal or Guadalupe County's appraisal district may reassess the property closer to current market value going forward. This usually doesn't affect heirs selling the home fairly quickly, but it matters if the plan is to hold the property for a while before selling — the property tax bill can increase meaningfully once the exemption is gone.",
+          },
+        ],
+      },
+      {
+        eyebrow: "FAMILY DYNAMICS",
+        heading: "Multiple Heirs, One House: How to Handle Disagreements",
+        body: "It's common for a property to pass to two, three, or more siblings or children jointly, and it's just as common for them to not immediately agree on what to do with it. One heir wants to sell quickly; another wants to fix it up first; a third isn't sure they want to sell at all. A few things help move this forward without it turning into a standoff. First, get an independent, third-party valuation early — a professional opinion of value takes the emotion out of the starting number and gives everyone the same set of facts to work from. Second, put the agreement in writing, even informally, covering who handles which tasks, how repair costs get split if any are agreed on, and how proceeds get divided. Third, if one heir wants to buy out the others rather than selling to a third party, that's a legitimate path too — it just requires an independent valuation and, usually, a title company or attorney to handle the transfer cleanly. When heirs genuinely can't agree and one wants to force a sale, Texas law does allow for a partition action through the courts, but that route is slower and more expensive than reaching an agreement directly — worth treating as a last resort, not a first move.",
+      },
+      {
+        eyebrow: "CONDITION AND TIMELINE",
+        heading: "Should You Fix It Up or Sell As-Is?",
+        body: "Inherited homes are disproportionately likely to need work — deferred maintenance tends to accumulate in the years before an owner passes, especially if the home belonged to an aging parent who wasn't keeping up with repairs the way they once did. That makes the repair-versus-as-is decision even more relevant here than for a typical seller. The short version: some fixes reliably pay for themselves in a higher sale price and faster offers, and others don't — the answer depends on the specific home, not a blanket rule. The full breakdown of which repairs are worth making and which aren't is covered in [Repair or Sell As-Is in New Braunfels?](/blog/repair-or-sell-as-is-new-braunfels), and it's worth reading before committing time or money to any pre-listing work on an inherited property specifically, since heirs often don't have the same appetite (or shared funding) for renovation that an owner-occupant would.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Get an Accurate Value Before You Decide Anything",
+        body: "Every decision in this process — whether to fix the home up, how to split proceeds fairly among heirs, whether a buyout makes sense, what a reasonable list price is — depends on knowing what the property is actually worth today, not what it was worth when it was purchased or what the county's tax-assessed value says. That number is the starting point for everything else. Todd Spencer works with families through this exact situation regularly and can walk the property, explain what similar homes have sold for, and lay out the options in plain terms — no pressure to list before you're ready, and no assumption that selling is even the right call until you've seen the real numbers.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I have to go through probate to sell an inherited house in Texas?",
+        answer: "In almost all cases, yes — a title company will not insure a sale until the estate's legal status is resolved and clear title can be established. The specific process depends on whether there's a valid will: independent administration or muniment of title are typically faster and less expensive options when a will exists and names an executor. Without a will, Texas intestacy law requires a court proceeding to formally establish the heirs before a sale can close. An initial consultation with a probate attorney is the right first step if you're unsure which process applies.",
+      },
+      {
+        question: "Do I pay capital gains tax on an inherited house in Texas?",
+        answer: "Often little or none, because of a federal rule called stepped-up basis — your taxable gain is generally calculated from the property's value on the date of death, not what the original owner paid for it. If you sell close to that value, taxable gain is usually small. Texas also has no state income or capital gains tax, so any tax exposure is a federal question only. Confirm your specific numbers with a CPA before assuming any outcome.",
+      },
+      {
+        question: "What if my siblings and I don't agree on selling?",
+        answer: "Start with an independent, third-party valuation so everyone is working from the same facts rather than differing assumptions about what the home is worth. Put any agreement about tasks, costs, and proceeds in writing, even informally. If one heir wants to keep the property, a buyout based on an independent valuation is a common solution. If heirs genuinely cannot reach agreement, Texas law allows a partition action through the courts, but that's a slower, more expensive last resort — worth avoiding if a direct agreement is possible.",
+      },
+      {
+        question: "Can I sell an inherited house as-is in New Braunfels?",
+        answer: "Yes. As-is sales are common for inherited property, particularly when the home needs work that heirs don't want to fund or manage from out of town. Whether as-is is actually the better financial choice compared to making targeted repairs first depends on the specific home and market conditions — see Repair or Sell As-Is in New Braunfels for that breakdown.",
+      },
+      {
+        question: "How long does probate take in Texas?",
+        answer: "Muniment of title, when it applies, can sometimes be completed in a matter of weeks. Independent administration with a will typically takes a few months from filing to the executor having full authority to sell, though estates with complications (creditor claims, disputes among heirs, out-of-state property) take longer. Estates without a will generally take longer still, since the court must first formally determine the heirs. A probate attorney can give a realistic timeline once they've reviewed the specific estate.",
+      },
+    ],
+  },
+  {
+    slug: "seller-closing-costs-new-braunfels",
+    eyebrow: "SELLER GUIDE",
+    title: "Seller Closing Costs in New Braunfels: What You'll Actually Net When You Sell",
+    dek: "A full breakdown of what New Braunfels sellers actually pay at closing — commission, title insurance, prorated taxes, HOA fees — and a real worked example of net proceeds.",
+    imageSrc: "/images/website-blog-seller-closing-costs.webp",
+    imageAlt: "Close-up of a closing table with a pen resting on signed real estate documents and a small house key, warm natural light, no faces visible.",
+    category: "Seller Guide",
+    publishDate: "September 1, 2026",
+    isNew: true,
+    intro: "Most sellers know their home's list price down to the dollar. Far fewer know what they'll actually walk away with — and that number, not the sale price, is the one that matters for planning your next move. This guide breaks down every cost a typical New Braunfels seller pays at closing, walks through a real worked example so the math is concrete instead of abstract, and covers the New Braunfels-specific line items — like HOA resale certificates in master-planned communities — that generic national guides tend to skip. If you're figuring out the buyer's side of the table instead, see [Closing Costs in Texas: What Buyers Pay](/blog/closing-costs-new-braunfels-texas).",
+    sections: [
+      {
+        eyebrow: "THE BIG PICTURE",
+        heading: "What \"Closing Costs\" Actually Means for a Seller",
+        body: "Buyer and seller closing costs are almost entirely different line items, which is why a buyer's closing cost estimate is useless for figuring out what a seller nets. A buyer's costs are mostly loan-related — origination fees, appraisal, lender's title policy. A seller's costs are mostly transaction-related — real estate commission, the owner's title insurance policy, and prorated obligations like property taxes and HOA dues that need to be settled as of the closing date. In Texas specifically, custom (not law) generally has the seller paying for the owner's title insurance policy, which protects the buyer's ownership interest — this is one of the largest seller line items and it's worth understanding before you see it on a closing statement for the first time.",
+        subsections: [
+          {
+            heading: "Commission Is Usually the Biggest Line Item, by Far",
+            body: "Real estate commission is typically the single largest cost a seller pays, and — especially since 2024's industry-wide changes to how commissions are presented — it's fully negotiable between a seller and their listing agent, split however the seller and their agent agree between the listing side and the side representing the buyer. There's no fixed or legally required percentage. What matters more than the number itself is understanding what that commission is paying for: pricing strategy, professional photography and marketing, negotiation on your behalf, and management of the transaction through closing — all of which directly affect your net number, not just the sale price.",
+          },
+          {
+            heading: "Owner's Title Insurance: Customary, Not Legally Required, But Expect It",
+            body: "In Texas, it's standard practice — not a legal requirement — for the seller to pay for the buyer's owner's title insurance policy, which protects the buyer against title defects, liens, or ownership disputes that surface after closing. Texas title insurance premiums are set by the state (promulgated rates), so the cost isn't something you shop around for the way you would other closing costs — it's based on the sale price according to a fixed state schedule, which at least makes it predictable.",
+          },
+        ],
+      },
+      {
+        eyebrow: "THE FULL LIST",
+        heading: "Every Cost a New Braunfels Seller Typically Pays",
+        body: "Beyond commission and title insurance, a handful of smaller line items round out a typical New Braunfels closing statement. Not every seller pays every item on this list — it depends on the specific transaction — but this covers what shows up most often.",
+        bulletPoints: [
+          "Real estate commission — negotiated between seller and listing agent, typically the largest single cost",
+          "Owner's title insurance policy — customary for the seller to pay in Texas, priced on the state's promulgated rate schedule",
+          "Title company or attorney escrow/closing fee — usually split between buyer and seller by local custom, though this is also negotiable",
+          "Prorated property taxes — since Texas taxes are paid in arrears, sellers typically credit the buyer for their share of the year's taxes up to the closing date",
+          "Existing mortgage payoff — including any per diem interest owed through the payoff date, and a payoff processing fee some lenders charge",
+          "HOA resale certificate and transfer fees — required in HOA communities (common in New Braunfels master-planned neighborhoods) before a sale can close",
+          "Prorated HOA dues — settled as of the closing date, similar to property taxes",
+          "Home warranty — sometimes offered by the seller as a buyer incentive, not required",
+          "Recording and courier fees — small administrative costs charged by the title company",
+          "Attorney fees — if either party chooses to have an attorney review or handle the transaction, which is optional but common for more complex situations like inherited property or a divorce sale",
+        ],
+      },
+      {
+        eyebrow: "A REAL EXAMPLE",
+        heading: "A Worked Net Proceeds Example",
+        body: "Numbers land differently as a concrete example than as a list of categories. Here's an illustrative walk-through for a home selling at $400,000 — treat the dollar figures as representative, not a quote for any specific property, since actual costs vary by lender, title company, and the specifics of the transaction.",
+        bulletPoints: [
+          "Sale price: $400,000",
+          "Less real estate commission (illustrative, fully negotiable): roughly $20,000–$24,000",
+          "Less owner's title insurance policy (Texas promulgated rate at this price point): roughly $2,600–$2,800",
+          "Less title company escrow/closing fee (seller's typical share): roughly $300–$500",
+          "Less prorated property taxes owed through closing date: varies by month of closing and the property's tax bill",
+          "Less remaining mortgage payoff: whatever principal balance remains, plus per diem interest",
+          "Less HOA resale certificate fee and prorated dues, if applicable: typically $200–$400 for the certificate alone in most New Braunfels master-planned communities",
+          "Estimated net proceeds: sale price minus the mortgage payoff and roughly 8–10% of the sale price in combined commission, title, and closing costs — before any tax proration or HOA items specific to the property",
+        ],
+      },
+      {
+        eyebrow: "WHAT'S FLEXIBLE",
+        heading: "Costs That Are Negotiable vs. Costs That Aren't",
+        body: "Some of these line items have real room to negotiate; others don't. Commission is fully negotiable — it's an agreement between a seller and their agent, not a fixed rate. The escrow/closing fee split between buyer and seller is customary in this market but not legally fixed, and can be negotiated as part of the offer. A home warranty, if offered at all, is entirely optional and often used strategically as a buyer incentive rather than a required cost. On the other end, owner's title insurance premiums are set by the state and aren't negotiable in the way other costs are — the number is what it is based on sale price. Prorated property taxes and HOA dues aren't negotiable either; they're a mechanical calculation based on the closing date, not a matter of agreement between the parties.",
+      },
+      {
+        eyebrow: "LOCAL SPECIFICS",
+        heading: "HOA Resale Certificates and Transfer Fees in New Braunfels Communities",
+        body: "This is the line item most national closing-cost guides miss entirely, and it matters a lot in New Braunfels specifically because so much of the local market — Vintage Oaks, Veramendi, River Chase, and other master-planned communities — is HOA-governed. Before a sale can close in an HOA community, the seller (or their title company) typically has to request a resale certificate from the HOA or its management company, which discloses current dues, any special assessments, rule violations, and the community's financial health to the buyer. That certificate usually carries its own fee, separate from prorated dues, and processing time varies by HOA management company — in a fast-moving transaction, this is worth requesting early rather than waiting until the week of closing, since some management companies take longer than a title company's typical timeline assumes.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "How to Get an Accurate Net Sheet Before You List",
+        body: "Every figure above is illustrative — the only way to know your actual net proceeds is a seller's net sheet built around your specific mortgage balance, your specific HOA (if any), and current commission terms. Todd Spencer prepares a real net sheet for every seller before they list, using your actual numbers instead of national averages, so you know what you're walking away with before you commit to a price — not after an offer is already on the table.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What closing costs does the seller pay in Texas?",
+        answer: "The largest is typically real estate commission, followed by the owner's title insurance policy, which is customary (though not legally required) for the seller to pay in Texas. Beyond that, sellers typically cover a share of the title company's escrow/closing fee, prorated property taxes and HOA dues through the closing date, their remaining mortgage payoff, and — if applicable — an HOA resale certificate fee. The exact total depends on the sale price, the property's tax and HOA situation, and negotiated terms.",
+      },
+      {
+        question: "Is there a Texas transfer tax when you sell a home?",
+        answer: "No. Texas is one of a minority of states with no state-level real estate transfer tax, which meaningfully lowers total seller closing costs compared to states that do charge one. Texas does have its own set of standard seller closing costs — commission, title insurance, prorations — but a transfer tax isn't one of them.",
+      },
+      {
+        question: "How much are seller closing costs in New Braunfels?",
+        answer: "As a rough rule of thumb, combined commission, title insurance, and standard closing fees typically run somewhere around 8–10% of the sale price, before factoring in mortgage payoff, tax proration, or HOA-specific costs, all of which vary by property. This is a general planning figure, not a substitute for an actual net sheet built around your specific numbers.",
+      },
+      {
+        question: "Can seller closing costs be negotiated?",
+        answer: "Some can, some can't. Commission is fully negotiable between a seller and their agent. The title company escrow fee split is customary but can be negotiated as part of an offer. Owner's title insurance premiums, by contrast, are set by the state on a promulgated rate schedule and aren't something you can negotiate down. Prorated taxes and HOA dues are a mechanical calculation, not a negotiation.",
+      },
+      {
+        question: "Do I pay closing costs if I sell my home as-is?",
+        answer: "Yes — closing costs are separate from the repair-or-as-is decision. Selling as-is affects the sale price and what (if any) repair credits get negotiated into the deal, but the standard closing cost line items — commission, title insurance, prorations — still apply the same way they would to any other sale.",
+      },
+    ],
+  },
+  {
     slug: "home-staging-prep-checklist-new-braunfels",
     eyebrow: "SELLER GUIDE",
     title: "The New Braunfels Home Staging & Pre-Listing Prep Checklist That Actually Sells Homes",
@@ -81,7 +278,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "A beautifully staged New Braunfels living room with neutral furniture, warm natural light, and Hill Country views through large windows, styled for a real estate listing photo.",
     category: "Seller Guide",
     publishDate: "August 28, 2026",
-    isNew: true,
     intro: "Staging gets talked about like it's optional — a nice-to-have if you have the time and budget before listing. It isn't. In a New Braunfels market where buyers are scrolling twenty listings on their phone before they ever schedule a showing, staging is the difference between a home that gets skipped and a home that gets a showing request within the hour. This isn't about redecorating for your own taste. It's a room-by-room, cost-aware checklist for presenting your home the way New Braunfels buyers actually respond to — so you walk into listing day with a clear plan instead of a vague sense that you should probably declutter. This checklist assumes your home is in reasonably good condition; if you're weighing bigger fixes first, see [Repair or Sell As-Is?](/blog/repair-or-sell-as-is-new-braunfels)",
     sections: [
       {
@@ -211,6 +407,11 @@ export const journalPosts: JournalPost[] = [
           "Waiting until the week of listing to start, instead of building in time for repairs to be completed properly",
         ],
       },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Once Your Home Is Ready, Know What You'll Actually Net",
+        body: "Staging affects how fast your home sells and how competitive the offers are — but the number that matters for your next move is what's left after closing. See [Seller Closing Costs in New Braunfels](/blog/seller-closing-costs-new-braunfels) for a full breakdown of commission, title insurance, and the other line items that come out of your sale price, with a real worked example.",
+      },
     ],
     faqs: [
       {
@@ -248,7 +449,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "A New Braunfels home exterior mid-repair with a ladder and paint supplies staged near the front porch, warm late-afternoon light, Hill Country trees in the background.",
     category: "Seller Guide",
     publishDate: "August 25, 2026",
-    isNew: true,
     intro: "At some point, almost every seller stands in front of an aging roof, a foundation crack, or a decade-old HVAC system and asks the same question: fix it now, or let the next buyer deal with it? The honest answer is that it depends — on the specific issue, your timeline, and what New Braunfels buyers are actually willing to pay for versus walk away from. This guide breaks the decision down the way we'd walk through it in person, with real numbers instead of a blanket rule, so you can decide with confidence instead of guessing. For the full process from pricing to closing, see the [Complete Seller's Guide](/blog/selling-home-new-braunfels-guide) — this one focuses specifically on the repair-or-as-is decision.",
     sections: [
       {
@@ -292,7 +492,7 @@ export const journalPosts: JournalPost[] = [
           },
           {
             heading: "Inherited, Distressed, or Time-Pressured Sales",
-            body: "Sellers handling an inherited property, relocating out of the area on a tight timeline, or managing a sale during a difficult personal circumstance often don't have the bandwidth to manage a repair-and-relist process — and that's a completely legitimate reason to prioritize speed and simplicity over maximizing every dollar. An as-is listing, priced honestly and marketed to the right buyer pool (which can include cash buyers and investors, not just traditional owner-occupants), can close faster and with far less stress than a repair-first approach, even if the top-line number is lower.",
+            body: "Sellers handling an inherited property, relocating out of the area on a tight timeline, or managing a sale during a difficult personal circumstance often don't have the bandwidth to manage a repair-and-relist process — and that's a completely legitimate reason to prioritize speed and simplicity over maximizing every dollar. An as-is listing, priced honestly and marketed to the right buyer pool (which can include cash buyers and investors, not just traditional owner-occupants), can close faster and with far less stress than a repair-first approach, even if the top-line number is lower. If you're specifically navigating an inherited property, see [Selling an Inherited House in New Braunfels](/blog/selling-inherited-house-new-braunfels) for the step-by-step process, including the probate and tax questions that come with it.",
           },
         ],
       },
@@ -322,7 +522,7 @@ export const journalPosts: JournalPost[] = [
       {
         eyebrow: "PRICING AN AS-IS HOME",
         heading: "Pricing an As-Is Home Correctly",
-        body: "The most common mistake with as-is listings isn't the decision to sell as-is — it's pricing it as though the issues don't exist and hoping buyers won't notice or won't mind. They will notice, and an overpriced as-is home tends to sit far longer than one priced honestly from day one, ultimately forcing a larger price cut than a realistic starting price would have required. The right approach is a comparative market analysis that starts from comparable sold prices for updated homes in your area, then subtracts a realistic, contractor-quoted cost for the known repairs — not a padded discount, and not a token one either. Pricing it this way tends to attract exactly the buyer pool who's already comfortable with the home's condition, which means fewer surprises and fewer renegotiations once you're under contract. If the repairs you're weighing are more cosmetic than structural, our [staging and pre-listing checklist](/blog/home-staging-prep-checklist-new-braunfels) covers the low-cost fixes that tend to matter most to buyers. The most reliable way to know where your specific home lands is a [free home valuation](/new-braunfels-home-valuation) that accounts for its actual condition.",
+        body: "The most common mistake with as-is listings isn't the decision to sell as-is — it's pricing it as though the issues don't exist and hoping buyers won't notice or won't mind. They will notice, and an overpriced as-is home tends to sit far longer than one priced honestly from day one, ultimately forcing a larger price cut than a realistic starting price would have required. The right approach is a comparative market analysis that starts from comparable sold prices for updated homes in your area, then subtracts a realistic, contractor-quoted cost for the known repairs — not a padded discount, and not a token one either. Pricing it this way tends to attract exactly the buyer pool who's already comfortable with the home's condition, which means fewer surprises and fewer renegotiations once you're under contract. If the repairs you're weighing are more cosmetic than structural, our [staging and pre-listing checklist](/blog/home-staging-prep-checklist-new-braunfels) covers the low-cost fixes that tend to matter most to buyers. The most reliable way to know where your specific home lands is a [free home valuation](/new-braunfels-home-valuation) that accounts for its actual condition — and once you have a number in mind, [what you'll actually net after closing costs](/blog/seller-closing-costs-new-braunfels) is the next question worth answering.",
       },
     ],
     faqs: [
@@ -2494,6 +2694,11 @@ export const journalPosts: JournalPost[] = [
           "Compare title companies — while premiums are regulated in Texas, ancillary fees and escrow charges vary between companies.",
           "For VA-eligible buyers, VA loans cap certain fees and eliminate the requirement for private mortgage insurance — total closing cost savings can be substantial compared to conventional loans.",
         ],
+      },
+      {
+        eyebrow: "SELLING INSTEAD?",
+        heading: "If You're on the Other Side of the Table",
+        body: "This guide covers what buyers pay — sellers face a different set of costs entirely, led by commission and title insurance rather than lender fees. See [Seller Closing Costs in New Braunfels](/blog/seller-closing-costs-new-braunfels) for the seller-side breakdown, including a real worked example of net proceeds.",
       },
     ],
     faqs: [
@@ -4697,7 +4902,7 @@ export const journalPosts: JournalPost[] = [
           },
           {
             heading: "The Texas Closing Timeline",
-            body: "Most financed transactions in Texas close in 30 to 45 days from executed contract. Cash transactions can close in as few as 10 to 14 days. The timeline is driven primarily by lender underwriting speed, title work, and survey completion. In Comal County, title companies are efficient and experienced with the volume of transactions the area generates. Sellers should plan to have utilities transferred, mail forwarded, and a move-out date confirmed well before the closing date — same-day move-out and closing is common but can be stressful without advance logistics planning.",
+            body: "Most financed transactions in Texas close in 30 to 45 days from executed contract. Cash transactions can close in as few as 10 to 14 days. The timeline is driven primarily by lender underwriting speed, title work, and survey completion. In Comal County, title companies are efficient and experienced with the volume of transactions the area generates. Sellers should plan to have utilities transferred, mail forwarded, and a move-out date confirmed well before the closing date — same-day move-out and closing is common but can be stressful without advance logistics planning. For a full breakdown of what actually comes out of your sale price at that closing table, see [Seller Closing Costs in New Braunfels](/blog/seller-closing-costs-new-braunfels).",
           },
         ],
       },
@@ -4719,6 +4924,11 @@ export const journalPosts: JournalPost[] = [
             body: "The market does not care what a seller paid for the home, what they spent on renovations, or what they need to net to pay off the mortgage. Price is determined by what comparable buyers are willing to pay today. Sellers who price from emotion rather than data extend their days on market, chase the market down through price reductions, and ultimately net less than they would have with correct pricing from the start. The best agents will deliver honest pricing advice even when it's not what the seller wants to hear. Start with a [free, no-pressure home valuation](/new-braunfels-home-valuation) to see where your home actually stands.",
           },
         ],
+      },
+      {
+        eyebrow: "SPECIAL SITUATIONS",
+        heading: "Selling an Inherited Property",
+        body: "Everything above assumes a straightforward sale by the homeowner. Selling a home you've inherited is a meaningfully different process — it usually requires resolving the Texas probate process before a title company will insure the sale, and it often involves coordinating with other heirs on decisions this guide treats as a single seller's call. See [Selling an Inherited House in New Braunfels](/blog/selling-inherited-house-new-braunfels) for the step-by-step version of this guide built specifically for that situation.",
       },
     ],
     faqs: [

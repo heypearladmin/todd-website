@@ -294,6 +294,8 @@ export default function SellingAHomeInNewBraunfelsPage() {
               { href: "/new-braunfels-home-valuation", label: "What's My Home Worth?", dek: "A free CMA grounded in real New Braunfels comps, not an algorithm." },
               { href: "/blog/repair-or-sell-as-is-new-braunfels", label: "Repair or Sell As-Is?", dek: "When fixing it first pays off, and when an honest as-is price nets you more." },
               { href: "/blog/home-staging-prep-checklist-new-braunfels", label: "Staging & Prep Checklist", dek: "A room-by-room checklist for presenting your home the way buyers respond to." },
+              { href: "/blog/seller-closing-costs-new-braunfels", label: "Seller Closing Costs", dek: "What you'll actually net at closing, with a real worked example." },
+              { href: "/blog/selling-inherited-house-new-braunfels", label: "Selling an Inherited House", dek: "Probate, taxes, and multiple heirs — a step-by-step guide." },
               { href: "/blog/selling-home-new-braunfels-guide#getting-the-price-right-from-day-one", label: "Pricing Your Home", dek: "Strategic pricing vs. aspirational pricing, and how comps actually work." },
               { href: "/blog/selling-home-new-braunfels-guide#evaluating-offers-and-getting-to-the-closing-table", label: "Offers, Negotiation & Closing", dek: "Evaluating offers beyond price, and the Texas closing timeline." },
             ].map((g) => (
