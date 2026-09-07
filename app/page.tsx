@@ -23,7 +23,7 @@ import { journalPosts } from "@/lib/home-content";
 export const metadata: Metadata = {
   title: { absolute: "New Braunfels Real Estate Agent — Todd Spencer" },
   description:
-    "Todd Spencer is New Braunfels's trusted local real estate agent. Buyers, sellers, and relocators — 120+ five-star reviews, deep local knowledge, no pressure.",
+    "Todd Spencer is New Braunfels's trusted local real estate agent for buyers, sellers, and relocators — 120+ five-star reviews, no pressure.",
   alternates: {
     canonical: site.websiteUrl,
   },

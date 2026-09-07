@@ -182,7 +182,7 @@ export const insightCards: InsightCard[] = [
     eyebrow: "Moving guide",
     title: "Moving to New Braunfels",
     dek: "Schools, commute math, the parts of town that work for which season of life.",
-    href: "/blog/moving-to-new-braunfels",
+    href: "/blog/moving-to-new-braunfels-relocation-guide",
     imageSrc: "/images/insight-moving-to-new-braunfels.webp",
     imageAlt:
       "Wide editorial photograph of New Braunfels skyline at golden hour with river bend in foreground.",
@@ -192,7 +192,7 @@ export const insightCards: InsightCard[] = [
     eyebrow: "Numbers",
     title: "Cost of living",
     dek: "Housing, taxes, utilities, and the small line items that quietly add up here.",
-    href: "/blog/cost-of-living",
+    href: "/blog/cost-of-living-new-braunfels-vs-austin-san-antonio",
     imageSrc: "/images/insight-cost-of-living-guide.webp",
     imageAlt:
       "Editorial flat lay of New Braunfels home keys, a coffee, and a small notebook on warm paper.",
@@ -202,7 +202,7 @@ export const insightCards: InsightCard[] = [
     eyebrow: "Lifestyle",
     title: "River rituals and weekend rhythm",
     dek: "Float seasons, supper hours, market mornings, and the slow part of Sunday.",
-    href: "/blog/lifestyle",
+    href: "/blog/river-life",
     imageSrc: "/images/insight-lifestyle-river-rituals.webp",
     imageAlt:
       "Editorial photograph of soft morning light over the Comal River with cypress trees.",
@@ -212,7 +212,7 @@ export const insightCards: InsightCard[] = [
     eyebrow: "Market trends",
     title: "Real estate trends",
     dek: "What is moving, what is sitting, and where the next chapter of the corridor is being written.",
-    href: "/blog/market-trends",
+    href: "/blog/2026-new-braunfels-real-estate-market-report",
     imageSrc: "/images/insight-real-estate-trends.webp",
     imageAlt:
       "Aerial editorial photograph of Hill Country residential corridor in soft afternoon light.",

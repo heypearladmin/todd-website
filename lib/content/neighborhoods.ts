@@ -123,7 +123,7 @@ export const neighborhoods: Neighborhood[] = [
     vibe: "Walkable and waking up",
     href: "/neighborhoods/downtown-new-braunfels",
     seoTitle: "Downtown New Braunfels Homes — Walkable Living from the $300Ks",
-    seoDescription: "Downtown New Braunfels offers walkable, historic living from the $300Ks — Main Plaza, Landa Park, Comal River access, and a growing food scene. See what buyers should know before making an offer.",
+    seoDescription: "Downtown New Braunfels offers walkable, historic living from the $300Ks — Main Plaza, Landa Park, Comal River access, and a growing food scene.",
     imageSrc: "/images/neighborhood-downtown-new-braunfels-plaza.webp",
     imageAlt:
       "Downtown New Braunfels plaza at soft hour with historic architecture and gentle foot traffic.",
@@ -292,7 +292,7 @@ export const neighborhoods: Neighborhood[] = [
     vibe: "Family scale luxury",
     href: "/neighborhoods/vintage-oaks",
     seoTitle: "Vintage Oaks New Braunfels — Custom Homes from $500K, Comal ISD",
-    seoDescription: "Vintage Oaks is a master-planned Hill Country community with 1-10 acre custom lots from the low $500Ks, resort amenities, and Comal ISD schools. See what buyers should know before making an offer.",
+    seoDescription: "Vintage Oaks is a master-planned Hill Country community with 1-10 acre custom lots from the low $500Ks, resort amenities, and Comal ISD schools.",
     imageSrc: "/images/neighborhood-vintage-oaks-canopy.webp",
     imageAlt:
       "Canopy drive in Vintage Oaks with mature live oaks arching over a quiet residential lane.",
@@ -378,7 +378,7 @@ export const neighborhoods: Neighborhood[] = [
     vibe: "New and considered",
     href: "/neighborhoods/veramendi",
     seoTitle: "Veramendi New Braunfels — Homes from the $300Ks, Comal ISD, Resort Pool",
-    seoDescription: "Veramendi is New Braunfels's fastest-growing master-planned community — homes from the low $300Ks, resort pool, 20+ miles of trails, and Comal ISD schools. See what locals know about buying here.",
+    seoDescription: "Veramendi is New Braunfels's fastest-growing master-planned community — homes from the low $300Ks, resort pool, 20+ miles of trails, and Comal ISD schools.",
     imageSrc: "/images/neighborhood-veramendi-aerial.webp",
     imageAlt:
       "Aerial photograph of Veramendi development in New Braunfels with rolling Hill Country terrain and trail network.",
