@@ -178,26 +178,6 @@ export const marketInsights = {
 
 export const insightCards: InsightCard[] = [
   {
-    kind: "moving",
-    eyebrow: "Moving guide",
-    title: "Moving to New Braunfels",
-    dek: "Schools, commute math, the parts of town that work for which season of life.",
-    href: "/blog/moving-to-new-braunfels-relocation-guide",
-    imageSrc: "/images/insight-moving-to-new-braunfels.webp",
-    imageAlt:
-      "Wide editorial photograph of New Braunfels skyline at golden hour with river bend in foreground.",
-  },
-  {
-    kind: "cost-of-living",
-    eyebrow: "Numbers",
-    title: "Cost of living",
-    dek: "Housing, taxes, utilities, and the small line items that quietly add up here.",
-    href: "/blog/cost-of-living-new-braunfels-vs-austin-san-antonio",
-    imageSrc: "/images/insight-cost-of-living-guide.webp",
-    imageAlt:
-      "Editorial flat lay of New Braunfels home keys, a coffee, and a small notebook on warm paper.",
-  },
-  {
     kind: "lifestyle",
     eyebrow: "Lifestyle",
     title: "River rituals and weekend rhythm",
@@ -206,16 +186,6 @@ export const insightCards: InsightCard[] = [
     imageSrc: "/images/insight-lifestyle-river-rituals.webp",
     imageAlt:
       "Editorial photograph of soft morning light over the Comal River with cypress trees.",
-  },
-  {
-    kind: "trends",
-    eyebrow: "Market trends",
-    title: "Real estate trends",
-    dek: "What is moving, what is sitting, and where the next chapter of the corridor is being written.",
-    href: "/blog/2026-new-braunfels-real-estate-market-report",
-    imageSrc: "/images/insight-real-estate-trends.webp",
-    imageAlt:
-      "Aerial editorial photograph of Hill Country residential corridor in soft afternoon light.",
   },
   {
     kind: "moving",
