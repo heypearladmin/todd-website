@@ -73,6 +73,164 @@ export type JournalPost = {
 
 export const journalPosts: JournalPost[] = [
   {
+    slug: "fsbo-vs-realtor-new-braunfels",
+    eyebrow: "SELLER GUIDE",
+    title: "FSBO vs. Realtor in New Braunfels: What For-Sale-By-Owner Sellers Actually Give Up",
+    dek: "An honest, numbers-based look at what a New Braunfels FSBO seller saves, what they take on, and what actually happens to homes sold without an agent.",
+    imageSrc: "/images/website-blog-fsbo-vs-realtor.webp",
+    imageAlt: "A New Braunfels front yard with a plain handmade 'For Sale By Owner' sign staked in the grass, warm late-afternoon light, no people visible.",
+    category: "Seller Guide",
+    publishDate: "September 12, 2026",
+    isNew: true,
+    intro: "Selling without an agent is legal, straightforward to set up, and — on paper — saves the commission on the listing side. It's also one of the most researched decisions in real estate, because the math looks simple until the first offer comes in. This guide walks through what a New Braunfels FSBO seller actually takes on, where the commission savings tend to go, and the situations where FSBO genuinely works versus where it usually costs more than it saves. If you're weighing whether to sell yourself or list with an agent, this is the honest version of that comparison — not a sales pitch for or against either path.",
+    sections: [
+      {
+        eyebrow: "THE APPEAL",
+        heading: "Why FSBO Looks Attractive on Paper",
+        body: "The math that draws sellers toward FSBO is straightforward: skip the listing agent, skip that side of the commission, keep more of the sale price. On a $400,000 home, a 3% listing-side commission is $12,000 — a real number that's easy to picture as money staying in your pocket. Add in the general sense that listing a home is 'just' taking photos, writing a description, and putting a sign in the yard, and FSBO can look like straightforward savings for a bit of extra effort.",
+        subsections: [
+          {
+            heading: "Where That Logic Breaks Down",
+            body: "The commission savings are real, but they're not the whole equation. FSBO sellers still typically pay the buyer's agent's commission (refusing to do so meaningfully shrinks the pool of agents willing to show the home to their clients), and the 'extra effort' turns out to include pricing strategy, professional photography, contract law, disclosure requirements, inspection negotiations, and appraisal issues — all of which a listing agent handles as part of their side of the commission. The real comparison isn't 'commission vs. no commission.' It's 'commission vs. doing all of that yourself, correctly, while also working your regular job.'",
+          },
+        ],
+      },
+      {
+        eyebrow: "THE DATA",
+        heading: "What Tends to Actually Happen to FSBO Homes",
+        body: "Nationally, FSBO homes have consistently sold for less than agent-listed homes when comparable properties are measured against each other — the gap is well-documented across multiple years of National Association of Realtors survey data, though the exact percentage shifts year to year. The reasons are consistent: FSBO listings get less marketing exposure (no MLS access without paying a flat-fee service, which itself narrows the FSBO savings), pricing is more likely to be based on what the seller wants or needs rather than what the market supports, and negotiation happens without a buffer between an emotionally invested seller and a buyer looking for leverage. None of this means FSBO can't work — it means the odds are structurally tilted toward a lower net outcome unless the seller has specific advantages working in their favor.",
+      },
+      {
+        eyebrow: "THE REAL COSTS",
+        heading: "What FSBO Sellers Take On Themselves",
+        body: "None of this work disappears when you skip an agent — it just moves to you.",
+        bulletPoints: [
+          "Pricing the home correctly — without professional comps analysis, FSBO sellers tend to either overprice (leading to a stale listing and eventual price cuts) or underprice (leaving money on the table with no way to know it)",
+          "MLS exposure — most buyers and buyer's agents search the MLS first; without it (or a paid flat-fee MLS entry service), a FSBO listing is largely invisible to that pool",
+          "Professional photography and marketing — the difference between amateur phone photos and professional listing photos measurably affects online engagement and showing requests",
+          "Screening buyers and coordinating showings — including safety considerations of letting unverified members of the public into your home without a licensed intermediary managing access",
+          "Contract drafting and disclosure compliance — Texas has specific, legally required seller disclosures; getting these wrong creates real post-closing liability exposure",
+          "Negotiating repairs after inspection — without a professional buffer, repair negotiations after a home inspection tend to become more personal and more contentious",
+          "Managing the appraisal and any gap it creates — including knowing how to respond if the appraisal comes in under the contract price",
+          "Coordinating with the buyer's lender, title company, and inspector on a compressed timeline while doing all of the above alongside a full-time job",
+        ],
+      },
+      {
+        eyebrow: "WHEN IT ACTUALLY WORKS",
+        heading: "The Situations Where FSBO Genuinely Makes Sense",
+        body: "FSBO isn't wrong for everyone. It tends to work best when the seller already has a specific, known, motivated buyer lined up — a friend, family member, neighbor, or a tenant who wants to buy the property they're renting — because the two hardest parts of a traditional sale (finding a buyer and negotiating price) are effectively already solved. It can also work for sellers with real estate, contract, or negotiation experience — a real estate investor selling to another investor, for instance, operates on a different playing field than a first-time seller. Outside of those specific situations, the odds shift meaningfully against a seller trying FSBO for the first time on an open-market sale.",
+      },
+      {
+        eyebrow: "THE MIDDLE GROUND",
+        heading: "What a Full-Service Listing Actually Buys You",
+        body: "The alternative to 'FSBO or full 6% commission' isn't binary — but the more useful question than commission percentage is what specifically that commission is paying for on your specific home. A straightforward, move-in-ready home in a hot pocket of the market needs less hand-holding than an inherited property with multiple heirs, a home with disclosure-worthy issues, or a sale that has to be timed against a purchase elsewhere. Todd Spencer's approach is to walk through what your specific situation actually needs — pricing strategy, marketing, negotiation, transaction management — and be direct about where an agent adds real value for your home versus where it's closer to a formality.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do FSBO homes sell for less money than agent-listed homes?",
+        answer: "Consistently, yes, based on multi-year national survey data — though the size of the gap varies by year and market. The main drivers are reduced marketing exposure (no MLS access without a paid flat-fee service), pricing based on the seller's own analysis rather than professional comps, and negotiating without a buffer between the seller and buyer.",
+      },
+      {
+        question: "Do I still have to pay a buyer's agent commission if I sell FSBO?",
+        answer: "In most cases, yes, if you want buyer's agents to show your home to their clients. Refusing to offer buyer's agent compensation significantly narrows your buyer pool, since most buyers work with an agent and most agents prioritize showing homes where their compensation is clearly addressed. This meaningfully reduces the commission savings FSBO is expected to provide.",
+      },
+      {
+        question: "What legal risks does a FSBO seller take on in Texas?",
+        answer: "Texas requires specific written seller disclosures about the property's condition and known defects. Getting these wrong — omitting a known issue, using an outdated form, or misunderstanding what must be disclosed — creates real legal exposure after closing. An agent or a real estate attorney reviewing the transaction significantly reduces this risk; a FSBO seller handling it alone carries it directly.",
+      },
+      {
+        question: "When does FSBO actually make sense?",
+        answer: "Most commonly when the seller already has a known, motivated buyer lined up — a family member, neighbor, or existing tenant — which removes the two hardest parts of a sale (marketing and finding a buyer). It can also work for sellers with genuine real estate, contract, or negotiation experience. It's riskiest for first-time sellers attempting an open-market sale with no buyer already identified.",
+      },
+      {
+        question: "Can I switch from FSBO to a listing agent if it's not working?",
+        answer: "Yes, and it's a common path. There's no penalty for starting FSBO and deciding to list with an agent if the home isn't generating serious interest, if a legal or negotiation question comes up that feels beyond your comfort level, or if the time commitment becomes more than expected. Todd Spencer talks with FSBO sellers in exactly this situation regularly — no judgment, just a straightforward assessment of where things stand and what would change with professional representation.",
+      },
+    ],
+  },
+  {
+    slug: "selling-and-buying-at-the-same-time-new-braunfels",
+    eyebrow: "SELLER GUIDE",
+    title: "Selling and Buying at the Same Time in New Braunfels: How to Time It Right",
+    dek: "Contingent offers, rent-back agreements, and bridge financing — how New Braunfels sellers actually coordinate selling their current home with buying the next one.",
+    imageSrc: "/images/website-blog-selling-and-buying-same-time.webp",
+    imageAlt: "Moving boxes stacked neatly in the entryway of a New Braunfels home with warm afternoon light through the front door, no people visible.",
+    category: "Seller Guide",
+    publishDate: "September 9, 2026",
+    isNew: true,
+    intro: "Most sellers aren't just selling — they're also buying whatever comes next, and the two transactions don't naturally line up. Sell first and you might need somewhere to live in the gap. Buy first and you're carrying two mortgages, or making an offer contingent on a sale that hasn't happened yet. None of this is unusual, and New Braunfels sellers navigate it successfully all the time — but it takes a deliberate strategy, not hope that the timing works out. This guide covers the actual tools available and how to choose between them.",
+    sections: [
+      {
+        eyebrow: "THE CORE PROBLEM",
+        heading: "Why Timing a Sale and a Purchase Is Genuinely Hard",
+        body: "The difficulty isn't emotional, it's structural: a home sale and a home purchase each take 30 to 45 days to close from an accepted contract, and neither one is fully guaranteed to happen on the timeline you'd plan around. If you sell first, you're exposed to needing temporary housing if your next purchase takes longer than expected. If you buy first, you're exposed to carrying two mortgage payments (or a bridge loan) if your current home takes longer to sell than planned. There's no version of this that eliminates timing risk entirely — the real decision is which type of risk you're more comfortable managing.",
+      },
+      {
+        eyebrow: "THE OPTIONS",
+        heading: "The Four Ways Sellers Actually Solve This",
+        body: "Each option trades a different kind of risk for a different kind of certainty.",
+        bulletPoints: [
+          "Sell first, then buy — the lowest-risk financial approach (no two mortgages, your offer on the next home isn't contingent on anything), at the cost of needing a place to stay between closings if the timing doesn't align",
+          "Sell with a rent-back agreement — you sell your home but negotiate the right to stay in it for an agreed period (often 30 to 60 days) after closing, paying the new owner rent, which buys time to find and close on your next home without a housing gap",
+          "Buy first with a contingent offer — your purchase offer is contingent on your current home selling by a certain date; this protects you from carrying two mortgages but makes your offer meaningfully less competitive in a market where sellers can choose a non-contingent buyer instead",
+          "Buy first with bridge financing — a short-term loan that uses your current home's equity to fund the down payment on the next home before your current home sells, letting you make a non-contingent offer without waiting to sell first; the tradeoff is the cost and complexity of a bridge loan itself",
+        ],
+      },
+      {
+        eyebrow: "MAKING THE CALL",
+        heading: "Which Approach Fits Your Situation",
+        body: "The right choice depends less on preference and more on how your specific sale and purchase are likely to actually unfold.",
+        subsections: [
+          {
+            heading: "If Your Current Home Will Likely Sell Quickly",
+            body: "In a seller's market, or for a well-priced home in a desirable New Braunfels area, selling first with a rent-back agreement is often the cleanest path — you get a firm sale, real proceeds in hand for your next down payment, and a defined window to find your next home without technically being homeless in between. The main planning requirement is being realistic about how long that search will actually take.",
+          },
+          {
+            heading: "If You've Already Found the Right Next Home",
+            body: "When the right property shows up before your current home is even listed, a contingent offer or bridge financing becomes the more relevant conversation — the risk of losing that specific home to a non-contingent buyer has to be weighed against the risk of carrying two mortgages or taking on bridge-loan costs. This is a genuinely case-by-case financial decision that depends on your equity position, your lender's specific bridge loan terms, and how replaceable that particular home actually is.",
+          },
+          {
+            heading: "If Your Timeline Has Real Flexibility",
+            body: "Sellers with flexibility — no hard deadline, no competing offer already on the table — have the most room to simply sell first, take the time to find the right next home without pressure, and use short-term housing (extended stay, a short-term rental, staying with family) as a bridge if needed. This removes financing complexity entirely, at the cost of a potentially less convenient few weeks or months.",
+          },
+        ],
+      },
+      {
+        eyebrow: "THE NEGOTIATION SIDE",
+        heading: "How This Affects Your Offer and Your Listing",
+        body: "A contingent offer is a real, meaningful disadvantage in a competitive listing situation — sellers evaluating multiple offers will generally favor a non-contingent buyer even at a slightly lower price, because certainty has value. If you need to buy contingent on selling, understanding that tradeoff up front (and possibly building in a stronger price or terms to compensate) matters more than hoping the seller won't notice. On the other side, if you're selling and want to negotiate a rent-back period, that's a request best made as part of your listing strategy from day one, not something to scramble to negotiate after an offer is already on the table.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Get the Timing Conversation Started Early",
+        body: "The biggest mistake in this situation isn't picking the 'wrong' option — it's not having the conversation until a deadline is already forcing a decision. Todd Spencer works through this timing question with sellers before anything is listed, factoring in your specific equity position, how quickly homes are actually moving in your neighborhood right now, and what you're hoping to buy next, so the strategy is chosen deliberately rather than defaulted into under pressure.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Should I sell my house before buying a new one?",
+        answer: "It depends on your risk tolerance and timeline flexibility. Selling first removes the risk of carrying two mortgages and makes your next offer stronger (non-contingent), but can create a housing gap if your next purchase takes longer than expected — a rent-back agreement on your sale is the most common way to solve that gap.",
+      },
+      {
+        question: "What is a rent-back agreement?",
+        answer: "A rent-back agreement lets you sell your home and then continue living in it for an agreed period afterward — often 30 to 60 days — while paying the new owner rent. It gives sellers time to find and close on their next home without needing temporary housing in between.",
+      },
+      {
+        question: "What is a contingent offer, and does it hurt my chances of getting a home?",
+        answer: "A contingent offer makes your purchase dependent on your current home selling by a certain date. It does typically weaken your offer compared to a non-contingent buyer, since sellers generally prefer certainty — in a competitive situation, a seller may choose a lower non-contingent offer over a higher contingent one.",
+      },
+      {
+        question: "What is bridge financing and is it worth it?",
+        answer: "A bridge loan is short-term financing that uses the equity in your current home to fund a down payment on your next home before your current home sells, letting you make a non-contingent offer. Whether it's worth it depends on the loan's cost and terms versus how much a non-contingent offer improves your odds on a specific property — this is a numbers-specific decision best made with your lender.",
+      },
+      {
+        question: "How far in advance should I start planning this?",
+        answer: "As early as possible — ideally before you start seriously touring homes to buy, and definitely before you list your current home. The available options (rent-back, contingent offer, bridge financing) work best when built into your strategy from the start rather than negotiated under pressure after a deadline appears.",
+      },
+    ],
+  },
+  {
     slug: "selling-inherited-house-new-braunfels",
     eyebrow: "SELLER GUIDE",
     title: "Selling an Inherited House in New Braunfels, TX: A Step-by-Step Guide",
@@ -81,7 +239,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "A quiet New Braunfels Hill Country home exterior in soft late-afternoon light, evoking a family property being considered for sale, no people visible.",
     category: "Seller Guide",
     publishDate: "September 5, 2026",
-    isNew: true,
     intro: "Inheriting a house in New Braunfels rarely comes with a manual. There's the property itself, the paperwork nobody explained in advance, and — more often than not — other family members who each have an opinion about what happens next. This guide walks through what actually needs to happen, in order: confirming you have the legal authority to sell, understanding whether the estate needs to go through Texas probate, handling the tax questions honestly, and getting the property sold without the process becoming harder than it needs to be. This is general information, not legal or tax advice — for anything specific to your situation, a probate attorney or CPA licensed in Texas should have the final word.",
     sections: [
       {
@@ -180,7 +337,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "Close-up of a closing table with a pen resting on signed real estate documents and a small house key, warm natural light, no faces visible.",
     category: "Seller Guide",
     publishDate: "September 1, 2026",
-    isNew: true,
     intro: "Most sellers know their home's list price down to the dollar. Far fewer know what they'll actually walk away with — and that number, not the sale price, is the one that matters for planning your next move. This guide breaks down every cost a typical New Braunfels seller pays at closing, walks through a real worked example so the math is concrete instead of abstract, and covers the New Braunfels-specific line items — like HOA resale certificates in master-planned communities — that generic national guides tend to skip. If you're figuring out the buyer's side of the table instead, see [Closing Costs in Texas: What Buyers Pay](/blog/closing-costs-new-braunfels-texas).",
     sections: [
       {
@@ -4929,6 +5085,16 @@ export const journalPosts: JournalPost[] = [
         eyebrow: "SPECIAL SITUATIONS",
         heading: "Selling an Inherited Property",
         body: "Everything above assumes a straightforward sale by the homeowner. Selling a home you've inherited is a meaningfully different process — it usually requires resolving the Texas probate process before a title company will insure the sale, and it often involves coordinating with other heirs on decisions this guide treats as a single seller's call. See [Selling an Inherited House in New Braunfels](/blog/selling-inherited-house-new-braunfels) for the step-by-step version of this guide built specifically for that situation.",
+      },
+      {
+        eyebrow: "SPECIAL SITUATIONS",
+        heading: "Also Buying Your Next Home?",
+        body: "Most sellers aren't just selling — they're also figuring out where they're moving to, and the two transactions rarely line up neatly on their own. See [Selling and Buying at the Same Time in New Braunfels](/blog/selling-and-buying-at-the-same-time-new-braunfels) for the actual tools (rent-back agreements, contingent offers, bridge financing) sellers use to coordinate the timing.",
+      },
+      {
+        eyebrow: "SPECIAL SITUATIONS",
+        heading: "Considering Selling Without an Agent?",
+        body: "This guide assumes full-service representation. If you're weighing whether to sell FSBO instead, see [FSBO vs. Realtor in New Braunfels](/blog/fsbo-vs-realtor-new-braunfels) for an honest look at what a for-sale-by-owner seller actually saves and what they take on themselves.",
       },
     ],
     faqs: [

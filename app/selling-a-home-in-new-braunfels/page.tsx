@@ -296,6 +296,8 @@ export default function SellingAHomeInNewBraunfelsPage() {
               { href: "/blog/home-staging-prep-checklist-new-braunfels", label: "Staging & Prep Checklist", dek: "A room-by-room checklist for presenting your home the way buyers respond to." },
               { href: "/blog/seller-closing-costs-new-braunfels", label: "Seller Closing Costs", dek: "What you'll actually net at closing, with a real worked example." },
               { href: "/blog/selling-inherited-house-new-braunfels", label: "Selling an Inherited House", dek: "Probate, taxes, and multiple heirs — a step-by-step guide." },
+              { href: "/blog/selling-and-buying-at-the-same-time-new-braunfels", label: "Selling and Buying at the Same Time", dek: "Rent-backs, contingent offers, and bridge loans — how to time it right." },
+              { href: "/blog/fsbo-vs-realtor-new-braunfels", label: "FSBO vs. Realtor", dek: "What a for-sale-by-owner seller actually saves — and gives up." },
               { href: "/blog/selling-home-new-braunfels-guide#getting-the-price-right-from-day-one", label: "Pricing Your Home", dek: "Strategic pricing vs. aspirational pricing, and how comps actually work." },
               { href: "/blog/selling-home-new-braunfels-guide#evaluating-offers-and-getting-to-the-closing-table", label: "Offers, Negotiation & Closing", dek: "Evaluating offers beyond price, and the Texas closing timeline." },
             ].map((g) => (
