@@ -1,9 +1,10 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useRef, useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { site } from "@/lib/site";
+import { HoneypotField } from "@/components/HoneypotField";
 
 declare global {
   interface Window {
@@ -39,6 +40,8 @@ export function ValuationForm() {
   const [timeline, setTimeline] = useState("");
   const [status, setStatus] = useState<Status>("idle");
   const [feedback, setFeedback] = useState("");
+  const [website, setWebsite] = useState("");
+  const formLoadedAt = useRef(Date.now());
 
   const canSubmit =
     firstName.trim().length > 0 &&
@@ -57,7 +60,17 @@ export function ValuationForm() {
       const res = await fetch("/api/valuation", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ firstName, lastName, email, phone, address, cityZip, timeline }),
+        body: JSON.stringify({
+          firstName,
+          lastName,
+          email,
+          phone,
+          address,
+          cityZip,
+          timeline,
+          website,
+          formLoadedAt: formLoadedAt.current,
+        }),
       });
       if (!res.ok) throw new Error(await res.text());
       window.gtag?.("event", "form_submit", {
@@ -79,6 +92,7 @@ export function ValuationForm() {
 
   return (
     <form onSubmit={onSubmit} noValidate={false} className="grid gap-6">
+      <HoneypotField value={website} onChange={setWebsite} />
       <div className="grid gap-6 sm:grid-cols-2">
         <div className="grid gap-2">
           <label htmlFor="val-firstName" className="eyebrow !text-ink/60">

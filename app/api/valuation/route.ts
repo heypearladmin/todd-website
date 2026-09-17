@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { isSpamSubmission } from "@/lib/spam-guard";
 
 const GHL_API_KEY = process.env.GHL_API_KEY;
 const GHL_LOCATION_ID = process.env.GHL_LOCATION_ID;
@@ -44,7 +45,7 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: "Invalid request body" }, { status: 400 });
   }
 
-  const { firstName, lastName, email, phone, address, cityZip, timeline } = body as {
+  const { firstName, lastName, email, phone, address, cityZip, timeline, website, formLoadedAt } = body as {
     firstName?: string;
     lastName?: string;
     email?: string;
@@ -52,7 +53,15 @@ export async function POST(request: NextRequest) {
     address?: string;
     cityZip?: string;
     timeline?: string;
+    website?: unknown;
+    formLoadedAt?: unknown;
   };
+
+  // Honeypot + submission-time trap. Bots get a fake success — the request
+  // never reaches GHL, and nothing distinguishes this from a real one.
+  if (isSpamSubmission({ website, formLoadedAt })) {
+    return NextResponse.json({ success: true });
+  }
 
   if (!firstName || !lastName || !email || !phone || !address || !cityZip) {
     return NextResponse.json({ error: "Missing required fields" }, { status: 400 });

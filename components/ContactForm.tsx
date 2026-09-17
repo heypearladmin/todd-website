@@ -1,9 +1,10 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useRef, useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { site } from "@/lib/site";
+import { HoneypotField } from "@/components/HoneypotField";
 
 declare global {
   interface Window {
@@ -32,6 +33,8 @@ export function ContactForm() {
   const [consentMarketing, setConsentMarketing] = useState(false);
   const [status, setStatus] = useState<Status>("idle");
   const [feedback, setFeedback] = useState("");
+  const [website, setWebsite] = useState("");
+  const formLoadedAt = useRef(Date.now());
 
   const company = site.complianceCompanyName;
 
@@ -49,7 +52,16 @@ export function ContactForm() {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ firstName, lastName, email, phone, consentTransactional, consentMarketing }),
+        body: JSON.stringify({
+          firstName,
+          lastName,
+          email,
+          phone,
+          consentTransactional,
+          consentMarketing,
+          website,
+          formLoadedAt: formLoadedAt.current,
+        }),
       });
       if (!res.ok) throw new Error(await res.text());
       window.gtag?.("event", "form_submit", {
@@ -76,6 +88,7 @@ export function ContactForm() {
       className="grid gap-6"
       aria-describedby="contact-consent-text"
     >
+      <HoneypotField value={website} onChange={setWebsite} />
       <div className="grid gap-6 sm:grid-cols-2">
         <div className="grid gap-2">
           <label htmlFor="firstName" className="eyebrow !text-ink/60">

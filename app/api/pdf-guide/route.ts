@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { PDF_GUIDES } from "@/lib/content/pdf-guides";
+import { isSpamSubmission } from "@/lib/spam-guard";
 
 const GHL_API_KEY = process.env.GHL_API_KEY;
 const GHL_LOCATION_ID = process.env.GHL_LOCATION_ID;
@@ -45,11 +46,13 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: "Invalid request body" }, { status: 400 });
   }
 
-  const { firstName, email, phone, guideSlug } = body as {
+  const { firstName, email, phone, guideSlug, website, formLoadedAt } = body as {
     firstName?: string;
     email?: string;
     phone?: string;
     guideSlug?: string;
+    website?: unknown;
+    formLoadedAt?: unknown;
   };
 
   if (!firstName || !email || !guideSlug) {
@@ -59,6 +62,13 @@ export async function POST(request: NextRequest) {
   const guide = PDF_GUIDES[guideSlug];
   if (!guide) {
     return NextResponse.json({ error: "Unknown guide" }, { status: 400 });
+  }
+
+  // Honeypot + submission-time trap. Bots get a fake success (including a
+  // real-looking downloadUrl) — the request never reaches GHL, and nothing
+  // distinguishes this response from a real one.
+  if (isSpamSubmission({ website, formLoadedAt })) {
+    return NextResponse.json({ success: true, downloadUrl: guide.pdfSrc });
   }
 
   // Step 1: Create contact WITHOUT tag so GHL registers the "Contact Created" event cleanly

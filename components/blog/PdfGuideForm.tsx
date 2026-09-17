@@ -1,6 +1,7 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useRef, useState, type FormEvent } from "react";
+import { HoneypotField } from "@/components/HoneypotField";
 
 declare global {
   interface Window {
@@ -17,6 +18,8 @@ export function PdfGuideForm({ guideSlug, shortName }: { guideSlug: string; shor
   const [phone, setPhone] = useState("");
   const [status, setStatus] = useState<Status>("idle");
   const [downloadUrl, setDownloadUrl] = useState<string | null>(null);
+  const [website, setWebsite] = useState("");
+  const formLoadedAt = useRef(Date.now());
 
   const canSubmit = firstName.trim().length > 0 && email.trim().length > 0 && status !== "submitting";
 
@@ -30,7 +33,14 @@ export function PdfGuideForm({ guideSlug, shortName }: { guideSlug: string; shor
       const res = await fetch("/api/pdf-guide", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ firstName, email, phone, guideSlug }),
+        body: JSON.stringify({
+          firstName,
+          email,
+          phone,
+          guideSlug,
+          website,
+          formLoadedAt: formLoadedAt.current,
+        }),
       });
       if (!res.ok) throw new Error(await res.text());
       const data = (await res.json()) as { downloadUrl?: string };
@@ -65,6 +75,7 @@ export function PdfGuideForm({ guideSlug, shortName }: { guideSlug: string; shor
 
   return (
     <form onSubmit={onSubmit} className="grid gap-4">
+      <HoneypotField value={website} onChange={setWebsite} />
       <div className="grid gap-4 sm:grid-cols-2">
         <div className="grid gap-1.5">
           <label htmlFor={`pdf-firstName-${guideSlug}`} className="eyebrow !text-ink/60">

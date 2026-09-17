@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { newsletterCopy } from "@/lib/home-content";
+import { HoneypotField } from "@/components/HoneypotField";
 
 type Status = "idle" | "submitting" | "ok" | "error";
 
@@ -14,6 +15,8 @@ export function NewsletterForm({ variant = "footer" }: { variant?: "footer" | "i
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<Status>("idle");
   const [message, setMessage] = useState("");
+  const [website, setWebsite] = useState("");
+  const formLoadedAt = useRef(Date.now());
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -28,7 +31,7 @@ export function NewsletterForm({ variant = "footer" }: { variant?: "footer" | "i
       const res = await fetch("/api/newsletter", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email, website, formLoadedAt: formLoadedAt.current }),
       });
       if (!res.ok) throw new Error(await res.text());
       setStatus("ok");
@@ -44,6 +47,7 @@ export function NewsletterForm({ variant = "footer" }: { variant?: "footer" | "i
 
   return (
     <form onSubmit={onSubmit} noValidate className="w-full max-w-md">
+      <HoneypotField value={website} onChange={setWebsite} />
       <label htmlFor={`newsletter-email-${variant}`} className="sr-only">
         Email address
       </label>
