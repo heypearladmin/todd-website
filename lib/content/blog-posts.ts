@@ -73,6 +73,164 @@ export type JournalPost = {
 
 export const journalPosts: JournalPost[] = [
   {
+    slug: "long-term-rental-investment-new-braunfels",
+    eyebrow: "INVESTMENT",
+    title: "New Braunfels Long-Term Rental Investment Guide (2026)",
+    dek: "Why buy-and-hold investors are looking at New Braunfels, what makes a property rent well here, and how long-term rentals compare to short-term rental investing.",
+    imageSrc: "/images/website-blog-long-term-rental-investment.webp",
+    imageAlt: "A well-maintained New Braunfels rental home exterior with a neat lawn and a 'For Rent' sign, warm afternoon light, no people visible.",
+    category: "Investment",
+    publishDate: "September 19, 2026",
+    isNew: true,
+    intro: "Most of the investor conversation around New Braunfels centers on short-term and vacation rentals — understandably, given the river tourism the city is known for. But a steadier, less operationally demanding strategy gets far less attention: buying and holding a property here as a traditional long-term rental. This guide covers why New Braunfels supports that strategy, what actually makes a property rent well to long-term tenants, and how the numbers and risk profile compare to short-term rental investing.",
+    sections: [
+      {
+        eyebrow: "WHY HERE",
+        heading: "Why New Braunfels Supports Long-Term Rental Demand",
+        body: "New Braunfels has been one of the fastest-growing cities in the country for several years running, and that growth creates rental demand independent of tourism entirely. A meaningful share of that growth comes from people relocating for work in Austin or San Antonio who want Hill Country living at a lower cost of living than either metro, and not everyone in that group buys immediately — many rent for a year or two while they learn the area, which creates a real, ongoing pool of long-term tenants distinct from vacationers.",
+      },
+      {
+        eyebrow: "THE COMPARISON",
+        heading: "Long-Term vs. Short-Term Rental Investing in New Braunfels",
+        body: "These are genuinely different strategies with different risk profiles, not just a matter of preference.",
+        bulletPoints: [
+          "Short-term rentals can generate higher gross revenue per night but come with seasonal swings, active local regulatory attention, higher turnover and cleaning costs, and full-time-equivalent management demands — see [Short-Term Rental Investing in New Braunfels](/blog/short-term-rental-investment-new-braunfels) for that side of the comparison",
+          "Long-term rentals produce steadier, more predictable monthly cash flow, far lower management overhead (often a single tenant for a full year or more), and less exposure to local short-term-rental ordinance changes",
+          "Long-term rentals are also generally easier to finance conventionally, since lenders and appraisers are more comfortable underwriting standard rental income than short-term rental projections",
+          "The tradeoff is ceiling: a well-run STR in a strong tourist location can out-earn a long-term rental on the same property, but with meaningfully more risk and effort",
+        ],
+      },
+      {
+        eyebrow: "WHAT WORKS",
+        heading: "What Makes a Strong Long-Term Rental Property Here",
+        body: "The property characteristics that attract reliable long-term tenants are fairly consistent, and worth screening for before you make an offer.",
+        subsections: [
+          {
+            heading: "Location and Proximity to Employers",
+            body: "Properties within an easy commute of New Braunfels's own employment base, or positioned for a reasonable commute toward San Antonio or Austin via I-35, tend to attract the most stable long-term tenants — working professionals and families, not primarily seasonal or vacation-driven renters.",
+          },
+          {
+            heading: "Property Type and Condition",
+            body: "Single-family homes with 3-4 bedrooms in established, non-HOA-restricted neighborhoods tend to perform well for long-term rental, since they appeal to the same family-renter demographic that eventually becomes a buyer demographic. Move-in-ready condition matters more for attracting quality long-term tenants than high-end finishes — a clean, functional home rents faster and holds tenants longer than a dated one, without needing luxury upgrades that don't meaningfully raise achievable rent.",
+          },
+          {
+            heading: "HOA Rental Restrictions",
+            body: "This is the single most common mistake first-time investors make in this market: buying in a master-planned community without checking rental restrictions first. Many New Braunfels HOA communities cap the number or percentage of rental properties allowed, or require a waiting period after purchase before renting is permitted. See [HOA Communities in New Braunfels](/blog/hoa-communities-new-braunfels) and confirm a specific community's rental policy before making an offer with rental intent.",
+          },
+        ],
+      },
+      {
+        eyebrow: "THE NUMBERS",
+        heading: "Cash Flow, Cap Rate, and Property Tax Considerations",
+        body: "Long-term rental returns in any market come down to the same core inputs: purchase price, achievable monthly rent, financing terms, and ongoing carrying costs — of which property tax is one of the largest and most location-specific in Texas. Texas has no state income tax, which is a genuine advantage for investor cash flow compared to many other states, but property tax rates here fund most local services and are a meaningful line item in any rental pro forma. See [New Braunfels Property Tax Guide](/blog/new-braunfels-property-tax-guide) for how that's calculated and what to budget for on an investment property specifically, since investment properties don't qualify for the homestead exemption a primary residence would get.",
+      },
+      {
+        eyebrow: "THE BASICS",
+        heading: "Landlord-Tenant Basics in Texas",
+        body: "Texas landlord-tenant law covers security deposit handling and return timelines, required disclosures, habitability standards, and the eviction process — all of which have specific procedural requirements that differ from other states. This is general orientation, not legal advice; a real estate attorney or a property management company familiar with Texas law should review your specific lease and process, particularly if this is your first rental property.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Work With Someone Who Understands Investment Property Locally",
+        body: "Evaluating a New Braunfels property as a long-term rental requires a different lens than evaluating it as a primary residence — achievable rent, tenant demand by area, HOA rental policy, and realistic carrying costs all matter more than personal taste. Todd Spencer works with buy-and-hold investors on exactly this kind of analysis before an offer goes in, not after.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is New Braunfels a good market for long-term rental investment?",
+        answer: "It has strong underlying demand drivers — sustained population growth, a meaningful renter pool relocating for work in Austin or San Antonio, and no state income tax benefiting investor cash flow. As with any market, specific property, price, and financing terms determine whether a given deal actually cash flows — the city's growth trend doesn't guarantee any individual property is a good investment.",
+      },
+      {
+        question: "What's the difference between long-term and short-term rental investing in New Braunfels?",
+        answer: "Long-term rentals offer steadier monthly cash flow, lower management overhead, and easier conventional financing, with a lower revenue ceiling. Short-term rentals can generate higher gross revenue but carry seasonal swings, more active local regulatory attention, higher turnover costs, and effectively part- or full-time management demands.",
+      },
+      {
+        question: "Do HOA communities in New Braunfels allow rentals?",
+        answer: "It varies significantly by community — many cap the number or percentage of rental properties allowed, or require a waiting period after purchase before renting. Always confirm a specific HOA's current rental policy before making an offer with rental intent, since policies can also change over time.",
+      },
+      {
+        question: "What should I budget for property taxes on a rental property in New Braunfels?",
+        answer: "Investment properties don't qualify for the homestead exemption a primary residence receives, so expect a higher effective property tax bill than an owner-occupied home of the same value. See the New Braunfels Property Tax Guide for how the calculation works.",
+      },
+      {
+        question: "Do I need a property manager for a long-term rental in New Braunfels?",
+        answer: "Not necessarily, especially for a single property if you're local and comfortable handling tenant communication, maintenance coordination, and Texas-specific leasing and eviction procedures yourself. Out-of-area investors or those managing multiple properties typically find a local property manager worth the cost for the time and legal-compliance value it provides.",
+      },
+    ],
+  },
+  {
+    slug: "va-home-loans-new-braunfels",
+    eyebrow: "BUYER GUIDE",
+    title: "VA Home Loans in New Braunfels: A Military Buyer's Guide",
+    dek: "How VA loans actually work, what makes New Braunfels a practical option for San Antonio-area military families, and what sellers need to know about VA offers.",
+    imageSrc: "/images/website-blog-va-home-loans.webp",
+    imageAlt: "A New Braunfels single-story home exterior with an American flag on the porch, warm morning light, no people visible.",
+    category: "Buyer Guide",
+    publishDate: "September 16, 2026",
+    isNew: true,
+    intro: "New Braunfels sits close enough to the San Antonio Joint Base San Antonio installations to be a genuinely practical option for military families who'd rather live outside base housing — without giving up a manageable commute. Combined with a VA loan's real financial advantages, that makes this guide worth reading whether you're actively PCSing to the area or just starting to research. Here's how VA loans actually work, what's specific to buying in this market, and what sellers evaluating a VA offer should know.",
+    sections: [
+      {
+        eyebrow: "THE BASICS",
+        heading: "How a VA Loan Actually Works",
+        body: "A VA loan is a mortgage benefit backed by the U.S. Department of Veterans Affairs, available to eligible veterans, active-duty service members, and some surviving spouses. The core advantages are real and specific: no down payment is required in most cases, there's no private mortgage insurance (PMI) despite the low or zero down payment, and VA-guaranteed loans often come with more flexible credit and debt-to-income underwriting than conventional loans.",
+        subsections: [
+          {
+            heading: "The VA Funding Fee",
+            body: "Instead of PMI, VA loans charge a one-time funding fee, which can be financed into the loan rather than paid upfront. The fee percentage varies based on down payment amount, whether it's a first or subsequent use of the benefit, and loan type — veterans receiving VA disability compensation are exempt from the funding fee entirely. The current fee schedule is set by the VA and should be confirmed with your lender for your specific situation rather than assumed from a general figure.",
+          },
+          {
+            heading: "Is There a VA Loan Limit in New Braunfels?",
+            body: "For veterans with full VA entitlement, there is no VA loan limit as of the current VA guidelines — this changed with the Blue Water Navy Vietnam Veterans Act of 2019, effective for loans starting in 2020. Veterans with reduced entitlement (typically because a prior VA loan is still active) may have limits tied to county conforming loan limits, which is a conversation to have directly with a VA-experienced lender based on your specific entitlement status.",
+          },
+        ],
+      },
+      {
+        eyebrow: "WHY HERE",
+        heading: "Why New Braunfels Works for San Antonio-Area Military Families",
+        body: "New Braunfels sits roughly 30 minutes from the northern San Antonio metro via I-35, which puts it within a realistic daily commute range of the Joint Base San Antonio installations for many households, particularly those willing to trade a few extra commute minutes for more space, a lower cost of living, and Hill Country river-town living that base housing or in-city San Antonio neighborhoods generally don't offer at the same price point. Commute time varies meaningfully by which JBSA location and time of day, so confirming the actual drive for your specific assignment before committing to a neighborhood is worth the extra research.",
+      },
+      {
+        eyebrow: "FOR SELLERS",
+        heading: "What Sellers Need to Know About VA Offers",
+        body: "VA loans carry a reputation among some sellers as slower or riskier than conventional offers, which is largely outdated — the real, current considerations are narrower and manageable with the right agent guiding the transaction.",
+        bulletPoints: [
+          "VA appraisals include Minimum Property Requirements (MPRs) — health and safety standards the home must meet, covering things like a functioning HVAC system, no exposed wiring, and a sound roof; well-maintained homes typically pass without issue",
+          "The VA appraisal process itself takes a similar timeframe to a conventional appraisal in most markets today — the historical stereotype of VA appraisals being significantly slower has largely closed as VA has expanded its approved appraiser network",
+          "VA loans cap certain buyer closing costs the veteran can be charged, which sometimes shifts a small amount of cost negotiation into the offer rather than changing the overall deal terms",
+          "A pre-approved VA buyer with full entitlement and a clean underwriting picture is not meaningfully riskier than a conventional buyer in today's market — the loan type itself is not a red flag",
+        ],
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Work With an Agent Who Understands VA Transactions",
+        body: "VA transactions have specific mechanics — entitlement verification, MPR-aware home selection, and closing cost structuring — that benefit from an agent who's actually worked them before, not just heard of them. Todd Spencer works with military buyers relocating to the New Braunfels area regularly and can help evaluate neighborhoods against your actual commute, not just a map estimate.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What credit score do I need for a VA loan in Texas?",
+        answer: "The VA itself doesn't set a minimum credit score — that's determined by individual lenders, and requirements vary. VA loans are generally known for more flexible underwriting than conventional loans, but a specific credit score requirement should be confirmed directly with a VA-experienced lender rather than assumed.",
+      },
+      {
+        question: "Is there a VA loan limit in New Braunfels?",
+        answer: "For veterans with full entitlement, no — VA loan limits were removed for borrowers with full entitlement starting with loans originated in 2020. Veterans with reduced entitlement (typically from an existing VA loan) may still have a limit tied to county conforming loan limits; a VA-experienced lender can confirm your specific entitlement status.",
+      },
+      {
+        question: "Do I need a down payment with a VA loan?",
+        answer: "In most cases, no — VA loans are one of the few remaining zero-down-payment mortgage options. A down payment isn't required by the VA, though a lender could have its own overlays in specific circumstances.",
+      },
+      {
+        question: "What is the VA funding fee?",
+        answer: "A one-time fee charged instead of private mortgage insurance, which can be financed into the loan amount rather than paid out of pocket. The percentage depends on down payment size, whether it's a first or subsequent use of the VA benefit, and loan type; veterans receiving VA disability compensation are exempt. Confirm the current fee for your situation with your lender.",
+      },
+      {
+        question: "Can I use a VA loan more than once?",
+        answer: "Yes — VA loan entitlement can be used multiple times over a veteran's life, including having more than one VA loan active simultaneously in some circumstances (such as a PCS move). How much entitlement remains available depends on your specific loan history, which a VA-experienced lender can pull and explain.",
+      },
+    ],
+  },
+  {
     slug: "fsbo-vs-realtor-new-braunfels",
     eyebrow: "SELLER GUIDE",
     title: "FSBO vs. Realtor in New Braunfels: What For-Sale-By-Owner Sellers Actually Give Up",
@@ -81,7 +239,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "A New Braunfels home exterior with a yard sign post in the front lawn, warm late-afternoon light, no people visible.",
     category: "Seller Guide",
     publishDate: "September 12, 2026",
-    isNew: true,
     intro: "Selling without an agent is legal, straightforward to set up, and — on paper — saves the commission on the listing side. It's also one of the most researched decisions in real estate, because the math looks simple until the first offer comes in. This guide walks through what a New Braunfels FSBO seller actually takes on, where the commission savings tend to go, and the situations where FSBO genuinely works versus where it usually costs more than it saves. If you're weighing whether to sell yourself or list with an agent, this is the honest version of that comparison — not a sales pitch for or against either path.",
     sections: [
       {
@@ -158,7 +315,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "House keys and a signed contract on a desk, representing the handoff between selling one home and closing on the next.",
     category: "Seller Guide",
     publishDate: "September 9, 2026",
-    isNew: true,
     intro: "Most sellers aren't just selling — they're also buying whatever comes next, and the two transactions don't naturally line up. Sell first and you might need somewhere to live in the gap. Buy first and you're carrying two mortgages, or making an offer contingent on a sale that hasn't happened yet. None of this is unusual, and New Braunfels sellers navigate it successfully all the time — but it takes a deliberate strategy, not hope that the timing works out. This guide covers the actual tools available and how to choose between them.",
     sections: [
       {
@@ -4296,7 +4452,7 @@ export const journalPosts: JournalPost[] = [
           },
           {
             heading: "Red Flags to Watch For",
-            body: "Several warning signs in HOA documents deserve extra scrutiny. A very low reserve fund relative to the age and amenity complexity of the community suggests deferred maintenance risk. Frequent amendments to the CC&Rs — especially recent ones — may indicate internal conflict or attempts to retroactively restrict behaviors that were previously allowed. High delinquency rates among homeowners (visible in the resale certificate or financial statements) strain the HOA budget and can signal a struggling community. Any active litigation, especially construction defect suits against the original developer, can affect the community's insurance premiums and create financial uncertainty for years. Finally, restrictions that seem out of step with how the community actually operates — like STR prohibitions that everyone seems to be ignoring — can mean inconsistent enforcement, which creates its own legal risk.",
+            body: "Several warning signs in HOA documents deserve extra scrutiny. A very low reserve fund relative to the age and amenity complexity of the community suggests deferred maintenance risk. Frequent amendments to the CC&Rs — especially recent ones — may indicate internal conflict or attempts to retroactively restrict behaviors that were previously allowed. High delinquency rates among homeowners (visible in the resale certificate or financial statements) strain the HOA budget and can signal a struggling community. Any active litigation, especially construction defect suits against the original developer, can affect the community's insurance premiums and create financial uncertainty for years. Finally, restrictions that seem out of step with how the community actually operates — like STR prohibitions that everyone seems to be ignoring — can mean inconsistent enforcement, which creates its own legal risk. If you're buying with rental intent specifically, confirm the community's long-term rental cap and waiting-period rules too — see [New Braunfels Long-Term Rental Investment Guide](/blog/long-term-rental-investment-new-braunfels) for why this is the most common mistake first-time investors make here.",
           },
         ],
       },
@@ -5511,6 +5667,11 @@ export const journalPosts: JournalPost[] = [
           "Walk the property with a contractor if significant deferred maintenance is present — guest turnover accelerates wear on HVAC, plumbing, and appliances.",
           "Verify flood zone status, especially for river-adjacent properties — flood insurance adds significant annual cost and affects lender requirements.",
         ],
+      },
+      {
+        eyebrow: "THE ALTERNATIVE",
+        heading: "Considering a Steadier Strategy?",
+        body: "Short-term rental investing isn't the only path in this market — see [New Braunfels Long-Term Rental Investment Guide](/blog/long-term-rental-investment-new-braunfels) for the buy-and-hold comparison, including how the cash flow, financing, and management overhead actually differ.",
       },
     ],
     faqs: [
