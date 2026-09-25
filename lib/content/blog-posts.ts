@@ -73,6 +73,160 @@ export type JournalPost = {
 
 export const journalPosts: JournalPost[] = [
   {
+    slug: "divorce-selling-house-new-braunfels",
+    eyebrow: "SELLER GUIDE",
+    title: "Selling Your House During a Divorce in New Braunfels: A Practical Guide",
+    dek: "Community property basics, buyout vs. sale, and how to handle a home sale during divorce in New Braunfels without the process becoming another fight.",
+    imageSrc: "/images/website-blog-divorce-selling-house.webp",
+    imageAlt: "A quiet New Braunfels home exterior at dusk with soft porch light, evoking a family home in transition, no people visible.",
+    category: "Seller Guide",
+    publishDate: "September 26, 2026",
+    isNew: true,
+    intro: "Selling a house is stressful enough on its own. Selling one in the middle of a divorce adds a layer most sellers have never had to think through — who has the legal authority to sell, how Texas's community property rules affect the split, and how to work with someone who used to be your partner in every decision about the home you're now trying to sell together. This guide covers what actually needs to happen, in a practical order, without wading into legal advice that should come from your own attorney.",
+    sections: [
+      {
+        eyebrow: "FIRST THINGS FIRST",
+        heading: "Texas Is a Community Property State — What That Means for Your Home",
+        body: "Texas treats most property acquired during a marriage as community property, owned jointly regardless of whose name is on the deed or who made the mortgage payments — with some exceptions for property owned before the marriage or received individually as a gift or inheritance. In practice, this usually means the home has to be addressed as part of the divorce settlement one way or another: sold and the proceeds split, or one spouse buying out the other's share and keeping it. Whether a specific property counts as community or separate property, and how any pre-marital equity gets credited, is a legal determination — this is general orientation, not a substitute for advice from your own family law attorney.",
+      },
+      {
+        eyebrow: "THE DECISION",
+        heading: "Sell and Split, or One Spouse Buys Out the Other?",
+        body: "This is usually the first real decision, and it shapes everything that follows.",
+        bulletPoints: [
+          "Selling and splitting proceeds is the cleanest option when neither spouse wants to keep the home, when neither can qualify to refinance it solo, or when a clean financial break is the priority",
+          "A buyout — one spouse keeps the home and pays or credits the other for their share of the equity — makes sense when one spouse wants to stay (often for kids' school continuity) and can qualify to refinance the mortgage into their name alone",
+          "A buyout requires a new, independent appraisal or valuation to establish a fair number — using an outdated number, or one spouse's own estimate, is a common source of continued conflict",
+          "If a buyout isn't financially realistic even though one spouse wants to stay, a sale followed by that spouse buying something smaller is often the more honest outcome than stretching into an unaffordable mortgage",
+        ],
+      },
+      {
+        eyebrow: "WHO DECIDES WHAT",
+        heading: "Whose Signature Is Actually Required to Sell",
+        body: "Both spouses named on the deed typically need to sign off on a sale, regardless of the divorce's stage, unless a court order or divorce decree specifically grants one spouse sole authority to sell. This is worth confirming directly with your attorney before listing, since a sale that proceeds without proper authority can create real title and closing problems later. If the divorce is finalized, the decree itself usually spells out exactly what happens to the home and who has authority going forward — read that language carefully, or have your attorney do so, before assuming what it says.",
+      },
+      {
+        eyebrow: "WORKING TOGETHER",
+        heading: "Managing the Sale When You're No Longer Partners",
+        body: "A few practical habits make the difference between a sale that stays businesslike and one that becomes another front in the divorce.",
+        subsections: [
+          {
+            heading: "Agree on the Agent and the Price Together, Once",
+            body: "The single most useful thing divorcing sellers can do is agree upfront — together, in the same conversation — on which agent to use and what pricing strategy to follow, rather than each spouse separately second-guessing decisions afterward. An independent, professional pricing opinion removes a personal argument from the equation and gives both sides the same starting facts.",
+          },
+          {
+            heading: "Put Communication Preferences in Writing Early",
+            body: "Some divorcing couples communicate directly through the whole process; others need every update to go through their attorneys or split into separate conversations with the agent. Neither approach is wrong, but deciding which one you're using at the start — rather than discovering it mid-transaction — avoids a lot of friction during showings, offer review, and negotiation.",
+          },
+          {
+            heading: "Depersonalize the Showings",
+            body: "Homes mid-divorce sometimes carry visible signs of two people no longer functioning as a household — mismatched furniture after one spouse has moved items out, or an unfinished feel. The staging and prep principles that apply to any sale apply here too; see [The New Braunfels Home Staging & Pre-Listing Prep Checklist](/blog/home-staging-prep-checklist-new-braunfels) for what actually matters to buyers versus what doesn't.",
+          },
+        ],
+      },
+      {
+        eyebrow: "THE MONEY",
+        heading: "What You'll Actually Net, and How It Gets Split",
+        body: "Before any agreement about splitting proceeds can be finalized, both parties benefit from knowing the real number — not the county's tax-assessed value, and not either spouse's optimistic guess. See [Seller Closing Costs in New Braunfels](/blog/seller-closing-costs-new-braunfels) for what actually comes out of the sale price before proceeds are split, since commission, mortgage payoff, and closing costs all reduce the number that ultimately gets divided — a detail that matters when a divorce settlement was negotiated around a gross sale price rather than a realistic net figure.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Get an Independent Number Before Anything Else Is Decided",
+        body: "Whether the plan is a sale or a buyout, every downstream decision depends on an accurate, independent read on what the home is actually worth today. Todd Spencer works with divorcing sellers directly and can provide that number, walk both parties through the timeline, and keep the process professional and straightforward — no pressure, and no taking sides.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do both spouses have to agree to sell the house in a Texas divorce?",
+        answer: "In most cases, yes — both names on the deed typically need to sign off on a sale unless a court order or divorce decree grants one spouse sole authority. Confirm your specific situation with your family law attorney before listing.",
+      },
+      {
+        question: "Is our house community property in Texas?",
+        answer: "Most property acquired during the marriage is treated as community property in Texas, regardless of whose name is on the deed, with exceptions for property owned before the marriage or received individually as a gift or inheritance. Whether a specific property qualifies, and how any separate-property equity gets credited, is a legal determination for your attorney.",
+      },
+      {
+        question: "Should we sell the house or should one of us buy out the other?",
+        answer: "It depends on whether either spouse wants to keep the home and can independently qualify to refinance the mortgage. A buyout requires an independent appraisal to set a fair value; if a buyout isn't financially realistic, selling and splitting the proceeds is usually the more honest path forward.",
+      },
+      {
+        question: "How do we agree on a price when we're getting divorced?",
+        answer: "Get an independent, professional valuation and agree on the agent and pricing strategy together in one conversation, upfront. This removes the personal disagreement from the number itself and gives both parties the same starting facts to work from.",
+      },
+      {
+        question: "Who pays for repairs or staging before listing during a divorce?",
+        answer: "This is typically addressed in the divorce settlement or agreed upon directly between spouses before listing — there's no universal rule. Getting this settled before work begins, rather than after costs are incurred, avoids a common source of post-hoc disputes.",
+      },
+    ],
+  },
+  {
+    slug: "low-appraisal-new-braunfels",
+    eyebrow: "BUYER GUIDE",
+    title: "What Happens If the Appraisal Comes in Low in New Braunfels?",
+    dek: "A low appraisal doesn't have to kill your deal. Here's what a low appraisal actually means, your real options, and how New Braunfels buyers typically resolve an appraisal gap.",
+    imageSrc: "/images/website-blog-low-appraisal.webp",
+    imageAlt: "A New Braunfels home exterior with a clipboard and measuring tape resting on the front steps, suggesting an appraisal in progress, no people visible.",
+    category: "Buyer Guide",
+    publishDate: "September 23, 2026",
+    isNew: true,
+    intro: "You've negotiated a price, gotten through the option period, and then the appraisal comes back lower than what you agreed to pay. It's one of the more stressful moments in a transaction, mostly because it feels like it came out of nowhere — but a low appraisal has a fairly standard set of resolutions, and understanding them before it happens (or as soon as it does) puts you back in control of the situation.",
+    sections: [
+      {
+        eyebrow: "THE BASICS",
+        heading: "What a Low Appraisal Actually Means",
+        body: "An appraisal is a licensed appraiser's independent opinion of a home's value, ordered by your lender to confirm the property is worth at least what you're financing. When the appraised value comes in below your contract price, that gap — the difference between what you agreed to pay and what the appraiser says the home is worth — is what your lender will actually finance against, not your contract price. A $400,000 contract with a $385,000 appraisal creates a $15,000 gap that has to be resolved somehow before closing.",
+      },
+      {
+        eyebrow: "WHY IT HAPPENS",
+        heading: "Why Appraisals Come in Low in a Market Like This",
+        body: "Appraisers rely on recent comparable sales, and in a fast-moving or rapidly appreciating market, actual closed sales data can lag behind what buyers are currently agreeing to pay — meaning a legitimately competitive, well-negotiated offer can still appraise below contract simply because the comps haven't caught up yet. It can also happen because a property has features that are hard to comp precisely (acreage, custom finishes, a unique lot), or, less often, because of a genuinely aggressive offer price in a bidding situation.",
+      },
+      {
+        eyebrow: "YOUR OPTIONS",
+        heading: "How Buyers and Sellers Actually Resolve an Appraisal Gap",
+        body: "There's no single fix — the right resolution depends on the size of the gap and how motivated each side is to keep the deal together.",
+        bulletPoints: [
+          "The buyer pays the difference in cash — bridging the gap between the appraised value and the contract price out of pocket, since lenders won't finance above the appraised value",
+          "The seller reduces the price to match the appraisal — common when the seller is motivated and the gap is reasonable relative to the overall price",
+          "Buyer and seller split the difference — a frequent middle-ground outcome, especially when both sides want the deal to close",
+          "The buyer requests a reconsideration of value — providing the appraiser with additional comparable sales data the original report may have missed, through the lender",
+          "The buyer walks away — if the contract includes an appraisal contingency and the parties can't agree on a resolution, the buyer can typically cancel and recover their earnest money",
+        ],
+      },
+      {
+        eyebrow: "PROTECTING YOURSELF",
+        heading: "Why the Appraisal Contingency Matters",
+        body: "An appraisal contingency in your contract is what actually protects your earnest money if the appraisal comes in low and no resolution can be reached — without it, walking away from a low appraisal can mean forfeiting your deposit. Waiving an appraisal contingency is sometimes used as a competitive strategy in multiple-offer situations, but it comes with real financial exposure if the appraisal comes in meaningfully under contract; this is a decision worth making deliberately with your agent, not by default.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Have a Plan Before You're In the Situation",
+        body: "The buyers who handle a low appraisal calmly are almost always the ones who understood the possibility going in and had already thought through which option they'd choose. Todd Spencer walks buyers through this exact scenario before an offer is written, not after an appraisal comes back low — including whether an appraisal contingency makes sense for your specific offer and financing situation.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What happens if the appraisal is lower than the offer?",
+        answer: "The gap between the appraised value and the contract price has to be resolved before closing — typically through the buyer paying the difference in cash, the seller reducing the price, both parties splitting the gap, a reconsideration-of-value request, or the buyer exercising an appraisal contingency to cancel the contract.",
+      },
+      {
+        question: "Can I still get my earnest money back if the appraisal comes in low?",
+        answer: "Generally yes, if your contract includes an appraisal contingency and no resolution can be reached with the seller. Without that contingency, walking away from a low appraisal can mean forfeiting your earnest money — which is why waiving it should be a deliberate decision, not a default.",
+      },
+      {
+        question: "Why do appraisals come in low in a fast-moving market?",
+        answer: "Appraisers rely on recent closed comparable sales, which can lag behind current buyer behavior in a rapidly appreciating market — a competitive, well-negotiated offer can still appraise below contract simply because the comps haven't caught up yet.",
+      },
+      {
+        question: "Can I challenge a low appraisal?",
+        answer: "Yes — you can request a reconsideration of value through your lender, providing the appraiser with additional comparable sales data that may not have been considered in the original report. This doesn't always change the outcome, but it's a legitimate first step before assuming the appraised value is final.",
+      },
+      {
+        question: "Should I waive the appraisal contingency to make my offer more competitive?",
+        answer: "It can make an offer more attractive to a seller, but it removes your protection if the appraisal comes in low, potentially exposing your earnest money. This is a decision to make deliberately with your agent based on your specific financing situation and how much cash you'd be able to bring to close a gap if needed — not a default move.",
+      },
+    ],
+  },
+  {
     slug: "long-term-rental-investment-new-braunfels",
     eyebrow: "INVESTMENT",
     title: "New Braunfels Long-Term Rental Investment Guide (2026)",
@@ -81,7 +235,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "A well-maintained New Braunfels rental home exterior with a neat lawn and a 'For Rent' sign, warm afternoon light, no people visible.",
     category: "Investment",
     publishDate: "September 19, 2026",
-    isNew: true,
     intro: "Most of the investor conversation around New Braunfels centers on short-term and vacation rentals — understandably, given the river tourism the city is known for. But a steadier, less operationally demanding strategy gets far less attention: buying and holding a property here as a traditional long-term rental. This guide covers why New Braunfels supports that strategy, what actually makes a property rent well to long-term tenants, and how the numbers and risk profile compare to short-term rental investing.",
     sections: [
       {
@@ -167,7 +320,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "A New Braunfels single-story home exterior with an American flag on the porch, warm morning light, no people visible.",
     category: "Buyer Guide",
     publishDate: "September 16, 2026",
-    isNew: true,
     intro: "New Braunfels sits close enough to the San Antonio Joint Base San Antonio installations to be a genuinely practical option for military families who'd rather live outside base housing — without giving up a manageable commute. Combined with a VA loan's real financial advantages, that makes this guide worth reading whether you're actively PCSing to the area or just starting to research. Here's how VA loans actually work, what's specific to buying in this market, and what sellers evaluating a VA offer should know.",
     sections: [
       {
@@ -1203,6 +1355,11 @@ export const journalPosts: JournalPost[] = [
             body: "Knowing the option period is seven days is not the same as knowing that it expires at 5:00 PM on a specific calendar date. Ask your agent to confirm the exact option period expiration — both date and time — in writing when the contract is executed. Put it in your calendar. If you are traveling or otherwise unavailable near the deadline, make sure your agent can reach you or is authorized to act on your behalf if termination becomes necessary. Missed deadlines are rare but expensive.",
           },
         ],
+      },
+      {
+        eyebrow: "RELATED",
+        heading: "The Appraisal Is a Separate Contingency",
+        body: "The option period protects you on condition and due diligence — the appraisal is a separate checkpoint later in the transaction that protects you on value. See [What Happens If the Appraisal Comes in Low in New Braunfels?](/blog/low-appraisal-new-braunfels) for how that contingency works and what your options are if it comes up.",
       },
     ],
     faqs: [
@@ -2622,6 +2779,11 @@ export const journalPosts: JournalPost[] = [
           "Rejection: the seller declines without a counter. This is less common but happens. Your agent may be able to find out why, which informs your next steps.",
           "Backup offer position: if the seller is already under contract, they may ask if you want to be in backup position. A backup offer executes automatically if the primary contract falls through — sometimes a smart play on a property you really want.",
         ],
+      },
+      {
+        eyebrow: "ONE MORE THING",
+        heading: "What If the Appraisal Comes in Low After Your Offer Is Accepted?",
+        body: "Winning the offer is only part of the transaction — the appraisal is the next hurdle, especially on a competitively-priced offer. See [What Happens If the Appraisal Comes in Low in New Braunfels?](/blog/low-appraisal-new-braunfels) for how that situation actually gets resolved if it comes up.",
       },
     ],
     faqs: [
@@ -5251,6 +5413,11 @@ export const journalPosts: JournalPost[] = [
         eyebrow: "SPECIAL SITUATIONS",
         heading: "Considering Selling Without an Agent?",
         body: "This guide assumes full-service representation. If you're weighing whether to sell FSBO instead, see [FSBO vs. Realtor in New Braunfels](/blog/fsbo-vs-realtor-new-braunfels) for an honest look at what a for-sale-by-owner seller actually saves and what they take on themselves.",
+      },
+      {
+        eyebrow: "SPECIAL SITUATIONS",
+        heading: "Selling as Part of a Divorce",
+        body: "A divorce adds legal and logistical questions this guide doesn't cover — whose signature is required, how Texas community property rules apply, and how to work with a co-seller you're no longer partnered with. See [Selling Your House During a Divorce in New Braunfels](/blog/divorce-selling-house-new-braunfels) for that specific process.",
       },
     ],
     faqs: [
