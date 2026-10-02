@@ -12,6 +12,8 @@ export type BlogArticle = {
   imageAlt: string;
   category: "Explore" | "Market Insights";
   href: string;
+  metaTitle?: string;
+  metaDescription?: string;
 };
 
 export type JournalSection = {
@@ -68,10 +70,78 @@ export type JournalPost = {
   sections: JournalSection[];
   faqs?: JournalFaq[];
   isNew?: boolean;
+  metaTitle?: string;
+  metaDescription?: string;
 };
 
 
 export const journalPosts: JournalPost[] = [
+  {
+    slug: "fall-home-maintenance-checklist-new-braunfels",
+    eyebrow: "HOMEOWNER GUIDE",
+    title: "Fall Home Maintenance Checklist for New Braunfels Homeowners",
+    dek: "Texas fall doesn't mean much cold, but it's the best time to get your home ready for the year ahead. A simple, local checklist for New Braunfels homeowners.",
+    metaTitle: "Fall Home Maintenance Checklist | New Braunfels, TX",
+    metaDescription: "A simple fall home maintenance checklist for New Braunfels homeowners, covering HVAC, sprinklers, gutters, freeze prep, property tax bills, and more.",
+    imageSrc: "/images/website-blog-home-insurance-new-braunfels.webp",
+    imageAlt: "New Braunfels Hill Country limestone home exterior in soft autumn afternoon light with mature oak trees and a tidy front entry, no people visible",
+    category: "Homeowner Guide",
+    publishDate: "October 2, 2026",
+    isNew: true,
+    intro: "Fall in New Braunfels doesn't look like fall in most of the country. We trade 100-degree afternoons for mild days and cool nights, and the leaves on the live oaks barely notice. But this season is still the best time to take care of your home. The heat is behind you, contractors are easier to book, and a few small tasks now can save you money and stress later. Here's a simple checklist for New Braunfels homeowners.",
+    sections: [
+      {
+        eyebrow: "HVAC",
+        heading: "Switch your HVAC over to heat",
+        body: "Your A/C has worked hard all summer. Swap the air filter, then turn on the heat on a mild day to make sure it works before you actually need it. A burning smell the first time is normal as dust burns off, but if it lingers, call a technician.",
+      },
+      {
+        eyebrow: "WATER",
+        heading: "Cut back your sprinklers",
+        body: "Lawns need much less water once temperatures drop. Adjust your sprinkler schedule now to save on your water bill and avoid overwatering. If your neighborhood or city has watering restrictions, check that your schedule still follows them.",
+      },
+      {
+        eyebrow: "ROOF & GUTTERS",
+        heading: "Clean your gutters and check the roof",
+        body: "Clear out debris from summer storms and falling leaves so rain can drain properly. While you're up there, or from the ground with binoculars, look for missing shingles or damage. Small roof issues are much easier to fix before they turn into leaks.",
+      },
+      {
+        eyebrow: "FREEZE PREP",
+        heading: "Get ready for a surprise freeze",
+        body: "Hard freezes don't happen often here, but when they do, they can cause real damage. Buy faucet covers before you need them, know where your main water shutoff is, and insulate any exposed pipes in the garage, attic, or outside walls.",
+      },
+      {
+        eyebrow: "SAFETY",
+        heading: "Test your smoke and carbon monoxide detectors",
+        body: "Press the test button on each one and replace the batteries. If you have gas appliances or a fireplace, a working carbon monoxide detector is especially important as you start using the heat.",
+      },
+      {
+        eyebrow: "FIREPLACE",
+        heading: "Check the fireplace before the first fire",
+        body: "If you have a wood-burning fireplace, have the chimney inspected and cleaned before you use it. Make sure the damper opens and closes properly.",
+      },
+      {
+        eyebrow: "PROPERTY TAXES",
+        heading: "Watch for your property tax bill",
+        body: "Texas [property tax bills](/blog/new-braunfels-property-tax-guide) typically go out in the fall. When yours arrives, review it and make sure your homestead exemption is showing. If you bought your home recently and haven't applied yet, check with your county appraisal district.",
+      },
+      {
+        eyebrow: "INSURANCE",
+        heading: "Review your homeowner's insurance",
+        body: "If you made updates, added a pool, or bought anything valuable this year, make sure your [coverage](/blog/home-insurance-new-braunfels-texas) still fits your home.",
+      },
+      {
+        eyebrow: "OUTDOORS",
+        heading: "Prep your outdoor spaces",
+        body: "Clean and store summer gear you won't use, check outdoor lighting along walkways, and trim branches that hang over the roof or touch the house.",
+      },
+      {
+        eyebrow: "WRAP-UP",
+        heading: "A little now saves a lot later",
+        body: "None of these tasks takes long, but together they help your home stay comfortable, safe, and in good shape all year. If you need a recommendation for a trusted HVAC company, roofer, plumber, or handyman in New Braunfels, I'm always happy to share the people I trust.",
+      },
+    ],
+  },
   {
     slug: "divorce-selling-house-new-braunfels",
     eyebrow: "SELLER GUIDE",
@@ -167,7 +237,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "Close-up of a hand signing a real estate contract on a wooden desk with a pen, house keys, and natural window light in a Texas home",
     category: "Buyer Guide",
     publishDate: "September 23, 2026",
-    isNew: true,
     intro: "You've negotiated a price, gotten through the option period, and then the appraisal comes back lower than what you agreed to pay. It's one of the more stressful moments in a transaction, mostly because it feels like it came out of nowhere — but a low appraisal has a fairly standard set of resolutions, and understanding them before it happens (or as soon as it does) puts you back in control of the situation.",
     sections: [
       {
@@ -6753,6 +6822,8 @@ export function findBlogArticle(slug: string): BlogArticle | null {
       imageAlt: fromJournal.imageAlt,
       category: fromJournal.category as "Market Insights" | "Explore",
       href: '/blog/${slug}',
+      metaTitle: fromJournal.metaTitle,
+      metaDescription: fromJournal.metaDescription,
     };
   }
   return null;

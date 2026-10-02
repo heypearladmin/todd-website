@@ -57,11 +57,11 @@ export async function generateMetadata({
   const article = findBlogArticle(slug);
   if (!article) return {};
   const url = `${site.websiteUrl}/blog/${slug}`;
-  const ogTitle = truncate(article.title, 60);
-  const metaDesc = truncate(article.dek, 160);
-  const twDesc = truncate(article.dek, 125);
+  const ogTitle = truncate(article.metaTitle ?? article.title, 60);
+  const metaDesc = article.metaDescription ?? truncate(article.dek, 160);
+  const twDesc = truncate(article.metaDescription ?? article.dek, 125);
   return {
-    title: article.title,
+    title: article.metaTitle ? { absolute: article.metaTitle } : article.title,
     description: metaDesc,
     alternates: { canonical: url },
     openGraph: {
