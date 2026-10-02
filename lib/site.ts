@@ -35,7 +35,7 @@ export const site = {
   // Social
   social: {
     facebook: "https://www.facebook.com/ToddSpencerNewBraunfelsRealtor",
-    instagram: "https://www.instagram.com/toddspencer.realtor",
+    instagram: "https://www.instagram.com/toddspencerrealtor",
     linkedin: "https://www.linkedin.com/in/todd-spencer-411810b0/",
     youtube: "https://www.youtube.com/@ToddSpencer-x7b",
     zillow: "https://www.zillow.com/profile/todd_spencer3",

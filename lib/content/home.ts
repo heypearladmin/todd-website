@@ -57,7 +57,7 @@ export const videoAuthority = {
   title: "Field notes you can watch.",
   dek: "Short, honest videos from around town. Market reads, neighborhood walks, community spotlights, and friendly business features. New episodes most weeks.",
   primaryCta: { label: "Watch on YouTube", href: "https://www.youtube.com/@ToddSpencer-x7b" },
-  secondaryCta: { label: "Follow on Instagram", href: "https://www.instagram.com/toddspencer.realtor" },
+  secondaryCta: { label: "Follow on Instagram", href: "https://www.instagram.com/toddspencerrealtor" },
 } as const;
 
 export const videoCards: VideoCard[] = [
@@ -92,7 +92,7 @@ export const videoCards: VideoCard[] = [
     posterAlt:
       "Cinematic still of golden hour float on the Comal River with cypress trees and gentle ripples.",
     runtime: "1 min",
-    href: "https://www.instagram.com/toddspencer.realtor",
+    href: "https://www.instagram.com/toddspencerrealtor",
   },
 ];
 
