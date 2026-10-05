@@ -19,9 +19,9 @@ const IDX_DOMAIN = "todd.homesforeveryday.com";
 /**
  * TEMPORARY: the IDX Broker widget below is currently broken (see internal
  * notes). While true, this renders a manually-built listings grid instead —
- * currently just 130 Water Park Rd, added one listing at a time as each is
- * manually rebuilt. Flip back to false to restore the live IDX widget
- * exactly as it was; none of the widget code below has been removed.
+ * the listings in lib/content/listings.ts. Flip back to false to restore the
+ * live IDX widget exactly as it was; none of the widget code below has been
+ * removed.
  */
 const IDX_TEMPORARILY_DISABLED = true;
 
