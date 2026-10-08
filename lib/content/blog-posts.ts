@@ -77,6 +77,233 @@ export type JournalPost = {
 
 export const journalPosts: JournalPost[] = [
   {
+    slug: "fha-loans-new-braunfels",
+    eyebrow: "BUYER GUIDE",
+    title: "FHA Loans in New Braunfels: Requirements, Costs, and Whether One Fits You",
+    dek: "A plain-English look at FHA loans for New Braunfels buyers: the low down payment, the mortgage insurance trade-off, the property rules, and who it works best for.",
+    metaTitle: "FHA Loans in New Braunfels, TX | Buyer Guide",
+    metaDescription: "How FHA loans work for New Braunfels home buyers: down payment, credit, mortgage insurance, property standards, and how to compete with an FHA offer.",
+    imageSrc: "/images/website-blog-first-time-homebuyer.webp",
+    imageAlt: "Young couple standing in front of a new home in New Braunfels, Texas, holding keys and smiling on a sunny afternoon",
+    category: "Buyer Guide",
+    publishDate: "October 8, 2026",
+    isNew: true,
+    intro: "An FHA loan is one of the most common ways first-time buyers get into a home in New Braunfels, mostly because it asks for less cash up front and is more forgiving about credit than many conventional loans. It is not automatically the cheapest option, though, and it comes with its own rules about the property itself. This guide covers how FHA loans actually work, what they cost over time, and how to make an FHA offer land well with sellers. Loan limits, insurance rates, and guidelines change, so treat the numbers here as general orientation and confirm current figures with a lender.",
+    sections: [
+      {
+        eyebrow: "THE BASICS",
+        heading: "What an FHA Loan Is",
+        body: "An FHA loan is a mortgage insured by the Federal Housing Administration. You borrow from a regular FHA-approved lender, and the government insurance protects that lender if the loan goes bad. Because of that protection, lenders can approve buyers with smaller down payments and lower credit scores than they might otherwise accept. The insurance is not free, and you pay for it, which is the main trade-off covered below.",
+      },
+      {
+        eyebrow: "WHAT YOU NEED",
+        heading: "Typical FHA Requirements",
+        body: "Lenders set their own overlays on top of FHA's minimums, so the exact bar varies from lender to lender. In general terms:",
+        bulletPoints: [
+          "Down payment: as little as 3.5% with a credit score of roughly 580 or higher; a larger down payment, around 10%, is generally required for scores between 500 and 579, and many lenders will not go that low",
+          "Debt-to-income ratio: lenders commonly look for your total monthly debts to stay under roughly 43% of income, with approval sometimes possible higher when other factors are strong",
+          "Steady income and employment history, usually about two years, documented with pay stubs, W-2s, or tax returns",
+          "The home must be your primary residence; FHA loans are not available for investment properties or vacation homes",
+          "Down payment funds can come from savings, gifts from family, or down payment assistance programs, as long as the source is documented",
+        ],
+      },
+      {
+        eyebrow: "THE TRADE-OFF",
+        heading: "What an FHA Loan Really Costs",
+        body: "The low down payment is the draw, but mortgage insurance is the cost of it. FHA loans carry two pieces of mortgage insurance premium (MIP).",
+        subsections: [
+          {
+            heading: "Upfront MIP",
+            body: "An upfront premium, currently 1.75% of the loan amount, is charged at closing. Most buyers roll it into the loan rather than paying it in cash, which slightly raises the balance you finance.",
+          },
+          {
+            heading: "Annual MIP",
+            body: "An ongoing annual premium is divided into your monthly payment. The rate depends on your loan size, term, and down payment. With a minimum down payment, MIP typically lasts for the life of the loan, so the main way to remove it is to refinance into a different loan once you have enough equity. With 10% or more down, it can drop off after 11 years.",
+          },
+          {
+            heading: "How It Compares to Conventional",
+            body: "A conventional loan with a small down payment also carries private mortgage insurance (PMI), but PMI can usually be cancelled once you reach about 20% equity. Buyers with strong credit often find a conventional loan with PMI costs less per month than FHA. Buyers with lower scores or thinner savings often find FHA is the better deal, since PMI pricing gets expensive as credit drops. The only way to know for your situation is to have a lender price both side by side.",
+          },
+        ],
+      },
+      {
+        eyebrow: "LOAN LIMITS",
+        heading: "FHA Loan Limits in Comal County",
+        body: "HUD sets FHA loan limits by county each year. The New Braunfels area sits in a mid-range market, so the limit is not the highest in the country but is generally enough for a large share of the homes on the market here. Check the current limit with your lender before you shop, especially if you are aiming near the upper end. If you want a sense of what a given price looks like as a monthly payment, see [How Much House Can You Afford in New Braunfels](/blog/how-much-house-can-you-afford-new-braunfels).",
+      },
+      {
+        eyebrow: "THE HOME",
+        heading: "FHA Property Standards",
+        body: "FHA does not only evaluate the borrower, it evaluates the house. The FHA appraiser checks the home against minimum property standards covering safety, soundness, and security. Peeling paint on older homes, a failing roof, a broken HVAC system, or missing handrails can all come up and may need to be fixed before closing. In practice this means FHA buyers should be thoughtful about fixer-uppers, since a home that needs serious work can fail the appraisal's condition requirements even if the price is right. A separate inspection is still worth doing, and the guide on [home inspections in New Braunfels](/blog/home-inspection-new-braunfels-texas) explains what to expect.",
+      },
+      {
+        eyebrow: "COMPETING",
+        heading: "Will Sellers Take an FHA Offer?",
+        body: "Yes, and most sellers do not think twice about it. Some sellers or their agents worry that FHA deals are slower or more likely to fall through because of the added appraisal requirements. You can ease that concern with a strong pre-approval letter from a lender who is known locally for closing on time, a reasonable option period, and a clean, well-documented offer. Our guide to [making a winning offer in New Braunfels](/blog/winning-offer-new-braunfels-texas) covers how earnest money and option periods work in Texas. If the appraisal comes in below the contract price, the options are the same as with any financing; see [What Happens If the Appraisal Comes in Low](/blog/low-appraisal-new-braunfels).",
+      },
+      {
+        eyebrow: "ASSISTANCE",
+        heading: "Seller Help and Down Payment Assistance",
+        body: "FHA allows sellers to contribute toward your closing costs, up to a limit set by the program. That can be a useful negotiating tool when cash is tight. Down payment assistance programs available through Texas housing agencies often pair with FHA loans, and each has its own income limits and requirements. The [First-Time Homebuyer Guide](/blog/first-time-homebuyer-new-braunfels) walks through how these programs fit into the buying timeline, and [closing costs for buyers in Texas](/blog/closing-costs-new-braunfels-texas) shows what you will be paying at the table.",
+      },
+      {
+        eyebrow: "BEFORE YOU DECIDE",
+        heading: "Who an FHA Loan Fits Best",
+        body: "An FHA loan tends to work well in a few situations.",
+        bulletPoints: [
+          "You have limited savings for a down payment and want to keep your cash in reserve",
+          "Your credit score is in the lower or middle range and a conventional loan would be priced poorly",
+          "You are buying a move-in-ready home, rather than one that needs substantial repair",
+          "You plan to stay a while, or to refinance later when your credit and equity improve",
+        ],
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Get Both Numbers Before You Decide",
+        body: "The right loan is the one that fits your finances and the home you want, not the one with the most familiar name. Todd Spencer works with local lenders who can compare FHA, conventional, and other options side by side for your situation, so you can see the real monthly cost before you start touring homes. If you are a veteran, take a look at [VA home loans in New Braunfels](/blog/va-home-loans-new-braunfels) as well, since VA often beats both.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What credit score do you need for an FHA loan in Texas?",
+        answer: "FHA's general minimum is around 580 for the lowest 3.5% down payment, with a larger down payment, roughly 10%, required for scores from 500 to 579. In practice many lenders set their own higher minimums, so the score you actually need depends on the lender.",
+      },
+      {
+        question: "How much is the down payment on an FHA loan?",
+        answer: "As little as 3.5% of the purchase price when your credit score meets the standard minimum. That money can come from savings, a documented gift from family, or an eligible down payment assistance program.",
+      },
+      {
+        question: "Does FHA mortgage insurance ever go away?",
+        answer: "It depends on your down payment. With the minimum down payment it generally lasts for the life of the loan, and the usual way to get rid of it is to refinance. With 10% or more down, it typically drops off after 11 years.",
+      },
+      {
+        question: "Can I use an FHA loan to buy a fixer-upper in New Braunfels?",
+        answer: "A standard FHA loan requires the home to meet minimum property standards at appraisal, so a home needing major repairs can be a problem. FHA also offers a renovation loan option that rolls repair costs into the mortgage, which is worth asking a lender about.",
+      },
+      {
+        question: "Is FHA or conventional better for a first-time buyer?",
+        answer: "Neither is better for everyone. Buyers with strong credit often pay less per month with a conventional loan and PMI, while buyers with lower scores or less savings often come out ahead with FHA. A lender can price both for your situation so you can compare.",
+      },
+      {
+        question: "Can sellers pay closing costs on an FHA loan?",
+        answer: "Yes, FHA permits seller contributions toward a buyer's closing costs up to a program limit. It is a common negotiating tool, and your agent can help you decide when to ask for it.",
+      },
+    ],
+  },
+  {
+    slug: "price-your-home-new-braunfels",
+    eyebrow: "SELLER GUIDE",
+    title: "How to Price Your Home in New Braunfels (and Why Overpricing Backfires)",
+    dek: "How a New Braunfels home actually gets priced: comparable sales, condition, timing, and why the first two weeks on the market matter more than most sellers expect.",
+    metaTitle: "How to Price Your Home in New Braunfels, TX",
+    metaDescription: "How to price your New Braunfels home: using comparable sales, avoiding overpricing, understanding price brackets, and what to do if the home isn't getting showings.",
+    imageSrc: "/images/website-blog-market-report-2026.webp",
+    imageAlt: "Aerial view of New Braunfels Hill Country residential corridor at soft afternoon light",
+    category: "Seller Guide",
+    publishDate: "October 6, 2026",
+    isNew: true,
+    intro: "Pricing is the one decision in a home sale that affects almost every other part of it: how many buyers see the home, how many offers you get, whether the appraisal holds up, and how much you net at closing. Most sellers know their price matters, but fewer realize how much of the outcome is shaped in the first two weeks on the market. This guide explains how pricing really works in New Braunfels, where sellers tend to go wrong, and how to set a number you can defend.",
+    sections: [
+      {
+        eyebrow: "THE FOUNDATION",
+        heading: "Price Comes From Comparable Sales, Not From What You Need",
+        body: "A home is worth what a buyer will pay and a lender will appraise it for. Neither cares what you paid, what you owe, what you spent on a renovation, or what you need to buy your next home. The most reliable starting point is a comparative market analysis built from recent sales of similar homes nearby, ideally sold within the last few months, with similar size, age, condition, lot, and location. Active listings and pending sales help show what you are competing against, but closed sales show what buyers and lenders actually agreed to.",
+      },
+      {
+        eyebrow: "LOCAL FACTORS",
+        heading: "What Moves Value in New Braunfels Specifically",
+        body: "Comparable sales work best when the comparisons are genuinely comparable, and New Braunfels has a lot of variation inside a small area.",
+        bulletPoints: [
+          "Location and school zoning: a home in one neighborhood can price very differently from a similar one a few miles away; see the [school districts guide](/blog/new-braunfels-school-districts-guide) for why boundaries matter",
+          "Lot size, acreage, and views, which are hard to compare and where a local agent's judgment matters most",
+          "HOA fees, MUD or PID taxes, and the total tax rate, which change what a buyer's monthly payment looks like; our [property tax guide](/blog/new-braunfels-property-tax-guide) explains the difference",
+          "Flood zone status and insurance cost, which buyers increasingly check; see the [flood zone guide](/blog/new-braunfels-flood-zone-guide)",
+          "Condition and updates, since a move-in-ready home and a dated one in the same subdivision can sit far apart",
+        ],
+      },
+      {
+        eyebrow: "THE FIRST TWO WEEKS",
+        heading: "Why the Opening Price Matters So Much",
+        body: "A new listing gets its biggest burst of attention right after it goes live. Buyers who have been waiting for something in their range, and agents who have clients searching, see it right away. If the price is right, that is when you are most likely to get strong showings and competitive offers. If the price is too high, those same buyers look, compare it to similar homes priced lower, and move on, often without ever scheduling a visit. By the time you reduce the price, the home has been seen by many of the people who would have been interested.",
+      },
+      {
+        eyebrow: "THE COMMON MISTAKE",
+        heading: "Why Overpricing Costs You",
+        body: "The usual reasoning is that you can start high and negotiate down. In practice it often works the other way.",
+        subsections: [
+          {
+            heading: "Fewer Showings and Less Leverage",
+            body: "Buyers filter searches by price range, and they judge value by comparing homes. An overpriced home makes nearby, better-priced homes look like better deals, and your listing becomes the comparison that sells someone else's house.",
+          },
+          {
+            heading: "The Longer It Sits, the More Buyers Wonder Why",
+            body: "As days on market add up, buyers start to assume something is wrong with the home, even if the only issue is the price. Eventual offers tend to come in lower and with more negotiation than they would have at a realistic starting price.",
+          },
+          {
+            heading: "The Appraisal Problem",
+            body: "A buyer may agree to an inflated price, but the lender will only finance up to the appraised value. If the appraisal comes in low, the deal has to be renegotiated or fall apart; see [What Happens If the Appraisal Comes in Low](/blog/low-appraisal-new-braunfels) for how that plays out.",
+          },
+        ],
+      },
+      {
+        eyebrow: "SEARCH THRESHOLDS",
+        heading: "Pay Attention to Price Brackets",
+        body: "Online search tools let buyers set price ranges, and many choose round numbers. A home listed a little above a common cutoff may not show up for the buyers who set their maximum just below it. Sometimes a modest adjustment puts your home in front of a much larger group of searchers. This is one of the places where local experience helps, because the meaningful thresholds in New Braunfels are not the same as in Austin or San Antonio.",
+      },
+      {
+        eyebrow: "CONDITION",
+        heading: "How Condition and Repairs Change the Price",
+        body: "Price and condition are linked. A home that shows well and is clean, decluttered, and maintained supports a stronger price than one that does not. Before listing, it is worth deciding what to fix and what to leave; our guides on [staging and pre-listing prep](/blog/home-staging-prep-checklist-new-braunfels) and [repairing versus selling as-is](/blog/repair-or-sell-as-is-new-braunfels) walk through how to think about it. Remember that your price should reflect the home as it stands on the day buyers tour it.",
+      },
+      {
+        eyebrow: "TIMING",
+        heading: "Market Conditions and Season",
+        body: "Pricing strategy should reflect where the market is right now, not where it was a year ago. Inventory levels, interest rates, and how quickly similar homes are going under contract all affect how aggressive or conservative to be. Seasonal patterns matter too; see [the best time to buy or sell in New Braunfels](/blog/best-time-to-buy-sell-home-new-braunfels) and our [2026 market report](/blog/2026-new-braunfels-real-estate-market-report) for context.",
+      },
+      {
+        eyebrow: "ADJUSTING",
+        heading: "What to Do If You're Not Getting Showings or Offers",
+        body: "The market tells you what it thinks of your price, and the signals are fairly clear. If a home has plenty of online views but few showings, the price or the photos are probably the problem. If it has showings but no offers, the feedback usually points to price relative to condition. If the first couple of weeks pass quietly, an early, meaningful adjustment tends to work better than a series of small ones, since small cuts rarely change what buyers see. Ask your agent for showing feedback, activity numbers, and updated comparables so the decision rests on data rather than frustration.",
+      },
+      {
+        eyebrow: "NET PROCEEDS",
+        heading: "Price Is Not What You Take Home",
+        body: "A strong price still has to clear costs. Commission, payoff, prorated taxes, title fees, and any repair or concession negotiations all come out before the check. Run the numbers before you pick your price, using [Seller Closing Costs in New Braunfels](/blog/seller-closing-costs-new-braunfels) as a guide, so you know what each price actually puts in your pocket.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Get a Price You Can Defend",
+        body: "Todd Spencer builds each listing price from local comparable sales, current competition, and the home's actual condition, and explains the reasoning so you can see why the number is what it is. If you are thinking about selling, start with a [home valuation](/new-braunfels-home-valuation), or read the full [guide to selling a home in New Braunfels](/blog/selling-home-new-braunfels-guide).",
+      },
+    ],
+    faqs: [
+      {
+        question: "How do I know what my house is worth in New Braunfels?",
+        answer: "The most reliable method is a comparative market analysis based on recent closed sales of similar nearby homes, adjusted for size, condition, lot, and location. Online estimates can be a rough starting point, but they miss details like condition, updates, and lot features.",
+      },
+      {
+        question: "Is it better to price high and come down, or price low?",
+        answer: "Pricing high usually costs more than it gains. A realistic price draws the most attention in the first two weeks, which is when you are most likely to get strong showings and competing offers. Overpriced homes tend to sit and then sell for less after price reductions.",
+      },
+      {
+        question: "How long should I wait before reducing my price?",
+        answer: "If the first couple of weeks produce few showings or no offers, that is useful feedback. An early, meaningful adjustment usually works better than a series of small reductions, and your agent can show you the activity data to support the decision.",
+      },
+      {
+        question: "Does a renovation increase what I can ask?",
+        answer: "Sometimes, but rarely dollar for dollar. Buyers and appraisers value updates based on comparable sales, not on what you spent. A local agent can tell you which improvements buyers in your area actually pay more for.",
+      },
+      {
+        question: "Why does the appraisal matter if a buyer agrees to my price?",
+        answer: "A buyer's lender will only finance up to the appraised value. If the appraisal comes in below your contract price, the gap has to be resolved by a price reduction, the buyer paying the difference, or a combination, or the deal can fall through.",
+      },
+      {
+        question: "What is a comparative market analysis?",
+        answer: "A comparative market analysis, or CMA, is a report an agent prepares using recent sales, pending sales, and current listings of similar homes nearby to estimate a competitive list price. It is not a formal appraisal, but it is the standard basis for pricing a listing.",
+      },
+    ],
+  },
+  {
     slug: "fall-home-maintenance-checklist-new-braunfels",
     eyebrow: "HOMEOWNER GUIDE",
     title: "Fall Home Maintenance Checklist for New Braunfels Homeowners",
@@ -87,7 +314,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "New Braunfels Hill Country limestone home exterior in soft autumn afternoon light with mature oak trees and a tidy front entry, no people visible",
     category: "Homeowner Guide",
     publishDate: "October 2, 2026",
-    isNew: true,
     intro: "Fall in New Braunfels doesn't look like fall in most of the country. We trade 100-degree afternoons for mild days and cool nights, and the leaves on the live oaks barely notice. But this season is still the best time to take care of your home. The heat is behind you, contractors are easier to book, and a few small tasks now can save you money and stress later. Here's a simple checklist for New Braunfels homeowners.",
     sections: [
       {
@@ -151,7 +377,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "A well-staged New Braunfels home exterior with manicured lawn, warm afternoon light, and a wooden privacy fence typical of Texas Hill Country neighborhoods",
     category: "Seller Guide",
     publishDate: "September 26, 2026",
-    isNew: true,
     intro: "Selling a house is stressful enough on its own. Selling one in the middle of a divorce adds a layer most sellers have never had to think through — who has the legal authority to sell, how Texas's community property rules affect the split, and how to work with someone who used to be your partner in every decision about the home you're now trying to sell together. This guide covers what actually needs to happen, in a practical order, without wading into legal advice that should come from your own attorney.",
     sections: [
       {
@@ -425,7 +650,7 @@ export const journalPosts: JournalPost[] = [
       {
         eyebrow: "NEXT STEP",
         heading: "Work With an Agent Who Understands VA Transactions",
-        body: "VA transactions have specific mechanics — entitlement verification, MPR-aware home selection, and closing cost structuring — that benefit from an agent who's actually worked them before, not just heard of them. Todd Spencer works with military buyers relocating to the New Braunfels area regularly and can help evaluate neighborhoods against your actual commute, not just a map estimate.",
+        body: "VA transactions have specific mechanics — entitlement verification, MPR-aware home selection, and closing cost structuring — that benefit from an agent who's actually worked them before, not just heard of them. Todd Spencer works with military buyers relocating to the New Braunfels area regularly and can help evaluate neighborhoods against your actual commute, not just a map estimate. If you are not a veteran, see [FHA Loans in New Braunfels](/blog/fha-loans-new-braunfels) for another low-down-payment option.",
       },
     ],
     faqs: [
@@ -5369,7 +5594,7 @@ export const journalPosts: JournalPost[] = [
       {
         eyebrow: "PRICING STRATEGY",
         heading: "Getting the Price Right from Day One",
-        body: "Overpricing is the single most expensive mistake a New Braunfels seller can make. Buyers in the $350,000–$550,000 range — the heart of the Comal County market in 2026 — are well-informed, pre-approved, and comparing your home against five others the same afternoon. A listing that sits more than three weeks without an offer signals something is wrong, and price is almost always the answer.",
+        body: "Overpricing is the single most expensive mistake a New Braunfels seller can make. Buyers in the $350,000–$550,000 range — the heart of the Comal County market in 2026 — are well-informed, pre-approved, and comparing your home against five others the same afternoon. A listing that sits more than three weeks without an offer signals something is wrong, and price is almost always the answer. For a deeper look at how to set the number, see [How to Price Your Home in New Braunfels](/blog/price-your-home-new-braunfels).",
         subsections: [
           {
             heading: "How Comparable Sales Actually Work",

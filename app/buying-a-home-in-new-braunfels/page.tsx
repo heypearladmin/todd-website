@@ -279,6 +279,7 @@ export default function BuyingAHomeInNewBraunfelsPage() {
               { href: "/blog/home-inspection-new-braunfels-texas", label: "Home Inspections", dek: "What Texas inspectors check, and what's specific to Comal County." },
               { href: "/blog/closing-costs-new-braunfels-texas", label: "Closing Costs", dek: "What buyers actually pay at the closing table in Texas." },
               { href: "/blog/new-construction-vs-resale-new-braunfels", label: "New Construction vs. Resale", dek: "How to decide between a new build and an established home." },
+              { href: "/blog/fha-loans-new-braunfels", label: "FHA Loans", dek: "Low down payment, mortgage insurance, and property rules — and whether FHA fits you." },
               { href: "/blog/va-home-loans-new-braunfels", label: "VA Home Loans", dek: "How VA loans work, and what military buyers should know about this market." },
             ].map((g) => (
               <Link key={g.href} href={g.href} className="group block rounded-[20px] border border-ink/[0.08] bg-paper p-6 transition-shadow duration-300 hover:shadow-lift">
