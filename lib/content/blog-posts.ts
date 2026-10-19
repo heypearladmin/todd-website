@@ -77,6 +77,228 @@ export type JournalPost = {
 
 export const journalPosts: JournalPost[] = [
   {
+    slug: "rate-buydowns-seller-concessions-new-braunfels",
+    eyebrow: "BUYER GUIDE",
+    title: "Rate Buydowns and Seller Concessions in New Braunfels: How They Work",
+    dek: "How buyers can use seller-paid closing costs and mortgage rate buydowns to lower cash needed or monthly payments, with worked examples and the limits that apply.",
+    metaTitle: "Rate Buydowns & Seller Concessions | New Braunfels, TX",
+    metaDescription: "How mortgage rate buydowns and seller concessions work for New Braunfels buyers: temporary vs. permanent buydowns, concession limits by loan type, and when each makes sense.",
+    imageSrc: "/images/website-blog-affordability-guide.webp",
+    imageAlt: "Calculator, house keys, and mortgage paperwork on a wooden table in warm natural light",
+    category: "Buyer Guide",
+    publishDate: "October 19, 2026",
+    isNew: true,
+    intro: "When buyers talk about affording a home, the conversation usually stops at the price. But two tools can change what you actually pay without changing the price much at all: seller concessions, which cover some of your closing costs, and rate buydowns, which lower your interest rate for a period or for the life of the loan. Both are common in New Braunfels, especially with builders, and both are easy to misunderstand. This guide explains how they work, what the limits are, and how to decide whether either belongs in your offer. Programs, limits, and rates change, so confirm current details with your lender.",
+    sections: [
+      {
+        eyebrow: "THE BASICS",
+        heading: "What a Seller Concession Is",
+        body: "A seller concession, sometimes called a seller credit or seller-paid closing costs, is an agreement written into the contract that the seller will pay part of the buyer's costs at closing. It does not give you cash. It reduces what you need to bring to the table, and it can be applied to things like lender fees, title charges, prepaid items such as taxes and insurance, or a rate buydown. Concessions are negotiated like any other term, and they usually come with a higher price or a tradeoff somewhere else in the deal.",
+      },
+      {
+        eyebrow: "THE LIMITS",
+        heading: "How Much Can a Seller Contribute?",
+        body: "Lenders cap how much a seller can contribute, and the cap depends on the loan type. These are the general limits, though your lender will confirm the current numbers.",
+        bulletPoints: [
+          "Conventional: typically 3% of the price with less than 10% down, 6% with 10% to 25% down, and 9% with more than 25% down; the limit is lower for investment properties",
+          "FHA: up to 6% of the price; see [FHA Loans in New Braunfels](/blog/fha-loans-new-braunfels) for more on how FHA works",
+          "VA: up to 4% of the loan amount for concessions beyond the buyer's normal closing costs; see [VA Home Loans in New Braunfels](/blog/va-home-loans-new-braunfels)",
+          "Concessions generally cannot exceed the buyer's actual closing costs, so a credit larger than your costs does not turn into a refund",
+        ],
+      },
+      {
+        eyebrow: "RATE BUYDOWNS",
+        heading: "Two Kinds of Buydown",
+        body: "A buydown trades money up front for a lower interest rate. There are two main versions, and they work very differently.",
+        subsections: [
+          {
+            heading: "Temporary Buydown",
+            body: "A temporary buydown lowers your rate for the first year or two, then it returns to the note rate. In a 2-1 buydown, the rate is 2 percentage points lower in year one and 1 point lower in year two, then it steps up to the full rate for the remaining term. The money to cover the difference is paid at closing and held in an escrow account that supplements your payments. The seller or builder often funds it. You qualify for the loan at the full note rate, and the lower payment is a temporary benefit, not a permanent change.",
+          },
+          {
+            heading: "Permanent Buydown (Discount Points)",
+            body: "Paying discount points at closing lowers your rate for the life of the loan. One point costs 1% of the loan amount, and each point typically lowers the rate by roughly a quarter of a percentage point, though the exact reduction varies by lender and market. It costs more up front, but the savings continue every month for as long as you keep the loan.",
+          },
+        ],
+      },
+      {
+        eyebrow: "A WORKED EXAMPLE",
+        heading: "What the Numbers Look Like",
+        body: "These examples are illustrative only, using a $360,000 loan on a 30-year fixed mortgage at a 6.5% note rate, with principal and interest only. Actual rates, costs, and payments will differ.",
+        bulletPoints: [
+          "At 6.5% with no buydown, principal and interest is about $2,275 per month",
+          "With a 2-1 buydown, payments would be about $1,824 in year one and $2,044 in year two, then $2,275 afterward; the total savings are about $8,200, which is roughly what the seller or builder would need to fund",
+          "With one discount point costing $3,600 that lowers the rate to 6.25%, the payment drops to about $2,217, a savings of about $59 per month; it would take roughly five years to recoup the cost, so it only pays off if you stay in the home and keep the loan that long",
+        ],
+      },
+      {
+        eyebrow: "THE CHOICE",
+        heading: "Buydown, Price Reduction, or Closing Cost Credit?",
+        body: "When a seller is willing to give up some money, there are a few ways to spend it, and the best one depends on your goals.",
+        bulletPoints: [
+          "A lower price reduces your loan, your payment, your property tax basis, and your down payment, and it is permanent; it does not depend on a lender allowing a credit",
+          "A temporary buydown eases the first years of payments, which can help if you expect your income to rise or plan to refinance if rates fall; it does nothing if rates stay the same and you cannot afford the full payment",
+          "A permanent buydown suits buyers who plan to keep the loan for a long time",
+          "A closing cost credit helps most when your cash is limited and you want to keep savings in reserve",
+        ],
+      },
+      {
+        eyebrow: "WATCH-OUTS",
+        heading: "Appraisal and Contract Details",
+        body: "Concessions can raise the price, and the home still has to appraise at that price; see [What Happens If the Appraisal Comes in Low](/blog/low-appraisal-new-braunfels). Hoping to refinance later is a plan, not a guarantee, since future rates and your qualifying situation could differ. Be careful, too, about comparing two offers on price alone; an offer with a higher price and a seller credit may net the seller about the same as a lower one with none. See [Making a Winning Offer in New Braunfels](/blog/winning-offer-new-braunfels-texas) for how sellers weigh offers beyond the headline number.",
+      },
+      {
+        eyebrow: "NEW CONSTRUCTION",
+        heading: "Builder Incentives Work a Little Differently",
+        body: "Builders frequently advertise buydowns and closing cost help, and some tie the best incentives to using their preferred lender. Compare the lender's rate and fees against another quote before you accept, since an incentive is only a deal if the total cost holds up. Our guide to [new construction versus resale](/blog/new-construction-vs-resale-new-braunfels) covers other questions to ask a builder.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Run the Numbers Before You Write the Offer",
+        body: "The right structure depends on your cash, your loan, and how long you plan to stay. Todd Spencer works with local lenders who can model a few versions of your offer side by side, so you can see what each one costs and saves before you commit. For the bigger picture on budgeting, start with [How Much House Can You Afford in New Braunfels](/blog/how-much-house-can-you-afford-new-braunfels) and [closing costs for buyers in Texas](/blog/closing-costs-new-braunfels-texas).",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is a seller concession?",
+        answer: "A seller concession is an agreement in the contract for the seller to pay part of the buyer's closing costs. It reduces the cash the buyer needs at closing but does not give the buyer money, and it is capped by the loan type.",
+      },
+      {
+        question: "How much can a seller pay toward closing costs?",
+        answer: "It depends on the loan. Conventional loans generally allow 3%, 6%, or 9% depending on the down payment, FHA allows up to 6%, and VA allows up to 4% for concessions beyond normal closing costs. Your lender confirms the exact current limits.",
+      },
+      {
+        question: "What is a 2-1 buydown?",
+        answer: "A 2-1 buydown is a temporary rate reduction of 2 percentage points in the first year and 1 point in the second year, after which the rate returns to the full note rate. The cost is paid up front, often by the seller or builder, and held in escrow.",
+      },
+      {
+        question: "Is a rate buydown worth it?",
+        answer: "It depends on how long you keep the loan and what else the money could do. A permanent buydown with discount points pays off only after a break-even period, often several years. A temporary buydown lowers early payments but does not change the long-term rate.",
+      },
+      {
+        question: "Should I ask for a price reduction or a seller credit?",
+        answer: "A price reduction is permanent and lowers your loan balance, while a credit helps with cash at closing or funds a buydown. Which is better depends on whether your constraint is monthly payment or cash on hand, and a lender can compare both.",
+      },
+      {
+        question: "Do seller concessions affect the appraisal?",
+        answer: "They can. A concession is often paired with a higher price, and the home still has to appraise at that price. If the appraisal comes in low, the deal has to be adjusted.",
+      },
+    ],
+  },
+  {
+    slug: "home-warranty-new-braunfels",
+    eyebrow: "BUYER GUIDE",
+    title: "Are Home Warranties Worth It in New Braunfels? A Buyer and Seller Guide",
+    dek: "What a Texas home warranty actually covers, what it leaves out, what it costs, and when it makes sense for buyers and sellers in New Braunfels.",
+    metaTitle: "Are Home Warranties Worth It? | New Braunfels, TX",
+    metaDescription: "A plain guide to home warranties in New Braunfels, TX: what they cover, common exclusions, typical costs, and whether one makes sense for buyers or sellers.",
+    imageSrc: "/images/website-blog-home-inspection-new-braunfels.webp",
+    imageAlt: "Home inspector examining a residential HVAC unit outside a New Braunfels, Texas home",
+    category: "Buyer Guide",
+    publishDate: "October 14, 2026",
+    isNew: true,
+    intro: "A home warranty comes up at nearly every closing table in New Braunfels. Sellers offer one to make a listing more appealing, buyers get asked whether they want one, and the sales pitch always sounds simple: if something breaks, the warranty covers it. The reality is more mixed. A warranty can be a useful safety net for some homes and some people, and a waste of money for others. This guide explains how they work, what they typically leave out, and how to decide.",
+    sections: [
+      {
+        eyebrow: "THE BASICS",
+        heading: "What a Home Warranty Is (and Isn't)",
+        body: "A home warranty is a service contract, usually one year, that pays to repair or replace certain home systems and appliances when they fail from normal wear and tear. It is not homeowner's insurance. Insurance covers sudden damage like fire, storms, and theft, while a warranty covers mechanical breakdown of covered items. You can read more about the insurance side in our [home insurance guide](/blog/home-insurance-new-braunfels-texas). In Texas, these contracts are regulated by the Texas Department of Insurance.",
+      },
+      {
+        eyebrow: "HOW IT WORKS",
+        heading: "What Happens When Something Breaks",
+        body: "You call the warranty company, not a contractor of your own choosing. They send a technician from their network, and you pay a service fee, commonly somewhere around $75 to $125 per visit. The company then decides whether the problem is covered, and whether to repair or replace the item. If you prefer to use your own plumber or HVAC company, you may need to check what the plan allows before you do.",
+      },
+      {
+        eyebrow: "COVERAGE",
+        heading: "What Plans Typically Cover",
+        body: "Plans vary, and optional add-ons raise the price. Common coverage includes:",
+        bulletPoints: [
+          "Heating and air conditioning systems, which matter a lot in a Texas summer",
+          "Plumbing and electrical systems, within limits",
+          "Water heater",
+          "Major appliances such as the oven, dishwasher, and sometimes the refrigerator",
+          "Optional add-ons such as pools, spas, roof leaks, or well pumps, usually for an extra fee",
+        ],
+      },
+      {
+        eyebrow: "THE FINE PRINT",
+        heading: "What Warranties Commonly Exclude",
+        body: "The gap between what people expect and what a contract pays is where most frustration comes from. Read the sample contract before you buy, and look for these:",
+        bulletPoints: [
+          "Pre-existing conditions or problems that were present before the coverage started",
+          "Failures blamed on lack of maintenance or improper installation",
+          "Dollar caps per item or per category, which may be lower than a full replacement cost",
+          "Code violations, permits, and upgrades required to bring a system up to current standards",
+          "Cosmetic issues and anything not explicitly listed",
+        ],
+      },
+      {
+        eyebrow: "COST",
+        heading: "What a Home Warranty Costs",
+        body: "Plans commonly run a few hundred dollars per year, with higher prices for more coverage, bigger homes, or add-ons, plus the service fee each time you call. Whether that is a good deal depends on the age and condition of your major systems. A warranty that costs $500 and pays for one air conditioner repair has done its job; one that goes unused for the year and denies the one claim you make has not.",
+      },
+      {
+        eyebrow: "FOR BUYERS",
+        heading: "When a Warranty Makes Sense for a Buyer",
+        body: "A warranty tends to be most useful when you are buying an older home with aging systems, when you are stretching your budget and a surprise repair would hurt, or when the seller is paying for it. It is less useful on a newer home still covered by builder warranties or when you have a healthy repair fund and are comfortable managing contractors yourself. A warranty is not a substitute for an inspection; see our guide to [home inspections in New Braunfels](/blog/home-inspection-new-braunfels-texas), and keep in mind that problems the inspection reveals may be treated as pre-existing.",
+      },
+      {
+        eyebrow: "FOR SELLERS",
+        heading: "Should a Seller Offer One?",
+        body: "Sellers often offer a warranty as a small incentive. It can reassure buyers about an older home and may make a listing feel more complete, and it can sometimes reduce post-closing complaints about breakdowns. It also costs money, and it does not substitute for fixing known problems or setting a competitive price; see [How to Price Your Home in New Braunfels](/blog/price-your-home-new-braunfels) and [Repair or Sell As-Is](/blog/repair-or-sell-as-is-new-braunfels). The Texas contract forms have a place to specify a residential service contract and who pays for it, so it is easy to negotiate. Factor it into your net proceeds with [Seller Closing Costs in New Braunfels](/blog/seller-closing-costs-new-braunfels).",
+      },
+      {
+        eyebrow: "BEFORE YOU BUY",
+        heading: "How to Evaluate a Plan",
+        body: "A few questions separate a decent plan from a weak one.",
+        bulletPoints: [
+          "What is the per-item and annual dollar cap?",
+          "Who chooses the contractor, and can you use your own?",
+          "What is the service fee, and does it apply per visit or per issue?",
+          "How are pre-existing conditions and maintenance disputes handled?",
+          "What do the reviews and complaint history say about how claims are actually handled?",
+        ],
+      },
+      {
+        eyebrow: "KEEPING COSTS DOWN",
+        heading: "Maintenance Still Matters",
+        body: "Warranty companies can deny claims tied to neglect, so basic upkeep protects both your home and your coverage. Our [Fall Home Maintenance Checklist](/blog/fall-home-maintenance-checklist-new-braunfels) is a good place to start, and keep your service records.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "A Second Opinion Is Free",
+        body: "Whether you are buying and deciding what to ask for in your offer, or selling and wondering if a warranty is worth including, Todd Spencer can walk you through how it fits in the contract and what local buyers and sellers usually do. If you are earlier in the process, the [First-Time Homebuyer Guide](/blog/first-time-homebuyer-new-braunfels) covers the whole path from pre-approval to closing.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is a home warranty worth it in Texas?",
+        answer: "It depends on the home and your tolerance for surprise repairs. It tends to be more valuable for older homes with aging systems or when the seller pays for it, and less valuable for newer homes or buyers with a healthy repair fund. Read the contract's exclusions and caps before deciding.",
+      },
+      {
+        question: "What is the difference between a home warranty and homeowner's insurance?",
+        answer: "Homeowner's insurance covers sudden damage such as fire, storms, and theft. A home warranty covers the breakdown of certain systems and appliances due to normal wear and tear. They address different risks, and one does not replace the other.",
+      },
+      {
+        question: "How much does a home warranty cost?",
+        answer: "Plans commonly cost a few hundred dollars per year, plus a service fee of roughly $75 to $125 each time you request a repair. Price varies with coverage level, home size, and optional add-ons.",
+      },
+      {
+        question: "What do home warranties not cover?",
+        answer: "Common exclusions include pre-existing conditions, problems from poor maintenance or improper installation, items above the plan's dollar caps, code upgrades and permits, and anything not specifically listed in the contract.",
+      },
+      {
+        question: "Who pays for the home warranty in a Texas real estate deal?",
+        answer: "It is negotiable. A seller may offer to pay as an incentive, a buyer may request it, or the buyer may purchase one independently. The contract can specify who pays.",
+      },
+      {
+        question: "Can I use my own contractor with a home warranty?",
+        answer: "Often not. Many plans require you to use technicians from their network, and using your own may not be reimbursed. Check the plan's rules before you buy.",
+      },
+    ],
+  },
+  {
     slug: "fha-loans-new-braunfels",
     eyebrow: "BUYER GUIDE",
     title: "FHA Loans in New Braunfels: Requirements, Costs, and Whether One Fits You",
@@ -87,7 +309,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "Young couple standing in front of a new home in New Braunfels, Texas, holding keys and smiling on a sunny afternoon",
     category: "Buyer Guide",
     publishDate: "October 8, 2026",
-    isNew: true,
     intro: "An FHA loan is one of the most common ways first-time buyers get into a home in New Braunfels, mostly because it asks for less cash up front and is more forgiving about credit than many conventional loans. It is not automatically the cheapest option, though, and it comes with its own rules about the property itself. This guide covers how FHA loans actually work, what they cost over time, and how to make an FHA offer land well with sellers. Loan limits, insurance rates, and guidelines change, so treat the numbers here as general orientation and confirm current figures with a lender.",
     sections: [
       {
@@ -144,7 +365,7 @@ export const journalPosts: JournalPost[] = [
       {
         eyebrow: "ASSISTANCE",
         heading: "Seller Help and Down Payment Assistance",
-        body: "FHA allows sellers to contribute toward your closing costs, up to a limit set by the program. That can be a useful negotiating tool when cash is tight. Down payment assistance programs available through Texas housing agencies often pair with FHA loans, and each has its own income limits and requirements. The [First-Time Homebuyer Guide](/blog/first-time-homebuyer-new-braunfels) walks through how these programs fit into the buying timeline, and [closing costs for buyers in Texas](/blog/closing-costs-new-braunfels-texas) shows what you will be paying at the table.",
+        body: "FHA allows sellers to contribute toward your closing costs, up to a limit set by the program. That can be a useful negotiating tool when cash is tight. Down payment assistance programs available through Texas housing agencies often pair with FHA loans, and each has its own income limits and requirements. The [First-Time Homebuyer Guide](/blog/first-time-homebuyer-new-braunfels) walks through how these programs fit into the buying timeline, and [closing costs for buyers in Texas](/blog/closing-costs-new-braunfels-texas) shows what you will be paying at the table. For ways a seller can help, see [Rate Buydowns and Seller Concessions](/blog/rate-buydowns-seller-concessions-new-braunfels)."
       },
       {
         eyebrow: "BEFORE YOU DECIDE",
@@ -201,7 +422,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "Aerial view of New Braunfels Hill Country residential corridor at soft afternoon light",
     category: "Seller Guide",
     publishDate: "October 6, 2026",
-    isNew: true,
     intro: "Pricing is the one decision in a home sale that affects almost every other part of it: how many buyers see the home, how many offers you get, whether the appraisal holds up, and how much you net at closing. Most sellers know their price matters, but fewer realize how much of the outcome is shaped in the first two weeks on the market. This guide explains how pricing really works in New Braunfels, where sellers tend to go wrong, and how to set a number you can defend.",
     sections: [
       {
