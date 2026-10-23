@@ -5,6 +5,7 @@ import { FeaturedListings } from "@/components/home/FeaturedListings";
 import { HomeExplore } from "@/components/home/HomeExplore";
 import { HomeFinalCta } from "@/components/home/HomeFinalCta";
 import { HomeHero } from "@/components/home/HomeHero";
+import { HomeOfTheWeek } from "@/components/home/HomeOfTheWeek";
 import { HomeMarket } from "@/components/home/HomeMarket";
 import { HomeNeighborhoods } from "@/components/home/HomeNeighborhoods";
 import { HomeSocialProof } from "@/components/home/HomeSocialProof";
@@ -93,6 +94,8 @@ export default function HomePage() {
         <HomeNeighborhoods />
         <HomeSocialProof />
         <HomeMarket />
+
+        <HomeOfTheWeek />
 
         {/* Featured Listings — IDX Broker Listings Showcase widget */}
         <section className="section-wrap py-20 md:py-28 lg:py-32">

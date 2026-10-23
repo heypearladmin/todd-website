@@ -56,6 +56,15 @@ export default function ListingsIndexPage() {
           <p className="dek mt-8">
             Todd&apos;s current properties available for sale in New Braunfels and the surrounding Hill Country.
           </p>
+          <a
+            href={site.idxSearchUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary mt-8 inline-flex"
+          >
+            Search all homes for sale
+            <span aria-hidden className="text-base">→</span>
+          </a>
 
           {listings.length > 0 ? (
             <div className="mt-16 grid grid-cols-1 gap-x-8 gap-y-14 md:grid-cols-2 lg:gap-y-20">

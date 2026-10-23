@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { listings } from "@/lib/content/listings";
+import { homeOfTheWeek } from "@/lib/content/home-of-the-week";
 
 declare global {
   interface Window {
@@ -31,10 +32,14 @@ const currencyFormatter = new Intl.NumberFormat("en-US", {
   maximumFractionDigits: 0,
 });
 
+// The Home of the Week gets its own homepage section, so it is left out of
+// this grid. (/listings and the property pages still include it.)
+const gridListings = listings.filter((l) => l.slug !== homeOfTheWeek.listingSlug);
+
 function ManualListingsGrid() {
   return (
     <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-      {listings.map((listing) => (
+      {gridListings.map((listing) => (
         <Link
           key={listing.slug}
           href={`/listings/${listing.slug}`}

@@ -12,6 +12,9 @@ export const site = {
   emailHref: "mailto:todd@todd-spencer.com",
   websiteUrl: "https://todd-spencer.com",
 
+  // eXp Realty / Lofty IDX property search (external; linked, not embedded)
+  idxSearchUrl: "https://ronaldspencer.expportal.com",
+
   // Brokerage
   brokerage: {
     name: "eXp Realty, LLC",

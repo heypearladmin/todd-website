@@ -292,7 +292,7 @@ export function SiteHeader() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-4 lg:flex xl:gap-7" aria-label="Primary">
           <ServicesDropdown />
           <NeighborhoodsDropdown />
           {links.map((l) => (
@@ -304,6 +304,14 @@ export function SiteHeader() {
               {l.label}
             </Link>
           ))}
+          <a
+            href={site.idxSearchUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="whitespace-nowrap rounded-full border border-primary px-3 py-2 text-[0.78rem] font-semibold uppercase tracking-[0.14em] xl:px-4 xl:tracking-[0.22em] text-primary transition-colors duration-cinema ease-cinema hover:bg-primary hover:text-paper"
+          >
+            Search Homes
+          </a>
         </nav>
 
         <div className="flex items-center gap-3">
@@ -343,6 +351,15 @@ export function SiteHeader() {
         }`}
       >
         <nav className="section-wrap flex flex-col gap-1 py-4" aria-label="Mobile">
+          <a
+            href={site.idxSearchUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setMenuOpen(false)}
+            className="mx-4 mb-2 rounded-full border border-primary px-4 py-3 text-center text-[0.8rem] font-semibold uppercase tracking-[0.2em] text-primary transition-colors duration-cinema ease-cinema hover:bg-primary hover:text-paper"
+          >
+            Search Homes
+          </a>
           <p className="px-4 text-[0.7rem] font-medium uppercase tracking-[0.22em] text-ink/40">
             Buying
           </p>
