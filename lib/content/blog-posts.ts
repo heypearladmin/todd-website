@@ -77,6 +77,359 @@ export type JournalPost = {
 
 export const journalPosts: JournalPost[] = [
   {
+    slug: "buying-a-home-over-the-holidays-new-braunfels",
+    eyebrow: "BUYER GUIDE",
+    title: "Buying a Home Over the Holidays in New Braunfels: Is Winter a Good Time?",
+    dek: "Fewer buyers, different sellers, and a few year-end details: what changes when you shop for a New Braunfels home between Thanksgiving and New Year's, and what does not.",
+    metaTitle: "Buying a Home in Winter | New Braunfels, TX",
+    metaDescription: "Is the holiday season a good time to buy in New Braunfels? What winter buyers gain, what to watch for on inspections and closing dates, and how to plan a year-end purchase.",
+    imageSrc: "/images/website-blog-what-budget-buys.webp",
+    imageAlt: "Aerial view of a New Braunfels neighborhood with Hill Country terrain, mature trees, and residential homes with pools visible from above on a clear Texas afternoon",
+    category: "Buyer Guide",
+    publishDate: "November 3, 2026",
+    isNew: true,
+    intro: "Many buyers assume the holidays are a bad time to house hunt: everyone is busy, the weather turns, and listings seem to thin out. Some of that is true. But the same conditions that discourage other buyers can work in your favor, and in a place like New Braunfels the market does not simply switch off in winter. This guide covers what usually changes between Thanksgiving and the new year, what does not, and how to plan a purchase that closes before or after the calendar turns. Conditions vary from year to year, so treat this as a framework rather than a forecast.",
+    sections: [
+      {
+        eyebrow: "THE SEASON",
+        heading: "What Tends to Change in Winter",
+        body: "Spring and early summer are the busiest stretch for listings and showings, and winter is usually quieter. Fewer buyers means less competition for the homes that are on the market, which can mean more room to negotiate and less pressure to decide on the spot. It is not a guarantee, and well-priced homes in desirable areas can still draw interest in any month.",
+        bulletPoints: [
+          "Fewer active buyers can mean fewer competing offers on a given home",
+          "Sellers who list in winter are often motivated by a job move, a deadline, or a need to sell, though you should not assume every seller is",
+          "Homes that have sat on the market for a while may be open to price adjustments or help with costs; see [Rate Buydowns and Seller Concessions](/blog/rate-buydowns-seller-concessions-new-braunfels)",
+          "Inventory can be smaller, so you may need to be patient about the right fit",
+        ],
+      },
+      {
+        eyebrow: "THE ADVANTAGE",
+        heading: "Why Less Competition Helps, and Where It Does Not",
+        body: "In a crowded spring market, buyers often waive items or rush their decisions. In winter you generally have more time to read the contract, schedule the inspection, and think through the numbers. That said, a quieter market is not a discount market. A home that is priced right will still sell near its value, and a good offer is still built on the fundamentals covered in [How to Make a Winning Offer in New Braunfels](/blog/winning-offer-new-braunfels-texas). If your first offer is turned down, [here is what to do next](/blog/offer-rejected-new-braunfels).",
+      },
+      {
+        eyebrow: "INSPECTIONS",
+        heading: "What to Look at Differently in Winter",
+        body: "Cold weather shows you a few things that a summer showing might hide, and it hides a few things summer would show. A thorough [home inspection](/blog/home-inspection-new-braunfels-texas) is still the best protection, and a few winter-specific questions are worth asking.",
+        bulletPoints: [
+          "Heating: ask the inspector to run the heating system and note its age and condition",
+          "Pipes and exposed plumbing: look at insulation on outdoor lines and hose bibs, since freezes do happen in Central Texas",
+          "Drainage: if there has been recent rain, check where water collects around the foundation and lot",
+          "Roof and attic: leaks and insulation gaps are often easier to spot after wet or cold weather",
+          "Landscaping and the pool: leaves and dormant lawns can hide yard conditions, so ask about the irrigation system and pool equipment and have them evaluated when possible",
+        ],
+      },
+      {
+        eyebrow: "THE CALENDAR",
+        heading: "Year-End Closing and Holiday Schedules",
+        body: "Closings need a lender, a title company, an appraiser, and county recording, and all of them have holiday schedules. Plan extra time if your closing falls near Thanksgiving, Christmas, or New Year's, and ask your lender and title company about their holiday availability early. Some buyers want to close before December 31 so that mortgage interest, points, and property taxes may count toward that tax year. Whether that helps depends on your own tax situation, so talk with a tax professional before you build a closing date around it. The full sequence is laid out in [From Contract to Keys](/blog/contract-to-closing-timeline-new-braunfels).",
+      },
+      {
+        eyebrow: "THE MONEY",
+        heading: "Rates, Budget, and Getting Ready Before You Shop",
+        body: "Mortgage rates move with the market, not the season, so do not assume winter brings lower rates. What you can control is your preparation. Get pre-approved before you start touring, know what monthly payment you are comfortable with, and understand your costs at closing. These guides will help: [How Much House Can You Afford](/blog/how-much-house-can-you-afford-new-braunfels), [Closing Costs in Texas](/blog/closing-costs-new-braunfels-texas), and the [first-time homebuyer guide](/blog/first-time-homebuyer-new-braunfels).",
+      },
+      {
+        eyebrow: "LIFE LOGISTICS",
+        heading: "Moving in Winter and Mid-School-Year",
+        body: "A winter move can be easier to schedule with movers, but short days and holiday travel add their own friction. If you have children, a mid-year move affects school enrollment, so look at attendance zones before you commit; see the [New Braunfels school districts guide](/blog/new-braunfels-school-districts-guide). Also confirm insurance early, since a policy has to be in place before closing; see [Home Insurance in Texas](/blog/home-insurance-new-braunfels-texas).",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Shop on Your Own Timeline",
+        body: "The best time to buy is when you are financially ready, you have found the right home, and the numbers work, and the season is a smaller factor than most people think. If you are considering a purchase this winter, Todd Spencer can walk you through current inventory, pricing in the areas you like, and a realistic closing timeline. See the [buyer's guide to New Braunfels](/buying-a-home-in-new-braunfels) to get started.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is winter a good time to buy a house in New Braunfels?",
+        answer: "It can be. There are usually fewer buyers competing, which can mean more time to decide and more room to negotiate, but inventory may also be smaller and well-priced homes still sell. The best time is when you are ready and have found the right home.",
+      },
+      {
+        question: "Will I get a better price if I buy during the holidays?",
+        answer: "Not automatically. Some sellers are more flexible in winter, especially if a home has been listed for a while, but prices are driven by the home's condition, location, and comparable sales, not the calendar.",
+      },
+      {
+        question: "Are mortgage rates lower in the winter?",
+        answer: "Rates follow the broader financial markets rather than the season, so there is no reliable winter discount. Getting pre-approved and comparing lender quotes matters more than timing the calendar.",
+      },
+      {
+        question: "Should I close before December 31?",
+        answer: "Closing by year-end can let you deduct certain costs, such as mortgage interest, points, and property taxes paid at closing, in that tax year, but whether that helps depends on your finances. Ask a tax professional before you set a date for that reason.",
+      },
+      {
+        question: "Do closings take longer around the holidays?",
+        answer: "They can. Lenders, title companies, and county offices have holiday hours, so build in extra time and ask early about availability near Thanksgiving, Christmas, and New Year's.",
+      },
+      {
+        question: "What should I check on a home inspection in winter?",
+        answer: "Ask the inspector to test the heating system, and look at pipe insulation, drainage around the home, the roof and attic, and any pool or irrigation equipment, since cold or wet weather can show different issues than summer.",
+      },
+    ],
+  },
+  {
+    slug: "contract-to-closing-timeline-new-braunfels",
+    eyebrow: "BUYER GUIDE",
+    title: "From Contract to Keys: The Texas Closing Timeline for New Braunfels Buyers",
+    dek: "What happens between an accepted offer and closing day in Texas: the option period, inspection, appraisal, title work, final walk-through, and the deadlines that matter along the way.",
+    metaTitle: "Texas Closing Timeline: Contract to Keys | New Braunfels",
+    metaDescription: "The step-by-step Texas closing timeline for New Braunfels buyers: earnest money, option period, inspection, appraisal, title, survey, final walk-through, and funding.",
+    imageSrc: "/images/website-blog-texas-option-period.webp",
+    imageAlt: "Texas real estate documents, a house key, and a pen laid on a warm wooden desk in soft natural window light.",
+    category: "Buyer Guide",
+    publishDate: "October 30, 2026",
+    isNew: true,
+    intro: "Getting an offer accepted feels like the finish line, but it is really the start of a series of deadlines. In Texas, the contract sets a clock that runs from the day it is fully signed, and missing a step can cost you money or the deal. This guide walks through the typical path from accepted offer to getting the keys, in the order things usually happen. Your contract controls the real dates, so use this as a map and keep a copy of your own deadlines. Closings commonly take about 30 to 45 days, though cash deals and new construction can look different.",
+    sections: [
+      {
+        eyebrow: "DAY ONE",
+        heading: "The Effective Date Starts the Clock",
+        body: "The effective date is the day the last party signs the contract, and most deadlines count from it. Keep a calendar with every date in the contract, because many of them are measured in days from the effective date. If you are not sure when one falls, ask rather than guess.",
+      },
+      {
+        eyebrow: "FIRST DAYS",
+        heading: "Earnest Money and the Option Fee",
+        body: "Shortly after the effective date, you deliver earnest money to the title company and pay the option fee to the seller. The deadline is set in the contract, so confirm it right away. These payments are what protect and commit you in the early days; see [Texas Option Period and Earnest Money](/blog/texas-option-period-earnest-money-guide) for how they work and when each one can be at risk.",
+      },
+      {
+        eyebrow: "THE OPTION PERIOD",
+        heading: "Inspection and the Right to Terminate",
+        body: "During the option period you can terminate for any reason, so it is the time to complete your [home inspection](/blog/home-inspection-new-braunfels-texas) and decide whether to move forward, negotiate repairs, or walk away. It is short, so book the inspector as soon as the contract is signed. Specialists, such as a foundation engineer, a roofer, or a septic inspector, may need extra scheduling. Any repair requests you make are generally negotiated before the option period ends, and the agreement should be put in writing as an amendment.",
+      },
+      {
+        eyebrow: "THE LOAN",
+        heading: "Underwriting and the Appraisal",
+        body: "If you are financing, the lender orders an appraisal and underwrites the loan during this period. Respond quickly to document requests and avoid changing jobs, opening new credit, or making large unexplained deposits. If the appraisal comes in below the price, you have options; see [What Happens If the Appraisal Comes In Low](/blog/low-appraisal-new-braunfels). Your financing deadlines are set in the contract, so ask your lender how they line up with your closing date.",
+      },
+      {
+        eyebrow: "TITLE AND SURVEY",
+        heading: "Title Commitment, Survey, and Objections",
+        body: "The title company researches ownership and liens and issues a title commitment, and a survey shows the boundaries and improvements on the lot. You get a limited window to review these and object to anything unacceptable. Read them rather than letting them pile up. Our guide to [title insurance and surveys in Texas](/blog/title-insurance-survey-new-braunfels) explains what to look for and who usually pays.",
+      },
+      {
+        eyebrow: "BEFORE CLOSING",
+        heading: "Insurance, Utilities, and Your Closing Costs",
+        body: "A homeowners policy must be in place before closing, and flood insurance may be required in some areas; see [Home Insurance in Texas](/blog/home-insurance-new-braunfels-texas) and the [flood zone guide](/blog/new-braunfels-flood-zone-guide). Lenders issue a Closing Disclosure that itemizes your costs, and you should compare it with your earlier estimate; our [closing costs guide](/blog/closing-costs-new-braunfels-texas) explains each line. Set up utilities in your name for the closing or possession date, and plan how you will bring your funds, typically by wire or cashier's check, as your title company instructs.",
+        bulletPoints: [
+          "Confirm wire instructions by phone using a number you trust, since wire fraud targets homebuyers",
+          "Schedule utilities and your move around the closing and possession dates",
+          "Review the Closing Disclosure carefully and ask about any differences from your estimate",
+        ],
+      },
+      {
+        eyebrow: "THE FINAL STRETCH",
+        heading: "Final Walk-Through and Closing Day",
+        body: "Within a day or two before closing, you walk through the home to confirm it is in the agreed condition and that any negotiated repairs were done. If something is wrong, raise it before you sign. At closing you sign the loan and title documents, funds are disbursed, and the deed is recorded. Possession is set by the contract, and it often happens at closing and funding, though the contract may say otherwise. You then receive the keys.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Know Your Dates Before You Write the Offer",
+        body: "Every part of this timeline can be negotiated up front, from the length of the option period to the closing date. Todd Spencer builds a deadline calendar for each client at the start so nothing sneaks up. Start with the [buyer's guide](/buying-a-home-in-new-braunfels), and if you want to understand the offer side first, read [How to Make a Winning Offer](/blog/winning-offer-new-braunfels-texas).",
+      },
+    ],
+    faqs: [
+      {
+        question: "How long does it take to close on a house in Texas?",
+        answer: "Financed purchases commonly close in about 30 to 45 days from the effective date, though the contract sets the actual closing date. Cash purchases can be faster, and new construction can take longer.",
+      },
+      {
+        question: "What is the effective date in a Texas contract?",
+        answer: "It is the date the last party signs the contract. Many deadlines, including the option period and earnest money, are counted from this date.",
+      },
+      {
+        question: "When do I pay earnest money?",
+        answer: "The contract sets a deadline, usually a few days after the effective date, to deliver earnest money to the title company. Confirm the exact date in your contract and meet it, since missing it can put you in default.",
+      },
+      {
+        question: "Can I back out after the option period ends?",
+        answer: "After the option period, you generally can no longer terminate for any reason. You may still be able to terminate under specific contract provisions, such as a financing or appraisal contingency, so review your contract and ask before you act.",
+      },
+      {
+        question: "What is the final walk-through?",
+        answer: "It is your last look at the home, usually within a day or two before closing, to confirm it is in the agreed condition and any negotiated repairs are complete. Raise any problem before you sign closing documents.",
+      },
+      {
+        question: "What do I need to bring to closing?",
+        answer: "Bring a government-issued photo ID and your closing funds, which are typically sent by wire or cashier's check as your title company instructs. Confirm the details with the title company a few days ahead.",
+      },
+    ],
+  },
+  {
+    slug: "title-insurance-survey-new-braunfels",
+    eyebrow: "BUYER GUIDE",
+    title: "Title Insurance and Surveys in Texas: What New Braunfels Buyers Should Know",
+    dek: "What title insurance covers, what a survey shows, who usually pays, and the questions to ask before you close on a New Braunfels home.",
+    metaTitle: "Title Insurance & Survey in Texas | New Braunfels Buyers",
+    metaDescription: "How title insurance and surveys work in Texas: what they cover, who usually pays, how to read a title commitment, and what New Braunfels buyers should check before closing.",
+    imageSrc: "/images/website-blog-closing-costs-new-braunfels.webp",
+    imageAlt: "House keys and a signed contract on a desk, representing the handoff between selling one home and closing on the next.",
+    category: "Buyer Guide",
+    publishDate: "October 27, 2026",
+    intro: "Title insurance and surveys are two of the less visible parts of buying a home, and two of the line items that surprise buyers most at closing. Both protect you against problems that are hard to see: a lien you did not know about, a claim to the property from someone else, a fence that is not on the lot line, or a neighbor's building that sits partly on your land. This guide explains what each one does, how they show up in a Texas contract, and what to ask before you sign. Rules and costs can change, so confirm details with your title company and agent.",
+    sections: [
+      {
+        eyebrow: "THE BASICS",
+        heading: "What Title Insurance Is",
+        body: "When you buy a home, you want to own it free of surprises. A title company researches the property's public records, looking for liens, unpaid taxes, ownership disputes, and other claims, and then insures against covered problems that were missed. You pay a one-time premium at closing, and the coverage continues as long as you or your heirs own the property. It protects against hidden defects in the title, not against future events or issues that the policy specifically excludes.",
+      },
+      {
+        eyebrow: "TWO POLICIES",
+        heading: "Owner's Policy vs. Lender's Policy",
+        body: "There are usually two policies. The lender's policy protects the mortgage company and is required if you finance. The owner's policy protects you, and it is optional but strongly recommended. In Texas, the standard residential contract has the seller pay for the owner's policy and the buyer pay for the lender's policy, though this is negotiable, so check what your contract says. Title insurance premiums in Texas are set by the state, so the premium is generally the same no matter which title company you use. Companies differ in service, escrow fees, and responsiveness instead.",
+      },
+      {
+        eyebrow: "THE COMMITMENT",
+        heading: "Reading the Title Commitment",
+        body: "Early in the process, the title company issues a commitment that lists what it will insure, what it requires before closing, and what it will exclude. The exceptions deserve attention.",
+        bulletPoints: [
+          "Easements for utilities, drainage, or access that may limit where you can build or put a pool",
+          "Restrictive covenants and HOA rules that affect how you can use the property; see the [HOA communities guide](/blog/hoa-communities-new-braunfels)",
+          "Liens, unpaid taxes, or judgments that the seller must clear before closing",
+          "Mineral or water rights that were reserved by a prior owner",
+        ],
+      },
+      {
+        eyebrow: "THE SURVEY",
+        heading: "What a Survey Shows",
+        body: "A survey is a map of the lot made by a licensed surveyor. It shows the boundaries, the location of the house and other improvements, easements, and sometimes encroachments, such as a fence or shed that crosses a line. For a home on a lot with a pool, an addition, or a shared fence, a current survey can reveal problems before you own them. It also matters more on larger lots and rural property; see our [land buying questions](/blog/buying-land-new-braunfels-questions).",
+      },
+      {
+        eyebrow: "THE CONTRACT",
+        heading: "Who Orders and Pays for the Survey",
+        body: "The Texas residential contract gives options for the survey: the seller may provide an existing survey, and in some cases the buyer orders a new one at their own cost. A title company may accept an existing survey if the seller signs an affidavit that nothing has changed, or it may require a new one. If the survey exception is not amended, you may be insured against only what a survey would not show. Confirm which option your contract uses, and decide early whether a new survey is worth the cost for your situation.",
+      },
+      {
+        eyebrow: "BUDGETING",
+        heading: "What It Adds to Your Closing Costs",
+        body: "Title charges and survey costs are part of your total costs at closing. The lender's policy, escrow and recording fees, and a new survey, if you need one, are the usual buyer-side items, and an owner's policy is paid by the seller unless your contract says otherwise. See [Closing Costs in Texas](/blog/closing-costs-new-braunfels-texas) for the full breakdown, and [seller closing costs](/blog/seller-closing-costs-new-braunfels) for the other side of the table.",
+      },
+      {
+        eyebrow: "WATCH-OUTS",
+        heading: "Common Problems and How to Handle Them",
+        body: "Most title searches come back clean, but when they do not, you want time to respond. Liens can usually be paid off from the seller's proceeds at closing, while boundary or easement problems may need negotiation or an amendment. Raise questions during the option period or the objection period rather than at the closing table, and keep the timing in mind; see [From Contract to Keys](/blog/contract-to-closing-timeline-new-braunfels). Also, be careful with wire instructions from anyone, and verify them by phone with a number you already trust.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Ask Before You Close",
+        body: "If you are buying in New Braunfels, Todd Spencer can introduce you to local title companies, explain your commitment line by line, and help you decide whether a new survey makes sense. Start with the [buyer's guide](/buying-a-home-in-new-braunfels).",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I need title insurance in Texas?",
+        answer: "If you finance, your lender requires a lender's policy. An owner's policy is optional but recommended, since it protects your own investment against covered title problems that were not found in the records.",
+      },
+      {
+        question: "Who pays for title insurance in Texas?",
+        answer: "In the standard Texas residential contract, the seller pays for the owner's policy and the buyer pays for the lender's policy, but this can be negotiated. Check your contract.",
+      },
+      {
+        question: "Can I shop around for title insurance?",
+        answer: "You can choose your title company. Premiums are set by the state, so the price of the policy is generally the same, and the differences are service quality and fees such as escrow charges.",
+      },
+      {
+        question: "What does a survey tell me?",
+        answer: "A survey shows the property's boundaries, the position of the house and other improvements, and easements or encroachments. It can reveal issues such as a fence on the wrong side of the line or a structure that crosses an easement.",
+      },
+      {
+        question: "Who pays for the survey?",
+        answer: "It depends on the contract. The seller may provide an existing survey, or the buyer may pay for a new one. Confirm the contract's survey option and ask your title company whether an existing survey will be accepted.",
+      },
+      {
+        question: "What happens if the title search finds a problem?",
+        answer: "Many issues, such as liens, can be cleared at or before closing from the seller's proceeds. Others, such as boundary or easement conflicts, may require negotiation, so raise any concern within the objection deadlines in your contract.",
+      },
+    ],
+  },
+  {
+    slug: "selling-your-home-in-winter-new-braunfels",
+    eyebrow: "SELLER GUIDE",
+    title: "Selling Your Home in the Fall and Winter in New Braunfels: Does the Season Matter?",
+    dek: "How the slower months change selling in New Braunfels, why the buyers who are shopping now tend to be serious, and how to prepare, price, and show your home when the days get short.",
+    metaTitle: "Selling a Home in Fall & Winter | New Braunfels, TX",
+    metaDescription: "Should you list your New Braunfels home in fall or winter? What changes with fewer buyers, how to prepare for short days, how to price, and when waiting may make sense.",
+    imageSrc: "/images/website-blog-selling-home-guide.webp",
+    imageAlt: "A well-staged New Braunfels home exterior with manicured lawn, warm afternoon light, and a wooden privacy fence typical of Texas Hill Country neighborhoods",
+    category: "Seller Guide",
+    publishDate: "October 23, 2026",
+    intro: "A common belief among sellers is that you should wait until spring to list. There is some truth to it: spring brings the most buyers and the most activity. But waiting has costs of its own, such as carrying costs, a missed move date, or a change in your plans, and listing in fall or winter has real advantages when it is done well. This guide looks at what changes in the slower months in New Braunfels, how to prepare and price, and how to decide whether to list now or wait. Market conditions vary, so use this as a framework and compare it with current local data.",
+    sections: [
+      {
+        eyebrow: "THE TRADEOFF",
+        heading: "Fewer Buyers, but Often More Serious Ones",
+        body: "In the fall and winter there are generally fewer people looking at homes, but those who are tend to have a reason: a job relocation, a lease ending, a school-year timeline, or a need to be settled by a certain date. Fewer shoppers also means fewer competing listings for your home to be compared against, since many sellers wait until spring. That does not guarantee a faster sale, and the number of showings may be smaller, so pricing and presentation carry more weight.",
+        bulletPoints: [
+          "Less competition from other listings can help a well-prepared home stand out",
+          "Buyers touring in the slower months are often motivated and ready to act",
+          "Showings may be fewer, so each one matters more",
+          "Holiday weeks can be quiet, so plan your launch around them",
+        ],
+      },
+      {
+        eyebrow: "PRICING",
+        heading: "Price for the Market You Are In",
+        body: "The calendar does not change how a home is valued, but it can change how quickly a mispriced home gets noticed. With fewer buyers, an overpriced listing can sit unseen and pick up a stale reputation. Use recent comparable sales and current competing listings as your guide, and be willing to adjust early. Our guide to [pricing your home](/blog/price-your-home-new-braunfels) explains how comps work and why the first two weeks matter, and [seller closing costs](/blog/seller-closing-costs-new-braunfels) shows what you will net at different prices.",
+      },
+      {
+        eyebrow: "PREPARATION",
+        heading: "Make Short Days Work for You",
+        body: "Darkness comes early, so your home needs to look good in artificial light and in the late-afternoon showings that many buyers will have to take. Start with the basics in our [staging and pre-listing checklist](/blog/home-staging-prep-checklist-new-braunfels), then add a few seasonal touches.",
+        bulletPoints: [
+          "Turn on every light for showings, replace burned-out bulbs, and use warm bulbs for a consistent look",
+          "Keep the home comfortably warm so buyers want to linger",
+          "Clear leaves and keep the entry, walkways, and porch light welcoming",
+          "Keep holiday decor modest and neutral so buyers can picture their own life there",
+          "Book listing photos while there is good daylight and the yard still looks its best",
+        ],
+      },
+      {
+        eyebrow: "THE HOME",
+        heading: "Fix What a Cold Weather Inspection Will Find",
+        body: "Buyers will test the heat, look at the roof and attic, and check how the house handles cold and wet weather. Service the heating system, address drips and drafts, and check the gutters and drainage before you list. Our [fall maintenance checklist](/blog/fall-home-maintenance-checklist-new-braunfels) covers the common items, and if you are weighing larger repairs, see [Repair or Sell As-Is](/blog/repair-or-sell-as-is-new-braunfels).",
+      },
+      {
+        eyebrow: "SHOWINGS",
+        heading: "Flexibility Around the Holidays",
+        body: "Holiday gatherings, travel, and short days make showings harder to schedule, so be as flexible as you reasonably can. Consider a lockbox with advance notice rather than requiring long lead times, and decide in advance how you will handle showings on or near major holidays. A buyer who cannot get inside the home will move on to the next one.",
+      },
+      {
+        eyebrow: "THE DECISION",
+        heading: "When Waiting for Spring Makes Sense",
+        body: "Waiting can be reasonable if your home needs work that is better done before it is seen, if the home shows far better in warm months, or if you have no deadline. List now if you have a move date, a purchase to coordinate, or carrying costs that add up each month; see [Selling and Buying at the Same Time](/blog/selling-and-buying-at-the-same-time-new-braunfels). It also helps to start preparing now, even if you list later, so you are not rushing when spring arrives.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Get a Plan Before You Decide",
+        body: "Todd Spencer can walk through the home, review recent sales and current competition, and give you a realistic read on pricing and timing, so you can choose between listing now and waiting with real numbers. Start with the [seller's guide](/selling-a-home-in-new-braunfels).",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is it a bad time to sell a house in the fall or winter?",
+        answer: "Not necessarily. There are usually fewer buyers, but there is also less competition from other listings, and buyers who are shopping often have a deadline. A well-priced, well-presented home can sell in any season.",
+      },
+      {
+        question: "Should I wait until spring to list my home?",
+        answer: "It depends on your circumstances. Spring generally brings more buyers, but waiting adds carrying costs and uncertainty. If you have a move date or need to sell, listing now can make sense, and if not, waiting is reasonable.",
+      },
+      {
+        question: "Will my home sell for less in winter?",
+        answer: "Value is driven by condition, location, and comparable sales, not the calendar. Pricing carries more weight with fewer buyers, since an overpriced home can sit unnoticed.",
+      },
+      {
+        question: "How should I prepare my home for winter showings?",
+        answer: "Keep it warm and well lit, clear the entry and walkways, keep seasonal decor neutral and modest, and have the heating system and roof checked. Book photos while there is good daylight.",
+      },
+      {
+        question: "How do holidays affect showings?",
+        answer: "Showings may slow around major holidays and for travel, so be flexible with scheduling and plan your launch date so your home is not listed during the quietest week.",
+      },
+      {
+        question: "Should I decorate my home for the holidays when it is listed?",
+        answer: "Light, neutral decorations can make a home feel warm, but too much can distract buyers or make rooms look smaller. Keep it simple, and put away personal items so buyers can imagine their own life there.",
+      },
+    ],
+  },
+  {
     slug: "rate-buydowns-seller-concessions-new-braunfels",
     eyebrow: "BUYER GUIDE",
     title: "Rate Buydowns and Seller Concessions in New Braunfels: How They Work",
@@ -87,7 +440,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "Calculator, house keys, and mortgage paperwork on a wooden table in warm natural light",
     category: "Buyer Guide",
     publishDate: "October 19, 2026",
-    isNew: true,
     intro: "When buyers talk about affording a home, the conversation usually stops at the price. But two tools can change what you actually pay without changing the price much at all: seller concessions, which cover some of your closing costs, and rate buydowns, which lower your interest rate for a period or for the life of the loan. Both are common in New Braunfels, especially with builders, and both are easy to misunderstand. This guide explains how they work, what the limits are, and how to decide whether either belongs in your offer. Programs, limits, and rates change, so confirm current details with your lender.",
     sections: [
       {
@@ -196,7 +548,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "Home inspector examining a residential HVAC unit outside a New Braunfels, Texas home",
     category: "Buyer Guide",
     publishDate: "October 14, 2026",
-    isNew: true,
     intro: "A home warranty comes up at nearly every closing table in New Braunfels. Sellers offer one to make a listing more appealing, buyers get asked whether they want one, and the sales pitch always sounds simple: if something breaks, the warranty covers it. The reality is more mixed. A warranty can be a useful safety net for some homes and some people, and a waste of money for others. This guide explains how they work, what they typically leave out, and how to decide.",
     sections: [
       {

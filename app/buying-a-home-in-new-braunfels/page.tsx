@@ -282,6 +282,9 @@ export default function BuyingAHomeInNewBraunfelsPage() {
               { href: "/blog/rate-buydowns-seller-concessions-new-braunfels", label: "Buydowns & Seller Concessions", dek: "How seller-paid closing costs and rate buydowns work, with real numbers." },
               { href: "/blog/home-warranty-new-braunfels", label: "Home Warranties", dek: "What they cover, what they exclude, and whether one is worth it." },
               { href: "/blog/fha-loans-new-braunfels", label: "FHA Loans", dek: "Low down payment, mortgage insurance, and property rules — and whether FHA fits you." },
+              { href: "/blog/contract-to-closing-timeline-new-braunfels", label: "Contract to Keys", dek: "The Texas closing timeline, from effective date to final walk-through." },
+              { href: "/blog/title-insurance-survey-new-braunfels", label: "Title Insurance & Surveys", dek: "What they cover, who usually pays, and what to check before closing." },
+              { href: "/blog/buying-a-home-over-the-holidays-new-braunfels", label: "Buying Over the Holidays", dek: "What changes for buyers in winter, and how to plan a year-end purchase." },
               { href: "/blog/va-home-loans-new-braunfels", label: "VA Home Loans", dek: "How VA loans work, and what military buyers should know about this market." },
             ].map((g) => (
               <Link key={g.href} href={g.href} className="group block rounded-[20px] border border-ink/[0.08] bg-paper p-6 transition-shadow duration-300 hover:shadow-lift">
