@@ -77,6 +77,195 @@ export type JournalPost = {
 
 export const journalPosts: JournalPost[] = [
   {
+    slug: "texas-seller-disclosure-notice-new-braunfels",
+    eyebrow: "SELLER GUIDE",
+    title: "The Texas Seller's Disclosure Notice: What New Braunfels Sellers Must Disclose",
+    dek: "What the Seller's Disclosure Notice covers, who has to complete it, why honesty protects you, and how to fill it out without creating problems after closing.",
+    metaTitle: "Texas Seller's Disclosure Notice | New Braunfels Sellers",
+    metaDescription: "What New Braunfels sellers must disclose in Texas: how the Seller's Disclosure Notice works, what to include, who is exempt, and how to avoid problems after closing.",
+    imageSrc: "/images/website-blog-repair-vs-sell-as-is.webp",
+    imageAlt: "A New Braunfels home exterior mid-repair with a ladder and paint supplies staged near the front porch, warm late-afternoon light, Hill Country trees in the background.",
+    category: "Seller Guide",
+    publishDate: "November 9, 2026",
+    isNew: true,
+    intro: "Most Texas sellers will be asked to complete a Seller's Disclosure Notice before a buyer makes an offer. It is a form in which you tell the buyer what you know about the condition of the home, and it is one of the most important documents in the sale. Sellers often find it uncomfortable to list problems, and some are tempted to leave things out. That is a mistake: the notice is where most disputes after closing begin. This guide explains what the notice covers, who has to complete it, and how to fill it out accurately. It is general information and not legal advice, so ask your agent or an attorney about your specific situation.",
+    sections: [
+      {
+        eyebrow: "THE BASICS",
+        heading: "What the Notice Is and Why It Exists",
+        body: "Texas law requires most sellers of residential property to give the buyer a written notice about the property's condition. The standard form walks through the structure and its systems and asks about the items you know of. It exists because Texas is a state where buyers are expected to inspect, but sellers are still required to be truthful about problems they are aware of. The notice does not replace an inspection, and it does not guarantee condition. It records what you knew and told the buyer at the time.",
+      },
+      {
+        eyebrow: "WHO COMPLETES IT",
+        heading: "Which Sellers Have to Provide One",
+        body: "The requirement applies to most sellers of homes with up to four dwelling units, but there are exceptions. Sellers who are exempt generally include those selling under a court order, personal representatives and trustees selling an estate or trust property, and some other special situations, and a builder selling a new home that has never been occupied is usually not covered the same way. If you are not sure whether you are exempt, ask your agent or attorney instead of assuming. See [Selling an Inherited House](/blog/selling-inherited-house-new-braunfels) for how this plays out when an estate is selling.",
+      },
+      {
+        eyebrow: "WHAT IT COVERS",
+        heading: "The Items You Will Be Asked About",
+        body: "The form asks about a long list of features and conditions. Some of the areas it typically covers are listed below, but read the current form carefully because it is detailed.",
+        bulletPoints: [
+          "Major systems and appliances: heating and cooling, plumbing, electrical, water heater, roof, and appliances that convey",
+          "Structure: foundation problems or past repairs, wall and ceiling defects, and previous or current water penetration",
+          "Environmental and safety items: flooding, whether the home is in a floodplain, and past fires, termite or wood-rot damage, and lead-based paint in older homes",
+          "Property and neighborhood: HOA membership and dues, boundary and easement issues, and shared structures such as fences or driveways",
+          "Insurance, utilities, and water: past insurance claims for damage, and details about the water source, a septic system, or a well on rural or acreage properties",
+        ],
+      },
+      {
+        eyebrow: "KNOWLEDGE",
+        heading: "You Disclose What You Actually Know",
+        body: "The notice is based on your actual awareness, not on what you could have found by inspecting your own home. If you know about a leak, a past foundation repair, or a flooding event, it belongs on the form, even if you fixed it. If you truly do not know the answer to a question, you can say so, but you cannot check a box that says there is no problem when you know otherwise. A knowingly false answer, or leaving out something you know is material, can expose you to a claim after closing, and it is far cheaper to disclose than to defend a dispute.",
+      },
+      {
+        eyebrow: "THE AS-IS QUESTION",
+        heading: "Selling As-Is Does Not Cancel the Notice",
+        body: "Listing a home as-is changes how repairs are negotiated, but it does not remove your duty to disclose what you know. Our guide to [repairing a home or selling it as-is](/blog/repair-or-sell-as-is-new-braunfels) explains how the two fit together. In short, as-is limits what you are willing to fix, while the disclosure notice is about telling the truth about what is wrong.",
+      },
+      {
+        eyebrow: "WHY HONESTY HELPS",
+        heading: "How Disclosure Protects You",
+        body: "A complete notice sets expectations before a buyer commits. Buyers who know about an older roof or a prior repair when they make an offer are less likely to renegotiate hard after the inspection, and a documented disclosure is better evidence than a memory if a dispute comes up later. Pair your notice with the preparation steps in our [staging and pre-listing checklist](/blog/home-staging-prep-checklist-new-braunfels) so the home is presented honestly and in its best light.",
+      },
+      {
+        eyebrow: "TIMING",
+        heading: "When the Buyer Receives It",
+        body: "The notice is generally due to the buyer on or before the effective date of the contract, and the contract spells out what happens if it arrives later. In practice, many agents have sellers complete the form before the home is listed so it can be provided with the first offer. A buyer then reviews it during the option period alongside the inspection; see [Texas Option Period and Earnest Money](/blog/texas-option-period-earnest-money-guide) for how that window works.",
+      },
+      {
+        eyebrow: "COMMON MISTAKES",
+        heading: "Mistakes to Avoid",
+        body: "Most problems come from a handful of habits.",
+        bulletPoints: [
+          "Leaving out a past repair because it was fixed; list it and describe what was done, and keep records",
+          "Guessing instead of checking: look at old inspection reports, insurance claims, and contractor invoices before you answer",
+          "Letting a family member or occupant complete the form without your review, since you are responsible for what it says",
+          "Rushing the form at the last minute without reading each question",
+          "Failing to update the notice if you learn something new before closing",
+        ],
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Fill It Out With Your Agent",
+        body: "Todd Spencer walks each seller through the notice question by question before the home is listed, so the answers are accurate and consistent with what a buyer's inspector is likely to find. For the broader picture of selling, start with the [seller's guide](/selling-a-home-in-new-braunfels), and see [how to price your home](/blog/price-your-home-new-braunfels) and [seller closing costs](/blog/seller-closing-costs-new-braunfels) for the numbers.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I have to give a seller's disclosure in Texas?",
+        answer: "Most sellers of residential property with up to four units must provide a written Seller's Disclosure Notice, though certain sellers, such as those selling under a court order or as a representative of an estate or trust, are generally exempt. If you are unsure, ask your agent or an attorney.",
+      },
+      {
+        question: "What happens if I leave something off the disclosure?",
+        answer: "If you knew about a material problem and did not disclose it, the buyer may bring a claim after closing. It is much safer to disclose what you know and keep records of repairs and inspections.",
+      },
+      {
+        question: "Do I have to disclose problems I already fixed?",
+        answer: "The form asks about past conditions and repairs as well as current ones, such as foundation repairs or water penetration. List what happened and what was done, and keep the paperwork so a buyer can see the repair was addressed.",
+      },
+      {
+        question: "Does selling as-is mean I do not have to disclose?",
+        answer: "No. As-is affects whether you will make repairs or give credits, but the duty to disclose known material defects remains.",
+      },
+      {
+        question: "When does the buyer get the disclosure?",
+        answer: "It is generally due on or before the effective date of the contract, and the contract addresses what happens if it is delivered later. Many sellers complete it before listing so it is ready with the first offer.",
+      },
+      {
+        question: "Can I say I do not know?",
+        answer: "Yes, if you truly do not know the answer to a question. But you cannot answer that there is no problem when you are aware of one, and you should check records, reports, and claims before you answer.",
+      },
+    ],
+  },
+  {
+    slug: "texas-homestead-exemption-new-braunfels",
+    eyebrow: "HOMEOWNER GUIDE",
+    title: "The Texas Homestead Exemption in New Braunfels: How to Apply and What It Saves",
+    dek: "How the homestead exemption lowers your property tax bill, how the 10% appraisal cap works, how to file with the appraisal district, and what changes for homeowners over 65.",
+    metaTitle: "Texas Homestead Exemption | New Braunfels Homeowners",
+    metaDescription: "How to claim the Texas homestead exemption in New Braunfels: what it saves, how the 10% appraisal cap works, how to apply with the Comal or Guadalupe appraisal district, and senior benefits.",
+    imageSrc: "/images/website-blog-new-braunfels-property-tax-guide.webp",
+    imageAlt: "Aerial view of a New Braunfels residential neighborhood with well-kept homes and tree-lined streets under bright Texas summer sky",
+    category: "Homeowner Guide",
+    publishDate: "November 6, 2026",
+    isNew: true,
+    intro: "Texas has no state income tax, but property taxes carry much of the load for schools and local services, so what you pay depends heavily on a few exemptions that you have to claim yourself. The homestead exemption is the most important one for anyone living in the home they own. It is free to apply for, it is not automatic, and many new owners miss it. This guide explains what the exemption does, how to apply in New Braunfels, and how it connects to the cap on yearly appraisal increases. Amounts and rules change with legislation and voter-approved amendments, so confirm the current figures with your appraisal district before you rely on any number here.",
+    sections: [
+      {
+        eyebrow: "THE BASICS",
+        heading: "What the Homestead Exemption Does",
+        body: "A homestead exemption subtracts a set amount from the taxable value of your primary residence before tax rates are applied. The biggest piece is for school district taxes, and in recent years the Legislature and voters have raised that amount. Your appraisal district can tell you the current figure, and your tax bill shows which exemptions are applied. Some local taxing units, such as the county or city, may offer their own optional exemptions or percentage reductions, which vary by entity. See [New Braunfels Property Tax Guide](/blog/new-braunfels-property-tax-guide) for how your total tax bill is built from the different taxing units.",
+      },
+      {
+        eyebrow: "THE CAP",
+        heading: "The 10% Limit on Appraisal Increases",
+        body: "Once a property has a homestead exemption, Texas law limits how much its taxable appraised value can rise from one year to the next, generally to 10% over the prior year's appraised value, even if the market value rises faster. The cap applies to the taxable value, not to the amount of your bill, since tax rates can still change. It begins the year after you first qualify, and it resets when the property is sold and a new owner applies. This is one reason claiming the exemption promptly matters.",
+      },
+      {
+        eyebrow: "WHO QUALIFIES",
+        heading: "Eligibility Basics",
+        body: "To claim a homestead exemption, the property generally has to be your principal residence, and you must own it. You cannot claim a homestead on more than one property, and investment properties and second homes do not qualify. Eligibility is measured as of January 1 of the tax year, so the timing of your purchase and move-in matters. If you bought partway through the year, ask the appraisal district how it applies to your situation.",
+      },
+      {
+        eyebrow: "HOW TO APPLY",
+        heading: "Filing With the Appraisal District",
+        body: "Applications are filed with the county appraisal district where the home is located. New Braunfels sits in both Comal and Guadalupe counties, so check which district your address falls under. Each district has an application form on its website, and filing is free. You will typically need to provide your name and ID information and the property address, and the form must be signed.",
+        bulletPoints: [
+          "File with the correct appraisal district for your address: Comal Appraisal District for properties in Comal County, or Guadalupe Appraisal District for properties in Guadalupe County",
+          "The general deadline is April 30 of the tax year, though late applications are allowed in some cases, so ask the district if you have missed it",
+          "You usually only apply once; the exemption continues each year as long as you own and live in the home",
+          "Do not pay a company to file for you: the application is free to file yourself",
+        ],
+      },
+      {
+        eyebrow: "SENIORS AND DISABLED OWNERS",
+        heading: "Additional Benefits for Age 65 and Over",
+        body: "Homeowners who are 65 or older, or who qualify as disabled, can receive an additional exemption on school district taxes, and their school district taxes are generally subject to a ceiling that limits how much the school tax on the home can rise. There are also optional local exemptions that some taxing units offer to seniors. Details differ by taxing unit and change over time, so confirm what applies with your appraisal district. If you are planning to retire here, see [Retiring to New Braunfels](/blog/retiring-to-new-braunfels).",
+      },
+      {
+        eyebrow: "NEW BUYERS",
+        heading: "What to Do After You Buy",
+        body: "Do not assume the seller's exemption carries over, since it generally ends when the property changes hands and the new owner has to apply. Mark a date to file once you have moved in, and confirm that your closing paperwork and mortgage escrow reflect the right taxes. Your lender's escrow estimate may be based on the previous owner's exemption status, which is why a first-year tax bill can differ from what you expected. See [Closing Costs in Texas](/blog/closing-costs-new-braunfels-texas) and [How Much House Can You Afford](/blog/how-much-house-can-you-afford-new-braunfels) for how taxes factor into your payment.",
+      },
+      {
+        eyebrow: "EVERY YEAR",
+        heading: "Check Your Notice and Know Your Protest Rights",
+        body: "Appraisal notices typically arrive in the spring, and you have a limited window to protest the value if you think it is too high. Your tax bill usually arrives in the fall, and it is worth confirming that your homestead exemption appears on it. If it does not, contact the appraisal district right away. Condition issues can matter when making a case for a lower value, so [keeping up with maintenance](/blog/fall-home-maintenance-checklist-new-braunfels) and records helps.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Ask Before You Assume",
+        body: "Todd Spencer can point you to the right appraisal district for your address and explain how the exemption fits into your overall budget. If you are shopping for a home, start with the [buyer's guide](/buying-a-home-in-new-braunfels), and if you are selling, remember that the buyer will need to apply for their own exemption.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the Texas homestead exemption?",
+        answer: "It is a reduction in the taxable value of your primary residence, applied before tax rates are calculated. It also unlocks the cap on yearly increases in taxable value. You have to apply for it; it is not automatic.",
+      },
+      {
+        question: "How do I apply for a homestead exemption in New Braunfels?",
+        answer: "File an application with the appraisal district for your property's county: Comal Appraisal District or Guadalupe Appraisal District. The form is free, and you typically apply once as long as you stay in the home.",
+      },
+      {
+        question: "When is the deadline to apply?",
+        answer: "The general deadline is April 30 of the tax year. Late applications are allowed in some situations, so contact the appraisal district if you have missed it.",
+      },
+      {
+        question: "What is the 10% appraisal cap?",
+        answer: "For a homestead, the taxable appraised value generally cannot rise more than 10% above the prior year's appraised value, even if the market value rises faster. It applies to the taxable value, not to the tax rate or the amount of your bill.",
+      },
+      {
+        question: "Does the exemption transfer when I buy a home?",
+        answer: "No. The seller's exemption generally ends when the property is sold, and the new owner has to apply for their own once the home is their principal residence.",
+      },
+      {
+        question: "Do investment properties and second homes qualify?",
+        answer: "No. The homestead exemption is only for your principal residence, and you can claim it on only one property.",
+      },
+    ],
+  },
+  {
     slug: "buying-a-home-over-the-holidays-new-braunfels",
     eyebrow: "BUYER GUIDE",
     title: "Buying a Home Over the Holidays in New Braunfels: Is Winter a Good Time?",
@@ -87,7 +276,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "Aerial view of a New Braunfels neighborhood with Hill Country terrain, mature trees, and residential homes with pools visible from above on a clear Texas afternoon",
     category: "Buyer Guide",
     publishDate: "November 3, 2026",
-    isNew: true,
     intro: "Many buyers assume the holidays are a bad time to house hunt: everyone is busy, the weather turns, and listings seem to thin out. Some of that is true. But the same conditions that discourage other buyers can work in your favor, and in a place like New Braunfels the market does not simply switch off in winter. This guide covers what usually changes between Thanksgiving and the new year, what does not, and how to plan a purchase that closes before or after the calendar turns. Conditions vary from year to year, so treat this as a framework rather than a forecast.",
     sections: [
       {
@@ -177,7 +365,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "Texas real estate documents, a house key, and a pen laid on a warm wooden desk in soft natural window light.",
     category: "Buyer Guide",
     publishDate: "October 30, 2026",
-    isNew: true,
     intro: "Getting an offer accepted feels like the finish line, but it is really the start of a series of deadlines. In Texas, the contract sets a clock that runs from the day it is fully signed, and missing a step can cost you money or the deal. This guide walks through the typical path from accepted offer to getting the keys, in the order things usually happen. Your contract controls the real dates, so use this as a map and keep a copy of your own deadlines. Closings commonly take about 30 to 45 days, though cash deals and new construction can look different.",
     sections: [
       {

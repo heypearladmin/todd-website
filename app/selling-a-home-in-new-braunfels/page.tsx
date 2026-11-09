@@ -298,6 +298,7 @@ export default function SellingAHomeInNewBraunfelsPage() {
               { href: "/blog/selling-inherited-house-new-braunfels", label: "Selling an Inherited House", dek: "Probate, taxes, and multiple heirs — a step-by-step guide." },
               { href: "/blog/selling-and-buying-at-the-same-time-new-braunfels", label: "Selling and Buying at the Same Time", dek: "Rent-backs, contingent offers, and bridge loans — how to time it right." },
               { href: "/blog/fsbo-vs-realtor-new-braunfels", label: "FSBO vs. Realtor", dek: "What a for-sale-by-owner seller actually saves — and gives up." },
+              { href: "/blog/texas-seller-disclosure-notice-new-braunfels", label: "Seller's Disclosure Notice", dek: "What Texas sellers must disclose, who is exempt, and how to fill out the form accurately." },
               { href: "/blog/selling-your-home-in-winter-new-braunfels", label: "Selling in Fall & Winter", dek: "How the slower months change selling, and how to prepare, price, and show your home." },
               { href: "/blog/price-your-home-new-braunfels", label: "How to Price Your Home", dek: "Comparable sales, price brackets, and why overpricing costs you in the first two weeks." },
               { href: "/blog/selling-home-new-braunfels-guide#getting-the-price-right-from-day-one", label: "Pricing Your Home", dek: "Strategic pricing vs. aspirational pricing, and how comps actually work." },
