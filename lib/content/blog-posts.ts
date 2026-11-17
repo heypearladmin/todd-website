@@ -77,6 +77,193 @@ export type JournalPost = {
 
 export const journalPosts: JournalPost[] = [
   {
+    slug: "septic-systems-private-wells-comal-county",
+    eyebrow: "BUYER GUIDE",
+    title: "Buying a Home With a Septic System or Private Well in Comal County",
+    dek: "What to inspect, test, and ask before you buy a New Braunfels-area home that is not on city sewer or city water, and what ongoing ownership involves.",
+    metaTitle: "Septic Systems & Private Wells | Comal County Buyers",
+    metaDescription: "Buying in Comal County with a septic system or private well? What to inspect and test, what lenders require, what maintenance costs, and the questions to ask before you make an offer.",
+    imageSrc: "/images/website-blog-utilities-available-new-braunfels-land.webp",
+    imageAlt: "Texas Hill Country rural road near New Braunfels with utility poles running alongside an unpaved lane through live oak trees and open ranchland",
+    category: "Buyer Guide",
+    publishDate: "November 19, 2026",
+    isNew: true,
+    intro: "Inside New Braunfels city limits, most homes connect to city water and sewer. Step outside the city, onto acreage, around Canyon Lake, or into older rural subdivisions, and many homes rely on a septic system, a private well, or both. Neither is a dealbreaker, and plenty of owners are happy with them, but they change how you inspect, finance, and maintain a house. A failing system can cost far more than a typical repair, so it pays to understand what you are buying. This guide covers how each system works, what to check, and what to ask. Rules and requirements vary by location and change over time, so confirm details with the county, your inspector, and your lender.",
+    sections: [
+      {
+        eyebrow: "HOW IT WORKS",
+        heading: "Septic Systems in Plain English",
+        body: "A septic system, which Texas regulators call an on-site sewage facility, treats household wastewater on your own property instead of sending it to a city plant. Wastewater flows into a tank where solids settle, and the liquid is then dispersed into the soil, by gravity in a conventional system or, in an aerobic system, after additional treatment and often through spray or drip irrigation. Which type a property uses depends on soil, lot size, and local rules, and aerobic systems are common where soil is shallow or rocky, as it often is in the Hill Country.",
+      },
+      {
+        eyebrow: "THE DIFFERENCE",
+        heading: "Conventional vs. Aerobic Systems",
+        body: "The two types have different upkeep and different risks.",
+        bulletPoints: [
+          "Conventional systems have fewer moving parts and are generally cheaper to maintain, but they need suitable soil and periodic tank pumping",
+          "Aerobic systems use an electric pump and aerator, and often a sprinkler or drip field, so they need regular servicing and the equipment can fail",
+          "Many aerobic systems require a maintenance agreement with a licensed provider, so ask whether one is in place and whether it transfers to you",
+          "Either type can fail if it is old, overused, or poorly maintained",
+        ],
+      },
+      {
+        eyebrow: "INSPECTION",
+        heading: "What to Do Before You Buy",
+        body: "A standard home inspection does not fully evaluate a septic system, and inspectors often note the limits of what they can see. Hire a licensed on-site sewage facility inspector who can examine the tank, pump, and drainage or spray field, and do it within your option period; see [Texas Option Period and Earnest Money](/blog/texas-option-period-earnest-money-guide). Ask the seller for the permit, the maintenance records, and the date the tank was last pumped. Our [home inspection guide](/blog/home-inspection-new-braunfels-texas) covers specialty inspections more broadly.",
+      },
+      {
+        eyebrow: "PRIVATE WELLS",
+        heading: "How a Private Well Differs From City Water",
+        body: "With a private well, you are your own water utility. The water comes from underground, so quantity and quality depend on the aquifer and the well's construction, and nobody tests it for you. Unlike city water, private wells are generally not regulated for drinking-water quality, so the testing is your responsibility. Some areas fall under a groundwater conservation district with rules about registering or pumping a well, so ask which district, if any, covers the property.",
+      },
+      {
+        eyebrow: "WELL TESTING",
+        heading: "What to Test and Look For",
+        body: "Order a water test from a certified lab, and ask about the well itself.",
+        bulletPoints: [
+          "Water quality: bacteria, nitrates, and other common contaminants, and hardness or mineral content, which affects appliances and taste",
+          "Flow and pressure: how many gallons per minute the well produces and how well it holds up under real use",
+          "Equipment: the age and condition of the pump, pressure tank, and wiring",
+          "Records: the well driller's report or registration if one exists, and any history of the well running low in dry periods",
+        ],
+      },
+      {
+        eyebrow: "FINANCING",
+        heading: "What Lenders May Require",
+        body: "Some loan programs, such as FHA and VA, may require a septic inspection or a water test, or both, when a home uses these systems, and requirements vary by lender. Ask your lender early so the inspections fit within your timeline; see [FHA Loans in New Braunfels](/blog/fha-loans-new-braunfels) and [VA Home Loans in New Braunfels](/blog/va-home-loans-new-braunfels). A system that does not pass can hold up the loan until it is repaired or replaced.",
+      },
+      {
+        eyebrow: "OWNERSHIP",
+        heading: "Costs and Maintenance After You Move In",
+        body: "Plan for routine upkeep, such as pumping a septic tank every few years, servicing an aerobic system, and replacing well equipment as it ages. The larger risk is replacement: a failed septic system or a new well can be a substantial expense, often in the tens of thousands of dollars, depending on the property. Treat the age and condition of both systems as part of the price you are willing to pay, and compare that to a similar home on city utilities. For the full cost picture, see [How Much House Can You Afford](/blog/how-much-house-can-you-afford-new-braunfels).",
+      },
+      {
+        eyebrow: "GOOD HABITS",
+        heading: "Protecting the System You Have",
+        body: "Spread out laundry loads, avoid flushing anything besides toilet paper, keep grease and chemicals out of the drain, protect the drain field from driving and heavy planting, and fix leaks promptly. Keep records of every service call, since they help you and a future buyer.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Ask the Right Questions Early",
+        body: "If you are looking at rural properties, acreage, or Canyon Lake-area homes, Todd Spencer can help you ask for the right records and coordinate the right inspections before you commit. See [Canyon Lake Real Estate](/blog/canyon-lake-real-estate-guide) and [Are Utilities Available? What Land Buyers Need to Know](/blog/are-utilities-available-new-braunfels-land), or start with the [buyer's guide](/buying-a-home-in-new-braunfels).",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is a home with a septic system a bad idea?",
+        answer: "Not necessarily. A properly designed and maintained system works well for many years. The key is to inspect it before you buy and understand its age, type, and maintenance history.",
+      },
+      {
+        question: "Does a regular home inspection cover the septic system?",
+        answer: "Generally not in depth. A general inspector may note visible issues, but a licensed on-site sewage facility inspector can evaluate the tank, pump, and drain or spray field more thoroughly.",
+      },
+      {
+        question: "How often does a septic tank need to be pumped?",
+        answer: "It depends on tank size, household size, and use, but many conventional tanks are pumped every few years. Ask the seller for service records and your inspector for a recommendation.",
+      },
+      {
+        question: "Who tests the water from a private well?",
+        answer: "You do. Private wells are generally not regulated for drinking-water quality, so buyers typically order a water test from a certified lab, and some lenders require one.",
+      },
+      {
+        question: "Can a septic or well issue stop a loan?",
+        answer: "It can. Some loan programs require inspections or tests when a home uses these systems, and a failing system may need repair or replacement before the loan can close. Ask your lender early.",
+      },
+      {
+        question: "What does it cost to replace a septic system or drill a well?",
+        answer: "Costs vary widely with soil, lot, and system type, and a replacement is often a substantial expense, commonly in the tens of thousands of dollars. Get quotes from licensed professionals for the specific property rather than relying on a general figure.",
+      },
+    ],
+  },
+  {
+    slug: "mud-pid-taxes-new-braunfels",
+    eyebrow: "BUYER GUIDE",
+    title: "MUD and PID Taxes in New Braunfels: What Buyers of Newer Communities Should Know",
+    dek: "How municipal utility districts and public improvement districts add to your tax bill, what the required notices say, and how to compare the true monthly cost of homes in different neighborhoods.",
+    metaTitle: "MUD & PID Taxes | New Braunfels Home Buyers",
+    metaDescription: "What MUD and PID taxes mean for New Braunfels buyers: how they work, how they change your monthly payment, what the required notices say, and questions to ask before you buy.",
+    imageSrc: "/images/website-blog-new-construction-vs-resale.webp",
+    imageAlt: "Side-by-side view of a freshly finished new construction home and a mature tree-lined resale home on a quiet New Braunfels street",
+    category: "Buyer Guide",
+    publishDate: "November 17, 2026",
+    isNew: true,
+    intro: "Two homes with the same price and the same mortgage can have very different monthly payments, and the difference often comes down to taxes you may not notice in the listing. In growing areas like New Braunfels, many newer neighborhoods were built with the help of special districts that pay for roads, water, sewer, and drainage, and homeowners repay that cost through additional taxes or assessments. Those are commonly called MUD and PID charges. They are not hidden, but they are easy to overlook, and they can add meaningfully to your annual bill. This guide explains how they work and how to account for them. Rates and districts vary by address, so confirm the details for any home you are considering.",
+    sections: [
+      {
+        eyebrow: "THE BASICS",
+        heading: "What a MUD Is",
+        body: "A municipal utility district, or MUD, is a special-purpose government district that can provide water, sewer, drainage, and sometimes roads or parks to a development. A developer builds the infrastructure, and the district reimburses the cost by selling bonds, which are then repaid over time through a property tax charged on the homes in the district. The result is that the homeowners, not the developer, ultimately fund the infrastructure. The MUD tax is on top of what you pay to the county, the school district, and any other taxing units.",
+      },
+      {
+        eyebrow: "THE BASICS",
+        heading: "What a PID Is",
+        body: "A public improvement district, or PID, is another way to fund infrastructure and amenities. It places an assessment on the properties in the district, which pays for things like streets, utilities, and community amenities, and it often shows up as a separate annual charge. Assessments are typically secured by a lien on the property, and the amount can depend on the lot or home value and the way the district structures its repayment. A PID assessment is not a property tax in the strict sense, but it is billed and collected in a similar way.",
+      },
+      {
+        eyebrow: "THE DIFFERENCE",
+        heading: "MUD vs. PID vs. HOA",
+        body: "These are easy to confuse. An HOA is a private association that enforces community rules and collects dues for shared spaces; see [HOA Communities in New Braunfels](/blog/hoa-communities-new-braunfels). A MUD is a governmental district funded by taxes. A PID is a district funded by assessments. A neighborhood can have an HOA, a MUD, and a PID at the same time, and each one has its own bill, its own rules, and its own effect on your cost of owning.",
+      },
+      {
+        eyebrow: "THE MATH",
+        heading: "How They Change Your Monthly Payment",
+        body: "Your lender counts these charges when calculating your monthly housing cost, so a higher tax rate can reduce how much home you qualify for. Here is a simple illustration, using made-up numbers only. If a home is valued at $400,000 and the extra district tax adds 0.5% of value each year, that is about $2,000 per year, or roughly $167 per month, on top of the regular tax and insurance. A PID assessment is billed as a set annual amount, so the effect depends on the figure for that lot. Always ask for the actual numbers for the address, rather than estimating from a neighboring street.",
+        bulletPoints: [
+          "Add up the tax rates of every taxing unit on the property, including any MUD, instead of looking at the city or county rate alone",
+          "Ask the seller or builder for the PID assessment amount and how long it lasts",
+          "Compare the all-in monthly cost across neighborhoods, not just the list price",
+          "Remember that the lender includes these charges in your debt-to-income ratio; see [How Much House Can You Afford](/blog/how-much-house-can-you-afford-new-braunfels)",
+        ],
+      },
+      {
+        eyebrow: "DISCLOSURE",
+        heading: "The Notices Texas Requires",
+        body: "Texas law requires that buyers receive written notice when a property is in a MUD or subject to a PID assessment, and the notice states the obligations and, for a MUD, the tax rate and bonds. The notices are usually included with the contract documents, and they matter: read them, and keep a copy. If a notice is missing, ask your agent or title company. The title commitment may also reference assessments; see [Title Insurance and Surveys in Texas](/blog/title-insurance-survey-new-braunfels).",
+      },
+      {
+        eyebrow: "WHERE YOU SEE IT",
+        heading: "New Construction and Master-Planned Communities",
+        body: "These districts are most common in newer, large developments, and builders often explain them in their sales materials. Compare any builder's estimated payment to the real tax figures, and read the guidance in [New Construction vs. Resale](/blog/new-construction-vs-resale-new-braunfels). For two examples of newer communities, see our guides to [Veramendi](/blog/veramendi-neighborhood-guide) and [Vintage Oaks](/blog/vintage-oaks-neighborhood-guide), and always verify what applies to the specific lot you are considering.",
+      },
+      {
+        eyebrow: "PLANNING",
+        heading: "Exemptions, Appeals, and the Long Game",
+        body: "Your homestead exemption can reduce taxes from some taxing units, though not every district applies the same exemptions; see [the Texas homestead exemption](/blog/texas-homestead-exemption-new-braunfels). District debt is paid down over time, and tax rates can change as the district grows or refinances its bonds. Ask how long the debt runs, whether the rate has changed in recent years, and whether homeowners have a say in district decisions. The general mechanics of how your bill is built are in the [New Braunfels Property Tax Guide](/blog/new-braunfels-property-tax-guide).",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Ask Before You Fall in Love With the House",
+        body: "Todd Spencer helps buyers pull the real tax and assessment figures for any address and compare the full monthly cost across neighborhoods. Start with the [buyer's guide](/buying-a-home-in-new-braunfels) and [closing costs in Texas](/blog/closing-costs-new-braunfels-texas).",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is a MUD tax?",
+        answer: "A MUD, or municipal utility district, is a special district that funds water, sewer, drainage, and other infrastructure for a development. Homeowners repay the district's bonds through an additional property tax on top of the regular county, school, and city taxes.",
+      },
+      {
+        question: "What is a PID assessment?",
+        answer: "A PID, or public improvement district, charges an assessment to properties in the district to fund infrastructure and amenities. It is billed annually, is typically secured by a lien on the property, and is separate from the regular property tax rate.",
+      },
+      {
+        question: "How do I know if a home is in a MUD or PID?",
+        answer: "Texas requires written notices for these obligations, usually included with the contract. You can also ask your agent, check the listing or builder materials, and confirm with the county tax office and your title company.",
+      },
+      {
+        question: "Are MUD and PID the same as HOA dues?",
+        answer: "No. An HOA is a private association funded by dues, a MUD is a governmental district funded by property taxes, and a PID is a district funded by assessments. A single neighborhood can have all three.",
+      },
+      {
+        question: "Does a MUD or PID affect how much I can borrow?",
+        answer: "Yes. Lenders include these charges in your monthly housing cost, so higher taxes or assessments can reduce the loan amount you qualify for at a given income.",
+      },
+      {
+        question: "Can I avoid MUD and PID charges?",
+        answer: "Only by choosing a home outside those districts. The charges attach to the property, so the better approach is to compare the full monthly cost, including these charges, when you evaluate homes.",
+      },
+    ],
+  },
+  {
     slug: "texas-seller-disclosure-notice-new-braunfels",
     eyebrow: "SELLER GUIDE",
     title: "The Texas Seller's Disclosure Notice: What New Braunfels Sellers Must Disclose",
@@ -87,7 +274,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "A New Braunfels home exterior mid-repair with a ladder and paint supplies staged near the front porch, warm late-afternoon light, Hill Country trees in the background.",
     category: "Seller Guide",
     publishDate: "November 9, 2026",
-    isNew: true,
     intro: "Most Texas sellers will be asked to complete a Seller's Disclosure Notice before a buyer makes an offer. It is a form in which you tell the buyer what you know about the condition of the home, and it is one of the most important documents in the sale. Sellers often find it uncomfortable to list problems, and some are tempted to leave things out. That is a mistake: the notice is where most disputes after closing begin. This guide explains what the notice covers, who has to complete it, and how to fill it out accurately. It is general information and not legal advice, so ask your agent or an attorney about your specific situation.",
     sections: [
       {
@@ -188,7 +374,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "Aerial view of a New Braunfels residential neighborhood with well-kept homes and tree-lined streets under bright Texas summer sky",
     category: "Homeowner Guide",
     publishDate: "November 6, 2026",
-    isNew: true,
     intro: "Texas has no state income tax, but property taxes carry much of the load for schools and local services, so what you pay depends heavily on a few exemptions that you have to claim yourself. The homestead exemption is the most important one for anyone living in the home they own. It is free to apply for, it is not automatic, and many new owners miss it. This guide explains what the exemption does, how to apply in New Braunfels, and how it connects to the cap on yearly appraisal increases. Amounts and rules change with legislation and voter-approved amendments, so confirm the current figures with your appraisal district before you rely on any number here.",
     sections: [
       {

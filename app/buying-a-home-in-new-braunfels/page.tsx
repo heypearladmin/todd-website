@@ -285,6 +285,8 @@ export default function BuyingAHomeInNewBraunfelsPage() {
               { href: "/blog/contract-to-closing-timeline-new-braunfels", label: "Contract to Keys", dek: "The Texas closing timeline, from effective date to final walk-through." },
               { href: "/blog/title-insurance-survey-new-braunfels", label: "Title Insurance & Surveys", dek: "What they cover, who usually pays, and what to check before closing." },
               { href: "/blog/buying-a-home-over-the-holidays-new-braunfels", label: "Buying Over the Holidays", dek: "What changes for buyers in winter, and how to plan a year-end purchase." },
+              { href: "/blog/mud-pid-taxes-new-braunfels", label: "MUD & PID Taxes", dek: "How special-district taxes and assessments change the true monthly cost of a newer community." },
+              { href: "/blog/septic-systems-private-wells-comal-county", label: "Septic Systems & Private Wells", dek: "What to inspect, test, and ask before buying a home that is not on city sewer or water." },
               { href: "/blog/va-home-loans-new-braunfels", label: "VA Home Loans", dek: "How VA loans work, and what military buyers should know about this market." },
             ].map((g) => (
               <Link key={g.href} href={g.href} className="group block rounded-[20px] border border-ink/[0.08] bg-paper p-6 transition-shadow duration-300 hover:shadow-lift">
