@@ -77,6 +77,206 @@ export type JournalPost = {
 
 export const journalPosts: JournalPost[] = [
   {
+    slug: "buying-a-home-in-2027-90-day-plan-new-braunfels",
+    eyebrow: "BUYER GUIDE",
+    title: "Planning to Buy a Home in 2027? A 90-Day Preparation Plan for New Braunfels Buyers",
+    dek: "A week-by-week plan for the three months before you start touring: credit, savings, pre-approval, documents, and the decisions that make your first offer stronger.",
+    metaTitle: "90-Day Home Buying Plan | New Braunfels, TX",
+    metaDescription: "Planning to buy a home in New Braunfels in 2027? A practical 90-day plan covering credit, savings, pre-approval, documents, budget, and what to decide before you start touring.",
+    imageSrc: "/images/website-blog-affordability-guide.webp",
+    imageAlt: "Calculator, house keys, and mortgage paperwork on a wooden table in warm natural light",
+    category: "Buyer Guide",
+    publishDate: "November 26, 2026",
+    isNew: true,
+    intro: "If buying a home is on your list for the new year, the best time to start is before you ever open a listing. The buyers who move confidently, and write strong offers, are usually the ones who spent the previous few months getting their finances and decisions in order. This guide lays out a 90-day plan you can start now, whether you are a first-time buyer or moving up. It will not make decisions for you, and your lender will have specific requirements, but it will show you what to do in what order so nothing catches you off guard. Programs, rates, and requirements change, so confirm current details with a lender.",
+    sections: [
+      {
+        eyebrow: "DAYS 1 TO 30",
+        heading: "Month One: Know Where You Stand",
+        body: "Start with an honest look at your finances before you talk to anyone about a loan.",
+        bulletPoints: [
+          "Pull your credit reports from all three bureaus, which you can do for free through the official annual credit report site, and check them for errors you can dispute",
+          "Add up your monthly debts, since lenders weigh them against your income",
+          "Look at your savings and sort them into three buckets: down payment, closing costs, and reserves for after you move in",
+          "Decide on a monthly payment you would be comfortable with, not just the largest one you might qualify for; see [How Much House Can You Afford](/blog/how-much-house-can-you-afford-new-braunfels)",
+          "Hold off on new debt: avoid financing a car, opening new credit cards, or making other large purchases before you buy",
+        ],
+      },
+      {
+        eyebrow: "DAYS 31 TO 60",
+        heading: "Month Two: Get Pre-Approved and Compare Lenders",
+        body: "A pre-approval is a lender's written review of your income, assets, and credit, and it is what sellers expect to see with an offer. It is different from a pre-qualification, which is usually a quick estimate. Talk to more than one lender, since rates, fees, and programs can differ, and ask each for a written loan estimate so you can compare them side by side. Rate shopping within a short window is generally treated as a single inquiry for scoring purposes, but ask your lender how it applies to you.",
+        bulletPoints: [
+          "Ask which loan types fit you, such as conventional, FHA, or VA; see [FHA Loans in New Braunfels](/blog/fha-loans-new-braunfels) and [VA Home Loans in New Braunfels](/blog/va-home-loans-new-braunfels)",
+          "Ask about down payment assistance programs and whether you may qualify; availability and rules change, so ask for current details",
+          "Ask how long the pre-approval is valid and what could change it",
+          "Gather your documents now, since lenders typically ask for recent pay stubs, W-2s or tax returns, bank statements, and identification",
+        ],
+      },
+      {
+        eyebrow: "DAYS 61 TO 90",
+        heading: "Month Three: Define What You Want and Learn the Market",
+        body: "With your numbers in place, turn to the home itself. List your must-haves and your nice-to-haves, and be honest about the trade-offs your budget requires; our guide to [what different budgets buy in New Braunfels](/blog/what-400k-500k-600k-buys-new-braunfels) shows what to expect. Look at neighborhoods, commutes, and costs beyond the price, such as HOA dues, special-district taxes, and flood risk. See [HOA Communities](/blog/hoa-communities-new-braunfels), [MUD and PID Taxes](/blog/mud-pid-taxes-new-braunfels), and the [flood zone guide](/blog/new-braunfels-flood-zone-guide).",
+      },
+      {
+        eyebrow: "THE FULL COST",
+        heading: "Budget for More Than the Down Payment",
+        body: "The price is not the full picture. Plan for closing costs, prepaid taxes and insurance, moving expenses, and the first repairs or furnishings. Our guide to [closing costs in Texas](/blog/closing-costs-new-braunfels-texas) explains what buyers pay at the table, and [home insurance in Texas](/blog/home-insurance-new-braunfels-texas) is worth reading early, since quotes can affect what you can comfortably afford. If you may ask for help from the seller, see [Rate Buydowns and Seller Concessions](/blog/rate-buydowns-seller-concessions-new-braunfels).",
+      },
+      {
+        eyebrow: "STRATEGY",
+        heading: "Get Ready to Act Quickly",
+        body: "When the right home appears, you want to move without scrambling. Know how Texas contracts work, including the option period and earnest money; see [Texas Option Period and Earnest Money](/blog/texas-option-period-earnest-money-guide) and [From Contract to Keys](/blog/contract-to-closing-timeline-new-braunfels). Read about [making a winning offer](/blog/winning-offer-new-braunfels-texas) so you understand what sellers weigh besides price.",
+      },
+      {
+        eyebrow: "TIMING",
+        heading: "When to Start Touring",
+        body: "Most buyers start touring in the last few weeks of their plan, once pre-approval is in hand. The market has its own rhythm, but it does not need to dictate yours; see [the best time to buy or sell in New Braunfels](/blog/best-time-to-buy-sell-home-new-braunfels) and [buying over the holidays](/blog/buying-a-home-over-the-holidays-new-braunfels). If a home you love shows up early, you will be ready because the work is done.",
+      },
+      {
+        eyebrow: "COMMON MISTAKES",
+        heading: "Mistakes That Can Slow or Stop a Loan",
+        body: "A few habits cause problems more often than any others.",
+        bulletPoints: [
+          "Changing jobs or income structure between pre-approval and closing without telling your lender",
+          "Opening new credit or making large purchases, such as furniture or a vehicle, before closing",
+          "Moving money between accounts without a paper trail, or making large unexplained deposits",
+          "Shopping only on rate and ignoring fees, or only on the monthly payment and ignoring the total cost",
+        ],
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Start the Clock Today",
+        body: "Todd Spencer can introduce you to local lenders, walk through your target neighborhoods, and help you build a timeline that fits your goals. Begin with the [buyer's guide](/buying-a-home-in-new-braunfels) and the [first-time homebuyer guide](/blog/first-time-homebuyer-new-braunfels).",
+      },
+    ],
+    faqs: [
+      {
+        question: "How early should I start preparing to buy a home?",
+        answer: "Starting about three months before you want to tour gives you time to check your credit, build savings, get pre-approved, and gather documents. If your credit needs work, you may want longer.",
+      },
+      {
+        question: "What is the difference between pre-qualification and pre-approval?",
+        answer: "Pre-qualification is usually a quick estimate based on information you provide. Pre-approval involves a lender reviewing your documents and credit, and it carries more weight with sellers.",
+      },
+      {
+        question: "What documents do lenders usually ask for?",
+        answer: "Commonly recent pay stubs, W-2s or tax returns, bank statements, and identification. Self-employed borrowers typically need more, so ask your lender for a checklist.",
+      },
+      {
+        question: "Should I pay off debt or save for a down payment first?",
+        answer: "It depends on the debt, your credit, and your savings. A lender can show how each choice affects your approval and payment, so ask before you make a large move.",
+      },
+      {
+        question: "Does shopping for a mortgage hurt my credit?",
+        answer: "Credit inquiries can have a small effect, but multiple mortgage inquiries within a short window are generally treated as one for scoring purposes. Ask your lender how it works in your case.",
+      },
+      {
+        question: "What should I avoid doing before closing?",
+        answer: "Avoid new debt, large purchases, job changes without telling your lender, and large unexplained deposits or transfers, since any of these can change your approval.",
+      },
+    ],
+  },
+  {
+    slug: "foundation-problems-new-braunfels-buyers",
+    eyebrow: "BUYER GUIDE",
+    title: "Foundation Problems in Texas: What New Braunfels Buyers Should Know",
+    dek: "What causes foundation movement in this part of Texas, what the warning signs look like, how an engineer's evaluation works, and how to handle a foundation issue in a purchase.",
+    metaTitle: "Foundation Problems in Texas | New Braunfels Buyers",
+    metaDescription: "Foundation issues in New Braunfels homes: warning signs, what an engineer's evaluation covers, repair options, how to negotiate, and how lenders and insurance treat foundation problems.",
+    imageSrc: "/images/website-blog-repair-vs-sell-as-is.webp",
+    imageAlt: "A New Braunfels home exterior mid-repair with a ladder and paint supplies staged near the front porch, warm late-afternoon light, Hill Country trees in the background.",
+    category: "Buyer Guide",
+    publishDate: "November 23, 2026",
+    isNew: true,
+    intro: "Foundation problems are one of the most common worries Texas buyers bring up, and also one of the most misunderstood. Some movement is normal, and many homes with visible cracks are fine. But a real foundation problem can be expensive, and it can affect your loan, your insurance, and your resale value. This guide explains why foundations move in this part of Texas, what to look for, how to get a clear answer from a qualified professional, and how to handle it in a contract. It is general information, not engineering advice, and every house is different.",
+    sections: [
+      {
+        eyebrow: "WHY IT HAPPENS",
+        heading: "Soil, Moisture, and Movement",
+        body: "A foundation sits on soil, and soil changes. In many parts of Texas, clay-rich soil swells when it is wet and shrinks when it dries, which moves the ground under a house. Around the Hill Country the soil varies a great deal, with clay in some areas and shallow rock in others, so conditions can differ from one neighborhood, and even one lot, to the next. Drainage, plumbing leaks, large trees, and long dry spells followed by heavy rain can all affect how a slab or pier-and-beam foundation behaves.",
+      },
+      {
+        eyebrow: "WARNING SIGNS",
+        heading: "What Buyers Notice First",
+        body: "Many signs show up inside the house before they show up at the foundation itself. None of these proves a problem on its own, but together they are worth a closer look.",
+        bulletPoints: [
+          "Cracks in drywall, especially diagonal cracks running from the corners of doors and windows",
+          "Stair-step cracks in brick or masonry",
+          "Doors and windows that stick, will not latch, or have uneven gaps",
+          "Floors that slope or feel uneven, or gaps between the floor and baseboards",
+          "Cracks in the slab, or separation between the foundation and the brick",
+        ],
+      },
+      {
+        eyebrow: "THE FIRST LOOK",
+        heading: "What a General Inspection Can and Cannot Tell You",
+        body: "A general inspector can note visible signs, such as cracks, sloping, or drainage problems, and will often recommend a closer look if something concerns them. They do not generally give a structural opinion. Ask your inspector for their honest read, and read our [home inspection guide](/blog/home-inspection-new-braunfels-texas) to understand what falls outside a standard report. Schedule inspections early, since the option period is short; see [Texas Option Period and Earnest Money](/blog/texas-option-period-earnest-money-guide).",
+      },
+      {
+        eyebrow: "THE ENGINEER",
+        heading: "Getting an Independent Evaluation",
+        body: "If something looks wrong, hire a licensed professional engineer who evaluates foundations to inspect the house and write a report. The report typically describes the condition of the foundation, whether movement is within normal ranges, and whether repair is recommended. Many buyers prefer an engineer who does not also sell repairs, since that keeps the opinion independent. Repair companies will give estimates, which are useful, but they have a stake in the work.",
+      },
+      {
+        eyebrow: "REPAIRS",
+        heading: "How Foundations Are Repaired",
+        body: "Repairs depend on the foundation type and the cause. Common approaches include installing piers or underpinning beneath the slab to stabilize it, leveling the structure, and correcting drainage or plumbing problems that contributed to the movement. Costs vary widely with the size of the house and the extent of the work, and can range from a modest repair to a significant expense, so get written estimates and a clear scope. Ask whether the repair company offers a warranty, what it covers, and whether it transfers to a new owner.",
+      },
+      {
+        eyebrow: "NEGOTIATING",
+        heading: "Handling It in the Contract",
+        body: "If an issue turns up during the option period, you generally have choices: ask the seller to repair it, ask for a credit or a price reduction, accept the house as it is, or terminate. If you ask for repairs, make sure the work is done by a qualified company, that you get documentation and any transferable warranty, and that the agreement is in writing. For more on how sellers think about this, see [Repair or Sell As-Is](/blog/repair-or-sell-as-is-new-braunfels), and for how a low price can interact with the appraisal, see [What Happens If the Appraisal Comes In Low](/blog/low-appraisal-new-braunfels).",
+      },
+      {
+        eyebrow: "DISCLOSURE",
+        heading: "What the Seller Has to Tell You",
+        body: "The Texas Seller's Disclosure Notice asks about foundation problems and past repairs, so read the notice carefully and compare it with what you see; see [the Texas Seller's Disclosure Notice](/blog/texas-seller-disclosure-notice-new-braunfels). A prior repair is not automatically a red flag, and a documented repair with a transferable warranty can be reassuring. A repair that is not mentioned or documented deserves questions.",
+      },
+      {
+        eyebrow: "FINANCING AND INSURANCE",
+        heading: "How Lenders and Insurers Treat Foundation Issues",
+        body: "Lenders and appraisers may flag structural problems, and some loan programs have property condition requirements that a significant foundation issue could affect. Talk to your lender early if an engineer's report recommends repairs. On the insurance side, homeowners policies often exclude or limit foundation damage, depending on the cause, so read your policy and ask your agent before you close; see [Home Insurance in Texas](/blog/home-insurance-new-braunfels-texas).",
+      },
+      {
+        eyebrow: "AFTER YOU BUY",
+        heading: "Keeping a Foundation Stable",
+        body: "Good habits help. Keep the soil around the house at a consistent moisture level, make sure the grade slopes away from the foundation, keep gutters and downspouts clear and directing water away, fix plumbing leaks promptly, and watch trees planted close to the house. Our [fall maintenance checklist](/blog/fall-home-maintenance-checklist-new-braunfels) includes a few of these items.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Do Not Guess. Get It Evaluated.",
+        body: "If a home you love shows signs of foundation movement, Todd Spencer can connect you with qualified inspectors and engineers and help you decide how to handle it in the contract. Start with the [buyer's guide](/buying-a-home-in-new-braunfels).",
+      },
+    ],
+    faqs: [
+      {
+        question: "Are foundation cracks always a serious problem?",
+        answer: "No. Small cracks are common and often cosmetic, and some movement is normal. Wide, growing, or diagonal cracks, sticking doors, and uneven floors deserve a closer look by a qualified professional.",
+      },
+      {
+        question: "Who should evaluate a foundation?",
+        answer: "A licensed professional engineer who evaluates foundations can give an independent opinion. Many buyers prefer an engineer who does not sell repairs, to avoid a conflict of interest.",
+      },
+      {
+        question: "What does foundation repair cost?",
+        answer: "It varies widely with the house, the foundation type, and the extent of the problem, from a modest repair to a significant expense. Get written estimates and a clear scope of work.",
+      },
+      {
+        question: "Can I back out of a purchase if I find a foundation problem?",
+        answer: "During the option period you can generally terminate for any reason. After it ends, your options narrow, so schedule inspections and any engineer's evaluation early.",
+      },
+      {
+        question: "Does homeowners insurance cover foundation damage?",
+        answer: "Often only in limited cases or not at all, depending on the policy and the cause. Read the policy and ask your agent what is excluded before you buy.",
+      },
+      {
+        question: "Is a house with a previous foundation repair a bad buy?",
+        answer: "Not necessarily. A documented repair by a reputable company, with a transferable warranty, can be reassuring. Ask for the records and have the home evaluated.",
+      },
+    ],
+  },
+  {
     slug: "septic-systems-private-wells-comal-county",
     eyebrow: "BUYER GUIDE",
     title: "Buying a Home With a Septic System or Private Well in Comal County",
@@ -87,7 +287,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "Texas Hill Country rural road near New Braunfels with utility poles running alongside an unpaved lane through live oak trees and open ranchland",
     category: "Buyer Guide",
     publishDate: "November 19, 2026",
-    isNew: true,
     intro: "Inside New Braunfels city limits, most homes connect to city water and sewer. Step outside the city, onto acreage, around Canyon Lake, or into older rural subdivisions, and many homes rely on a septic system, a private well, or both. Neither is a dealbreaker, and plenty of owners are happy with them, but they change how you inspect, finance, and maintain a house. A failing system can cost far more than a typical repair, so it pays to understand what you are buying. This guide covers how each system works, what to check, and what to ask. Rules and requirements vary by location and change over time, so confirm details with the county, your inspector, and your lender.",
     sections: [
       {
@@ -186,7 +385,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "Side-by-side view of a freshly finished new construction home and a mature tree-lined resale home on a quiet New Braunfels street",
     category: "Buyer Guide",
     publishDate: "November 17, 2026",
-    isNew: true,
     intro: "Two homes with the same price and the same mortgage can have very different monthly payments, and the difference often comes down to taxes you may not notice in the listing. In growing areas like New Braunfels, many newer neighborhoods were built with the help of special districts that pay for roads, water, sewer, and drainage, and homeowners repay that cost through additional taxes or assessments. Those are commonly called MUD and PID charges. They are not hidden, but they are easy to overlook, and they can add meaningfully to your annual bill. This guide explains how they work and how to account for them. Rates and districts vary by address, so confirm the details for any home you are considering.",
     sections: [
       {

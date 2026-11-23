@@ -287,6 +287,8 @@ export default function BuyingAHomeInNewBraunfelsPage() {
               { href: "/blog/buying-a-home-over-the-holidays-new-braunfels", label: "Buying Over the Holidays", dek: "What changes for buyers in winter, and how to plan a year-end purchase." },
               { href: "/blog/mud-pid-taxes-new-braunfels", label: "MUD & PID Taxes", dek: "How special-district taxes and assessments change the true monthly cost of a newer community." },
               { href: "/blog/septic-systems-private-wells-comal-county", label: "Septic Systems & Private Wells", dek: "What to inspect, test, and ask before buying a home that is not on city sewer or water." },
+              { href: "/blog/buying-a-home-in-2027-90-day-plan-new-braunfels", label: "90-Day Buyer Prep Plan", dek: "Credit, savings, pre-approval, and documents: what to do in the three months before you tour." },
+              { href: "/blog/foundation-problems-new-braunfels-buyers", label: "Foundation Problems", dek: "Warning signs, engineer evaluations, repair options, and how to handle them in a contract." },
               { href: "/blog/va-home-loans-new-braunfels", label: "VA Home Loans", dek: "How VA loans work, and what military buyers should know about this market." },
             ].map((g) => (
               <Link key={g.href} href={g.href} className="group block rounded-[20px] border border-ink/[0.08] bg-paper p-6 transition-shadow duration-300 hover:shadow-lift">
