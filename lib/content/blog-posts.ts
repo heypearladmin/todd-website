@@ -77,6 +77,213 @@ export type JournalPost = {
 
 export const journalPosts: JournalPost[] = [
   {
+    slug: "buying-a-home-from-out-of-state-new-braunfels",
+    eyebrow: "RELOCATION GUIDE",
+    title: "Buying a Home in New Braunfels From Out of State: How a Long-Distance Purchase Works",
+    dek: "How to tour, inspect, make an offer, and close on a New Braunfels home when you live somewhere else, plus the risks to avoid and the questions to ask before you commit.",
+    metaTitle: "Buying a Home in New Braunfels From Out of State",
+    metaDescription: "How to buy a New Braunfels home from out of state: virtual tours, inspections, making an offer, remote closing options, wire fraud safety, and when a visit in person is worth the trip.",
+    imageSrc: "/images/website-blog-moving-to-nb-relocation.webp",
+    imageAlt: "Wide editorial photograph of New Braunfels Hill Country at golden hour with river bend in foreground.",
+    category: "Relocation",
+    publishDate: "December 8, 2026",
+    isNew: true,
+    intro: "Many of the people who buy in New Braunfels are not local yet. They are moving from another part of Texas or from another state, often for work, family, or retirement, and they usually cannot fly in for every showing. Buying a home from a distance is very doable, and plenty of buyers do it well. It does ask for more planning, a few extra safeguards, and a good deal of trust in the people on the ground. This guide walks through how a long-distance purchase works, where it differs from a local one, and what to confirm before you commit. Your lender and title company set the real requirements, so use this as a framework and ask them for specifics.",
+    sections: [
+      {
+        eyebrow: "BEFORE YOU SEARCH",
+        heading: "Learn the Area Before You Fall for a House",
+        body: "A house is easy to evaluate from photos, but a neighborhood is not. Before you tour anything, narrow your list of areas using what you can research remotely: commute times, school zoning, HOA rules, property taxes, and flood risk. Our guides on [whether New Braunfels is a good place to live](/blog/is-new-braunfels-a-good-place-to-live), the [commute to Austin and San Antonio](/blog/new-braunfels-commute-guide), and [school districts](/blog/new-braunfels-school-districts-guide) can help you cut the search down. Costs are different from where you live now, so see the [cost of living comparison](/blog/cost-of-living-new-braunfels-vs-austin-san-antonio) and the [property tax guide](/blog/new-braunfels-property-tax-guide).",
+      },
+      {
+        eyebrow: "MONEY FIRST",
+        heading: "Get Pre-Approved Before You Tour",
+        body: "A pre-approval matters even more when you cannot come back for a second look, because homes that fit you can move quickly. Talk to a lender who is licensed to lend in Texas and familiar with the local market, and ask whether they can handle the documents and signatures remotely. If you are selling a home where you live now, ask how that sale affects your approval and timing; see [Selling and Buying at the Same Time](/blog/selling-and-buying-at-the-same-time-new-braunfels). Our [90-day preparation plan](/blog/buying-a-home-in-2027-90-day-plan-new-braunfels) covers the finances in more detail.",
+      },
+      {
+        eyebrow: "TOURING",
+        heading: "Virtual Tours, Video Walkthroughs, and One Real Visit",
+        body: "Good listing photos and a live video tour with your agent can tell you a lot, but they have limits. They do not show noise, smells, slopes, neighbors, or how the light falls through the day. Ask your agent to walk the property live on video and to show the street, the neighbors' yards, and the surroundings, not just the rooms. If you can manage one trip, save it for your top two or three homes, and use it to see the neighborhoods at different times of day.",
+        bulletPoints: [
+          "Ask for a live video walkthrough, and ask your agent to point out the issues, not only the highlights",
+          "Have your agent drive the route you would take to work, schools, and groceries",
+          "Check the flood map and elevation of any home near water; see the [flood zone guide](/blog/new-braunfels-flood-zone-guide)",
+          "Consider a short stay or rental first if you are unsure about the area",
+        ],
+      },
+      {
+        eyebrow: "YOUR REPRESENTATION",
+        heading: "Choose an Agent You Can Trust From a Distance",
+        body: "When you cannot be there, your agent becomes your eyes and your local judgment. Interview more than one, ask how they handle out-of-town buyers, and make sure your agreement spells out what they will do and for how long; see [Buyer Representation Agreements in Texas](/blog/buyer-representation-agreements-texas). Look for quick, clear communication, and ask what they will do if something goes wrong while you are away.",
+      },
+      {
+        eyebrow: "THE OFFER",
+        heading: "Making an Offer From Afar",
+        body: "Offers in Texas can be written and signed electronically, so distance rarely stops you from competing. The contract, option period, and earnest money work the same way they do for local buyers, and the deadlines do not stretch for out-of-town buyers; see [Texas Option Period and Earnest Money](/blog/texas-option-period-earnest-money-guide) and [How to Make a Winning Offer](/blog/winning-offer-new-braunfels-texas). Know in advance how you will deliver the earnest money and option fee, since they are due soon after the contract is signed.",
+      },
+      {
+        eyebrow: "INSPECTION",
+        heading: "Inspecting a Home You Cannot Attend",
+        body: "You do not have to be present for the inspection, but you should take part. Hire a licensed inspector, ask to join by video at the end of the inspection, and read the full report. If anything looks significant, ask about specialists, such as a foundation engineer or a septic inspector; see our guides to [home inspections](/blog/home-inspection-new-braunfels-texas), [foundation problems](/blog/foundation-problems-new-braunfels-buyers), and [septic systems and private wells](/blog/septic-systems-private-wells-comal-county). The option period is short, so schedule everything the day the contract is signed.",
+      },
+      {
+        eyebrow: "CLOSING",
+        heading: "Signing Remotely",
+        body: "Many buyers close without traveling to Texas, and the options depend on your title company and lender. Common approaches include signing with a mobile notary near you, a mail-away closing where documents are sent to you and returned, or an online notarization if your lender and title company allow it. Some situations call for a power of attorney, which must be acceptable to the lender and title company, so ask early. Your title company will explain the process; see [Title Insurance and Surveys in Texas](/blog/title-insurance-survey-new-braunfels) and [From Contract to Keys](/blog/contract-to-closing-timeline-new-braunfels).",
+        bulletPoints: [
+          "Ask your title company which remote signing methods they offer and how much lead time they need",
+          "Confirm wire instructions by calling a phone number you already trust, since wire fraud targets buyers who are closing remotely",
+          "Plan how and when your funds will move, since wires can take time",
+          "Ask when you can expect keys and possession, and who will hand them over if you are not there",
+        ],
+      },
+      {
+        eyebrow: "AFTER CLOSING",
+        heading: "Insurance, Utilities, and Taxes",
+        body: "Line up homeowners insurance before closing; see [Home Insurance in Texas](/blog/home-insurance-new-braunfels-texas). Set up utilities for your possession date, and apply for your homestead exemption once the home is your primary residence; see [the Texas homestead exemption](/blog/texas-homestead-exemption-new-braunfels). If the house will sit empty for a time, ask your agent about local help with checking on it. Our [relocation welcome packet](/blog/new-braunfels-relocation-welcome-packet) covers the first 90 days after you arrive.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Make the Distance Work for You",
+        body: "Todd Spencer works with buyers across the country and can set up video tours, local inspectors, and remote closing options so you do not need to be in New Braunfels to buy here. Start with the [relocation guide](/relocating-to-new-braunfels) and the [complete moving guide](/blog/moving-to-new-braunfels-relocation-guide).",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I buy a house in Texas without visiting in person?",
+        answer: "Yes, many buyers do. Offers and contracts can be signed electronically, and inspections and closings can often be handled remotely. Many buyers still make one trip to see their top choices.",
+      },
+      {
+        question: "Do I need to be at the closing?",
+        answer: "Not always. Depending on your lender and title company, you may be able to sign with a mobile notary, by mail-away closing, or by online notarization. Ask your title company early about the methods they offer.",
+      },
+      {
+        question: "How do I avoid wire fraud when closing remotely?",
+        answer: "Never rely on wire instructions in an email alone. Confirm the instructions by calling a phone number you already trust, such as the title company's number from their own website or your agent's office, before you send any funds.",
+      },
+      {
+        question: "How can I inspect a home I cannot visit?",
+        answer: "Hire a licensed inspector, ask to join the end of the inspection by video, and read the full report. If the inspector recommends a specialist, schedule that evaluation within the option period.",
+      },
+      {
+        question: "Is a power of attorney required to buy from out of state?",
+        answer: "Not usually, but it can be an option in some situations. Your lender and title company must approve it, so ask them early before you plan around it.",
+      },
+      {
+        question: "Should I rent first before buying?",
+        answer: "It can be a good idea if you are unsure about the area, since it lets you see neighborhoods, commutes, and daily life before you commit. It adds cost and a second move, so weigh that against buying sooner.",
+      },
+    ],
+  },
+  {
+    slug: "buyer-representation-agreements-texas",
+    eyebrow: "BUYER GUIDE",
+    title: "Buyer Representation Agreements in Texas: What to Know Before You Tour a Home",
+    dek: "What a buyer representation agreement is, why agents now ask for one early, how agent compensation works, and the terms to read before you sign.",
+    metaTitle: "Buyer Representation Agreements in Texas | New Braunfels",
+    metaDescription: "What a Texas buyer representation agreement is, how buyer agent compensation works, what terms to read before signing, and questions to ask an agent before you tour homes.",
+    imageSrc: "/images/website-blog-winning-offer-new-braunfels.webp",
+    imageAlt: "Close-up of a hand signing a real estate contract on a wooden desk with a pen, house keys, and natural window light in a Texas home",
+    category: "Buyer Guide",
+    publishDate: "December 4, 2026",
+    isNew: true,
+    intro: "If you have started working with a real estate agent recently, you may have been asked to sign a buyer representation agreement before seeing your first home. That is a change from how many buyers remember the process, and it has raised a lot of questions: Do I have to sign? What does it cost? Can I back out? This guide explains what the agreement is, why agents now ask for it up front, how compensation works, and what to read before you sign. It is general information, not legal advice, and the details vary by agent and brokerage, so ask questions and read the document yourself before you sign.",
+    sections: [
+      {
+        eyebrow: "THE BASICS",
+        heading: "What a Buyer Representation Agreement Is",
+        body: "A buyer representation agreement is a written contract between you and a real estate agent and their brokerage. It describes what the agent will do for you, how long the agreement lasts, how the agent will be paid, and how either side can end it. Without one, an agent may be helping you informally, but there is no written commitment on either side. Many Texas agents use a form published by Texas Realtors, though brokerages may have their own versions, so ask which one you are being given.",
+      },
+      {
+        eyebrow: "WHY NOW",
+        heading: "Why Agents Ask for One Earlier",
+        body: "Following a national legal settlement involving the National Association of Realtors, rules for Realtor members changed in August 2024. As a result, agents who are Realtor members are generally expected to have a written agreement with a buyer before touring a home with them. The change was meant to make the terms of the relationship, including pay, clear from the start. You may still talk with an agent, attend open houses, and ask questions before you decide on anyone, so you are not required to sign on the first conversation.",
+      },
+      {
+        eyebrow: "COMPENSATION",
+        heading: "How Buyer Agents Get Paid",
+        body: "Agent compensation is negotiable and is not set by law. In the past, buyer agent pay was commonly offered through the listing, and many buyers never saw it as a separate line. Today the agreement states the amount, and it can be structured in several ways.",
+        bulletPoints: [
+          "A percentage of the purchase price",
+          "A flat fee",
+          "An hourly or other arrangement, which is less common",
+          "A combination, such as a flat fee plus a percentage",
+        ],
+      },
+      {
+        eyebrow: "WHO PAYS",
+        heading: "Seller Contributions and What You Might Owe",
+        body: "A seller may offer to pay some or all of the buyer agent's fee as part of the deal, but this is a negotiation, not a guarantee. The agreement should say what happens if the seller pays less than the agreed amount, because the difference may be your responsibility at closing. Lenders also limit how much a seller can contribute toward your costs, and the limits depend on your loan type; see [Rate Buydowns and Seller Concessions](/blog/rate-buydowns-seller-concessions-new-braunfels) and [Closing Costs in Texas](/blog/closing-costs-new-braunfels-texas). Ask your agent to explain how the fee fits into your total costs before you make an offer.",
+      },
+      {
+        eyebrow: "READ THE TERMS",
+        heading: "The Terms That Matter Most",
+        body: "Before you sign, read the agreement from start to finish and ask about anything that is unclear. These are the areas to look at first.",
+        bulletPoints: [
+          "Term: how long the agreement lasts, and whether a shorter term is available",
+          "Exclusivity: whether you are committing to one agent for all homes or only certain ones",
+          "Compensation: the exact amount, how it is calculated, and what happens if the seller pays less",
+          "Termination: how you can end the agreement if the relationship is not working, and whether there is a fee",
+          "Protection period: whether you owe the fee if you buy a home the agent showed you after the agreement ends",
+          "Services: what the agent will do, such as touring, negotiating, and guiding you through closing",
+        ],
+      },
+      {
+        eyebrow: "BEFORE YOU SIGN",
+        heading: "Questions to Ask an Agent",
+        body: "You are hiring someone for a major financial decision, so it is reasonable to interview more than one agent. Ask how they work with buyers and how they communicate, ask for references or reviews, and ask them to walk you through the agreement line by line. Be wary of any agent who rushes you, will not explain a clause, or will not let you take the document home to read. A good agent welcomes the questions.",
+        bulletPoints: [
+          "What exactly will you do for me, from the first tour to closing?",
+          "How and when do you expect to be paid, and how does that change if a seller pays less?",
+          "Can I end the agreement if I am not happy, and what would that involve?",
+          "How do you handle a situation in which you could represent both buyer and seller?",
+          "Can the agreement be limited to a shorter time or specific areas?",
+        ],
+      },
+      {
+        eyebrow: "YOUR OPTIONS",
+        heading: "It Is Negotiable",
+        body: "Many parts of the agreement can be discussed, including the length, the fee structure, and the scope. If something does not work for you, say so before you sign. If you are comparing agents, compare the services and the terms, not only the fee. A lower fee with fewer services may not be a better deal than a clear, full-service arrangement.",
+      },
+      {
+        eyebrow: "WHERE IT FITS",
+        heading: "How It Fits Into the Buying Process",
+        body: "The agreement is usually the first formal step, followed by pre-approval, touring, and offers. See our [first-time homebuyer guide](/blog/first-time-homebuyer-new-braunfels), the [90-day preparation plan](/blog/buying-a-home-in-2027-90-day-plan-new-braunfels), and [From Contract to Keys](/blog/contract-to-closing-timeline-new-braunfels) for the steps that follow.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Ask Todd Anything Before You Sign",
+        body: "Todd Spencer is happy to walk through what he does for buyers, how he is paid, and what the agreement says, before you commit to anything. Start with the [buyer's guide](/buying-a-home-in-new-braunfels) and the [relocation guide](/relocating-to-new-braunfels) if you are moving from out of the area.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I have to sign a buyer representation agreement?",
+        answer: "If you want an agent who is a Realtor member to tour homes with you, they will generally ask for a written agreement first. You can talk with agents, ask questions, and attend open houses before you decide whom to sign with.",
+      },
+      {
+        question: "How much does a buyer's agent cost?",
+        answer: "Compensation is negotiable and is stated in the agreement. It may be a percentage, a flat fee, or another arrangement. Ask the agent how it works and how it fits into your closing costs.",
+      },
+      {
+        question: "Who pays the buyer's agent?",
+        answer: "It depends on the agreement and the deal. A seller may agree to pay some or all of it, but it is negotiated. If the seller pays less than the agreed amount, the difference may be your responsibility.",
+      },
+      {
+        question: "Can I cancel a buyer representation agreement?",
+        answer: "That depends on the terms. Check the termination section before you sign, and ask what is required to end it early and whether any fee applies.",
+      },
+      {
+        question: "Can I work with more than one agent?",
+        answer: "An exclusive agreement commits you to one agent for the covered homes and period. Read the exclusivity terms and ask whether a non-exclusive or shorter agreement is available.",
+      },
+      {
+        question: "What is a protection period?",
+        answer: "A protection period is a clause saying you may still owe the agent's fee if you buy a home they showed you within a set time after the agreement ends. Ask how long it lasts and which homes it covers.",
+      },
+    ],
+  },
+  {
     slug: "buying-a-home-in-2027-90-day-plan-new-braunfels",
     eyebrow: "BUYER GUIDE",
     title: "Planning to Buy a Home in 2027? A 90-Day Preparation Plan for New Braunfels Buyers",
@@ -87,7 +294,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "Calculator, house keys, and mortgage paperwork on a wooden table in warm natural light",
     category: "Buyer Guide",
     publishDate: "November 26, 2026",
-    isNew: true,
     intro: "If buying a home is on your list for the new year, the best time to start is before you ever open a listing. The buyers who move confidently, and write strong offers, are usually the ones who spent the previous few months getting their finances and decisions in order. This guide lays out a 90-day plan you can start now, whether you are a first-time buyer or moving up. It will not make decisions for you, and your lender will have specific requirements, but it will show you what to do in what order so nothing catches you off guard. Programs, rates, and requirements change, so confirm current details with a lender.",
     sections: [
       {
@@ -188,7 +394,6 @@ export const journalPosts: JournalPost[] = [
     imageAlt: "A New Braunfels home exterior mid-repair with a ladder and paint supplies staged near the front porch, warm late-afternoon light, Hill Country trees in the background.",
     category: "Buyer Guide",
     publishDate: "November 23, 2026",
-    isNew: true,
     intro: "Foundation problems are one of the most common worries Texas buyers bring up, and also one of the most misunderstood. Some movement is normal, and many homes with visible cracks are fine. But a real foundation problem can be expensive, and it can affect your loan, your insurance, and your resale value. This guide explains why foundations move in this part of Texas, what to look for, how to get a clear answer from a qualified professional, and how to handle it in a contract. It is general information, not engineering advice, and every house is different.",
     sections: [
       {

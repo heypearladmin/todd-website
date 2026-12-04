@@ -304,6 +304,7 @@ export default function RelocatingToNewBraunfelsPage() {
               { href: "/blog/remote-workers-guide-new-braunfels", label: "Remote Worker's Guide", dek: "Internet, coworking, and what working from home here actually looks like." },
               { href: "/blog/retiring-to-new-braunfels", label: "Retiring to New Braunfels", dek: "Real numbers on healthcare, taxes, and pace of life for retirees." },
               { href: "/blog/new-braunfels-commute-guide", label: "Commute Guide", dek: "Realistic drive times to Austin and San Antonio, by time of day." },
+              { href: "/blog/buying-a-home-from-out-of-state-new-braunfels", label: "Buying From Out of State", dek: "Virtual tours, remote inspections, and signing your closing from a distance." },
               { href: "/blog/new-braunfels-relocation-welcome-packet", label: "Relocation Welcome Packet", dek: "The practical first-90-days checklist for newcomers." },
             ].map((g) => (
               <Link key={g.href} href={g.href} className="group block rounded-[20px] border border-ink/[0.08] bg-paper p-6 transition-shadow duration-300 hover:shadow-lift">
