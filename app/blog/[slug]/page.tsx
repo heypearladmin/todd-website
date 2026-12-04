@@ -99,6 +99,9 @@ const PLACEHOLDER_BODY = [
   },
 ];
 
+// Scheduled posts go live on their publishDate: regenerate hourly.
+export const revalidate = 3600;
+
 export default async function BlogArticlePage({
   params,
 }: {

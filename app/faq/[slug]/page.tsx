@@ -57,6 +57,9 @@ export async function generateMetadata({
   };
 }
 
+// Scheduled posts go live on their publishDate: regenerate hourly.
+export const revalidate = 3600;
+
 export default async function FaqPage({
   params,
 }: {

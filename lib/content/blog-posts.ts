@@ -75,7 +75,7 @@ export type JournalPost = {
 };
 
 
-export const journalPosts: JournalPost[] = [
+const allJournalPosts: JournalPost[] = [
   {
     slug: "buying-a-home-from-out-of-state-new-braunfels",
     eyebrow: "RELOCATION GUIDE",
@@ -8355,6 +8355,35 @@ function slugFromBlogHref(href: string): string | null {
   return match ? match[1] : null;
 }
 
+const MONTHS = ["january","february","march","april","may","june","july","august","september","october","november","december"];
+
+/** "December 8, 2026" -> "2026-12-08" (null when unparsable). */
+function publishDateKey(publishDate: string | undefined): string | null {
+  const m = publishDate?.trim().match(/^([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})$/);
+  if (!m) return null;
+  const mi = MONTHS.indexOf(m[1].toLowerCase());
+  if (mi < 0) return null;
+  return `${m[3]}-${String(mi + 1).padStart(2, "0")}-${m[2].padStart(2, "0")}`;
+}
+
+/** Today in Todd's timezone as "YYYY-MM-DD". */
+function todayKey(): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(new Date());
+}
+
+/**
+ * Posts whose publishDate has arrived (America/Chicago). Future-dated posts are
+ * scheduled: they stay hidden everywhere and go live on their date when the
+ * hourly-revalidated pages next regenerate. Unparsable dates count as published.
+ */
+export function getPublishedPosts(): JournalPost[] {
+  const today = todayKey();
+  return allJournalPosts.filter((p) => {
+    const k = publishDateKey(p.publishDate);
+    return k === null || k <= today;
+  });
+}
+
 export function findBlogArticle(slug: string): BlogArticle | null {
   const fromExplore = exploreTiles.find((t) => slugFromBlogHref(t.href) === slug);
   if (fromExplore) {
@@ -8382,7 +8411,7 @@ export function findBlogArticle(slug: string): BlogArticle | null {
       href: fromInsight.href,
     };
   }
-  const fromJournal = journalPosts.find((p) => p.slug === slug);
+  const fromJournal = getPublishedPosts().find((p) => p.slug === slug);
   if (fromJournal) {
     return {
       slug,
@@ -8401,7 +8430,7 @@ export function findBlogArticle(slug: string): BlogArticle | null {
 }
 
 export function findJournalPost(slug: string): JournalPost | null {
-  return journalPosts.find((p) => p.slug === slug) ?? null;
+  return getPublishedPosts().find((p) => p.slug === slug) ?? null;
 }
 
 export function getAllBlogSlugs(): string[] {
@@ -8414,7 +8443,7 @@ export function getAllBlogSlugs(): string[] {
     const s = slugFromBlogHref(c.href);
     if (s) slugs.add(s);
   }
-  for (const p of journalPosts) {
+  for (const p of getPublishedPosts()) {
     slugs.add(p.slug);
   }
   return Array.from(slugs);

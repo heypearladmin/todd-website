@@ -20,6 +20,9 @@ function parseBlogDate(publishDate: string): Date {
   return isNaN(d.getTime()) ? STATIC_LAST_MODIFIED : d;
 }
 
+// Scheduled posts go live on their publishDate: regenerate hourly.
+export const revalidate = 3600;
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = STATIC_LAST_MODIFIED;
 

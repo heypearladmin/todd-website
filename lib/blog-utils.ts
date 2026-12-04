@@ -1,5 +1,5 @@
 import type { JournalPost, JournalFaq } from "./home-content";
-import { journalPosts } from "./home-content";
+import { getPublishedPosts } from "./home-content";
 
 export type RelatedFaqItem = { faq: JournalFaq; faqSlug: string; postSlug: string };
 
@@ -54,12 +54,12 @@ export function readingTime(post: JournalPost): number {
 }
 
 export function getRelatedPosts(current: JournalPost, max = 3): JournalPost[] {
-  const sameCategory = journalPosts.filter(
+  const sameCategory = getPublishedPosts().filter(
     (p) => p.slug !== current.slug && p.category === current.category
   );
   if (sameCategory.length >= max) return sameCategory.slice(0, max);
 
-  const crossCategory = journalPosts.filter(
+  const crossCategory = getPublishedPosts().filter(
     (p) => p.slug !== current.slug && p.category !== current.category
   );
   return [...sameCategory, ...crossCategory].slice(0, max);
@@ -68,7 +68,7 @@ export function getRelatedPosts(current: JournalPost, max = 3): JournalPost[] {
 export function getFaqBySlug(
   faqSlug: string
 ): { faq: JournalFaq; post: JournalPost } | null {
-  for (const post of journalPosts) {
+  for (const post of getPublishedPosts()) {
     if (!post.faqs) continue;
     for (const faq of post.faqs) {
       if (slugifyHeading(faq.question) === faqSlug) {
@@ -96,7 +96,7 @@ export function getRelatedFaqs(
   }
 
   // Cross-post FAQs from same category
-  for (const p of journalPosts) {
+  for (const p of getPublishedPosts()) {
     if (p.slug === post.slug || p.category !== post.category || !p.faqs) continue;
     for (const faq of p.faqs) {
       const s = slugifyHeading(faq.question);
@@ -113,7 +113,7 @@ export function getRelatedFaqs(
 export function getAllFaqSlugs(): string[] {
   const seen = new Set<string>();
   const slugs: string[] = [];
-  for (const post of journalPosts) {
+  for (const post of getPublishedPosts()) {
     if (!post.faqs) continue;
     for (const faq of post.faqs) {
       const slug = slugifyHeading(faq.question);

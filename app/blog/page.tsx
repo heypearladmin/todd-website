@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { insightCards, journalPosts } from "@/lib/home-content";
+import { insightCards, getPublishedPosts } from "@/lib/home-content";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbSchema } from "@/lib/seo/schemas";
 import { site } from "@/lib/site";
@@ -29,6 +29,9 @@ export const metadata: Metadata = {
   },
 };
 
+// Scheduled posts go live on their publishDate: regenerate hourly.
+export const revalidate = 3600;
+
 export default function BlogIndexPage() {
   return (
     <>
@@ -55,7 +58,7 @@ export default function BlogIndexPage() {
 
         {/* New journal articles */}
         <div className="mt-16 grid grid-cols-1 gap-7 md:grid-cols-2 lg:gap-8">
-          {journalPosts.map((post) => (
+          {getPublishedPosts().map((post) => (
             <article key={post.slug} className="group">
               <Link href={`/blog/${post.slug}`} className="block">
                 <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[24px] bg-ink/[0.04] shadow-surface ring-1 ring-ink/[0.06] transition-shadow duration-cinema ease-cinema group-hover:shadow-surface-hover">

@@ -19,7 +19,7 @@ import {
   faqSchema,
 } from "@/lib/seo/schemas";
 import { site } from "@/lib/site";
-import { journalPosts } from "@/lib/home-content";
+import { getPublishedPosts } from "@/lib/home-content";
 
 export const metadata: Metadata = {
   title: { absolute: "New Braunfels Real Estate Agent — Todd Spencer" },
@@ -77,9 +77,13 @@ const homepageFaqs = [
   },
 ];
 
-const latestPosts = journalPosts.filter((p) => p.isNew).slice(0, 2);
+
+
+// Scheduled posts go live on their publishDate: regenerate hourly.
+export const revalidate = 3600;
 
 export default function HomePage() {
+  const latestPosts = getPublishedPosts().filter((p) => p.isNew).slice(0, 2);
   return (
     <>
       <JsonLd schema={organizationSchema() as Record<string, unknown>} />

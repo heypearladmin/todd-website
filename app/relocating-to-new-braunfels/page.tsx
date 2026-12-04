@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/site";
+import { findBlogArticle } from "@/lib/home-content";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbSchema, faqSchema, howToSchema, servicePageSchema } from "@/lib/seo/schemas";
 
@@ -306,7 +307,9 @@ export default function RelocatingToNewBraunfelsPage() {
               { href: "/blog/new-braunfels-commute-guide", label: "Commute Guide", dek: "Realistic drive times to Austin and San Antonio, by time of day." },
               { href: "/blog/buying-a-home-from-out-of-state-new-braunfels", label: "Buying From Out of State", dek: "Virtual tours, remote inspections, and signing your closing from a distance." },
               { href: "/blog/new-braunfels-relocation-welcome-packet", label: "Relocation Welcome Packet", dek: "The practical first-90-days checklist for newcomers." },
-            ].map((g) => (
+            ]
+              .filter((g) => findBlogArticle(g.href.replace("/blog/", "")) !== null)
+              .map((g) => (
               <Link key={g.href} href={g.href} className="group block rounded-[20px] border border-ink/[0.08] bg-paper p-6 transition-shadow duration-300 hover:shadow-lift">
                 <h3 className="text-[0.9375rem] font-semibold text-ink transition-colors duration-200 group-hover:text-primary">{g.label}</h3>
                 <p className="mt-2 text-[0.8125rem] leading-relaxed text-ink/60">{g.dek}</p>
