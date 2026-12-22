@@ -290,6 +290,9 @@ export default function BuyingAHomeInNewBraunfelsPage() {
               { href: "/blog/buying-a-home-in-2027-90-day-plan-new-braunfels", label: "90-Day Buyer Prep Plan", dek: "Credit, savings, pre-approval, and documents: what to do in the three months before you tour." },
               { href: "/blog/foundation-problems-new-braunfels-buyers", label: "Foundation Problems", dek: "Warning signs, engineer evaluations, repair options, and how to handle them in a contract." },
               { href: "/blog/buyer-representation-agreements-texas", label: "Buyer Representation Agreements", dek: "What the agreement says, how agent pay works, and the terms to read before you sign." },
+              { href: "/blog/cash-offers-vs-financing-new-braunfels", label: "Cash Offers vs. Financing", dek: "How financed buyers can compete with cash, and what sellers really weigh." },
+              { href: "/blog/buying-a-second-home-new-braunfels", label: "Buying a Second Home", dek: "How financing, insurance, taxes, and upkeep differ for a getaway or rental." },
+              { href: "/blog/rent-vs-buy-new-braunfels-2027", label: "Rent or Buy in 2027?", dek: "A way to compare the full costs of renting and buying with your own numbers." },
               { href: "/blog/va-home-loans-new-braunfels", label: "VA Home Loans", dek: "How VA loans work, and what military buyers should know about this market." },
             ].map((g) => (
               <Link key={g.href} href={g.href} className="group block rounded-[20px] border border-ink/[0.08] bg-paper p-6 transition-shadow duration-300 hover:shadow-lift">

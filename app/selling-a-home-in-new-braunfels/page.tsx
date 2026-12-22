@@ -300,6 +300,7 @@ export default function SellingAHomeInNewBraunfelsPage() {
               { href: "/blog/fsbo-vs-realtor-new-braunfels", label: "FSBO vs. Realtor", dek: "What a for-sale-by-owner seller actually saves — and gives up." },
               { href: "/blog/texas-seller-disclosure-notice-new-braunfels", label: "Seller's Disclosure Notice", dek: "What Texas sellers must disclose, who is exempt, and how to fill out the form accurately." },
               { href: "/blog/selling-your-home-in-winter-new-braunfels", label: "Selling in Fall & Winter", dek: "How the slower months change selling, and how to prepare, price, and show your home." },
+              { href: "/blog/pre-listing-home-inspection-new-braunfels", label: "Pre-Listing Inspection", dek: "Whether inspecting before you list is worth it, and what to do with the findings." },
               { href: "/blog/price-your-home-new-braunfels", label: "How to Price Your Home", dek: "Comparable sales, price brackets, and why overpricing costs you in the first two weeks." },
               { href: "/blog/selling-home-new-braunfels-guide#getting-the-price-right-from-day-one", label: "Pricing Your Home", dek: "Strategic pricing vs. aspirational pricing, and how comps actually work." },
               { href: "/blog/selling-home-new-braunfels-guide#evaluating-offers-and-getting-to-the-closing-table", label: "Offers, Negotiation & Closing", dek: "Evaluating offers beyond price, and the Texas closing timeline." },

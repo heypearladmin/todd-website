@@ -77,6 +77,416 @@ export type JournalPost = {
 
 const allJournalPosts: JournalPost[] = [
   {
+    slug: "rent-vs-buy-new-braunfels-2027",
+    eyebrow: "BUYER GUIDE",
+    title: "Rent or Buy in New Braunfels in 2027? How to Run Your Own Numbers",
+    dek: "A practical way to compare renting and buying in New Braunfels, including the costs people forget, how long you need to stay, and signs you are ready.",
+    metaTitle: "Rent vs. Buy in New Braunfels for 2027 | Buyer Guide",
+    metaDescription: "Should you rent or buy in New Braunfels in 2027? A framework for comparing true monthly costs, how long you need to stay, the costs people forget, and signs you are ready to buy.",
+    imageSrc: "/images/website-blog-affordability-guide.webp",
+    imageAlt: "Calculator, notepad, and house keys on a table beside a window with a soft winter morning light",
+    category: "Buyer Guide",
+    publishDate: "December 24, 2026",
+    isNew: true,
+    intro: "The start of a new year is when many people ask whether it is time to stop renting. There is no universal answer. Whether buying beats renting depends on your finances, how long you expect to stay, and what homes and rents actually cost where you want to live. This guide gives you a way to compare the two honestly with your own numbers, rather than relying on a rule of thumb, and points out the costs that tend to be left out. It is general information and not financial advice, so talk with a lender and, if you wish, a financial professional about your own situation.",
+    sections: [
+      {
+        eyebrow: "THE COMPARISON",
+        heading: "Compare the Full Cost, Not Just the Payment",
+        body: "A mortgage payment is not the full cost of owning, and rent is not the full cost of renting. When you buy, add property taxes, homeowners insurance, maintenance, any HOA dues, and possible mortgage insurance. When you rent, include renters insurance, annual rent increases, and any fees. Our [cost of living comparison](/blog/cost-of-living-new-braunfels-vs-austin-san-antonio) and [property tax guide](/blog/new-braunfels-property-tax-guide) help with the local figures.",
+      },
+      {
+        eyebrow: "UPFRONT MONEY",
+        heading: "What Buying Takes Up Front",
+        body: "Buying requires cash at the start: a down payment, closing costs, and a cushion for moving and early repairs. See [Closing Costs for Buyers](/blog/closing-costs-new-braunfels-texas) for what to expect. The cash you put into a home is also money that is no longer available for other uses, which is part of the true comparison. Keep some savings in reserve after closing so one repair does not become a crisis.",
+      },
+      {
+        eyebrow: "TIME",
+        heading: "How Long Will You Stay?",
+        body: "Buying costs money to start and to sell later, so it usually makes more sense the longer you stay. If you might move within a few years, those transaction costs can outweigh the benefits of owning. If you expect to stay put for a good while, the picture changes. Think about your job, your family, and your plans, and be realistic about how likely they are to change.",
+      },
+      {
+        eyebrow: "THE FORGOTTEN COSTS",
+        heading: "Costs New Owners Often Miss",
+        body: "Owners pay for things landlords usually handle. A repair that comes up on a Sunday is yours to solve, and big systems wear out on their own schedule.",
+        bulletPoints: [
+          "Maintenance and repairs, often estimated as a percentage of the home's value each year",
+          "Replacing the roof, the HVAC system, or the water heater eventually",
+          "Higher insurance and property tax bills than the first estimate, in some cases",
+          "Lawn care, pest control, and utilities that may have been included in your rent",
+        ],
+      },
+      {
+        eyebrow: "THE UPSIDE",
+        heading: "What Owning Can Give You",
+        body: "Owning can give you stability, control over your space, and the chance to build equity as you pay down the loan. Your principal payments build ownership, though a home's value can rise or fall, so it is not guaranteed to grow. Payments can also be more predictable than rent when you have a fixed-rate loan, apart from taxes and insurance. For what different budgets buy here, see [What $400K, $500K, and $600K Buy](/blog/what-400k-500k-600k-buys-new-braunfels).",
+      },
+      {
+        eyebrow: "SIGNS YOU ARE READY",
+        heading: "A Simple Readiness Check",
+        body: "You are likely closer to ready if you have stable income, savings beyond the down payment, a comfortable monthly budget after all the costs of owning, and a plan to stay for several years. If you are missing a piece, you can build it. Our [90-day preparation plan](/blog/buying-a-home-in-2027-90-day-plan-new-braunfels) shows what to work on, and [How Much House Can You Afford](/blog/how-much-house-can-you-afford-new-braunfels) helps you set a budget.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Run the Numbers With Someone Local",
+        body: "Todd Spencer can walk you through actual costs in the areas you are considering and connect you with a lender for a clear picture of what you can afford. If you are a first-timer, start with the [first-time homebuyer guide](/blog/first-time-homebuyer-new-braunfels), then the [buying page](/buying-a-home-in-new-braunfels).",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is it better to rent or buy in New Braunfels?",
+        answer: "It depends on your finances, how long you plan to stay, and local costs. Compare the full monthly cost of each, including taxes, insurance, and maintenance, and think about your time horizon.",
+      },
+      {
+        question: "How long do I need to stay in a home for buying to make sense?",
+        answer: "There is no fixed number. Buying and selling both carry costs, so staying longer usually helps. Ask a lender or agent to run the numbers for your situation.",
+      },
+      {
+        question: "How much should I budget for maintenance?",
+        answer: "Many owners set aside a percentage of the home's value each year, and older homes may need more. Choose a figure you are comfortable with and keep a separate repair reserve.",
+      },
+      {
+        question: "Should I wait for lower rates before buying?",
+        answer: "Nobody can reliably predict rates. Some buyers buy now and consider refinancing later if rates fall, but that is not guaranteed. Focus on a payment you can afford today.",
+      },
+      {
+        question: "What credit score do I need to buy?",
+        answer: "It depends on the loan type and lender. Ask a lender what you qualify for and what steps could improve your terms.",
+      },
+    ],
+  },
+  {
+    slug: "buying-a-second-home-new-braunfels",
+    eyebrow: "BUYER GUIDE",
+    title: "Buying a Second Home in New Braunfels: What to Know Before You Buy",
+    dek: "How a second home differs from a primary residence, what lenders and insurers look at, what it costs to own, and how to decide between a getaway and a rental.",
+    metaTitle: "Buying a Second Home in New Braunfels | Buyer Guide",
+    metaDescription: "Thinking about a second or vacation home in New Braunfels? How financing, insurance, taxes, and upkeep differ from a primary home, and how to plan for use and rental.",
+    imageSrc: "/images/website-blog-waterfront-homes.webp",
+    imageAlt: "Hill Country getaway home with a deck overlooking the water in warm evening light near New Braunfels",
+    category: "Buyer Guide",
+    publishDate: "December 22, 2026",
+    isNew: true,
+    intro: "New Braunfels draws buyers who want a place for weekends, summers on the river, or a future retirement base. A second home can be a wonderful purchase, but it is not simply a smaller version of buying a primary residence. Lenders, insurers, and the tax office can treat it differently, and the costs of owning a place you do not live in full time are easy to underestimate. This guide covers the main differences and the questions to settle before you buy. Rules vary by lender and situation, so confirm details with your lender, insurer, and a tax professional.",
+    sections: [
+      {
+        eyebrow: "START HERE",
+        heading: "Decide How You Will Use It",
+        body: "Be honest about the purpose. A home you will use a few weekends a year is a different purchase from one you plan to rent out most of the time, and each leads to different financing, insurance, and rules. How you intend to use the home can affect the type of loan, the down payment, and the insurance you need. Tell your lender and insurer the truth about your plans from the start.",
+      },
+      {
+        eyebrow: "FINANCING",
+        heading: "How Lenders View a Second Home",
+        body: "Lenders often have different requirements for second homes than for primary residences, which can mean a larger down payment, stronger credit and reserves, or a different rate. Investment properties can carry further differences. Some loan programs are limited to primary residences, so do not assume your usual loan applies; see our guides to [FHA loans](/blog/fha-loans-new-braunfels) and [VA loans](/blog/va-home-loans-new-braunfels) for how those programs work. Ask your lender to explain the costs side by side before you decide how much to put down.",
+      },
+      {
+        eyebrow: "THE RIVER",
+        heading: "Location, Water, and Flood Risk",
+        body: "Many second-home buyers want to be near the water, which makes flood risk and insurance a bigger part of the decision. Check flood zones, elevation, and the home's history before you commit; see the [flood zone guide](/blog/new-braunfels-flood-zone-guide) and [waterfront homes](/blog/new-braunfels-waterfront-homes). Also look at how easy the home is to reach, how busy the area gets during peak season, and what services are nearby.",
+      },
+      {
+        eyebrow: "THE COSTS",
+        heading: "What It Costs to Own a Home You Are Not In",
+        body: "Beyond the mortgage, plan for property taxes, insurance, utilities, upkeep, and any HOA dues. A home that sits empty still needs maintenance, and problems like leaks or pests can grow unnoticed. Plan on someone to check on it regularly, and set aside a repair budget. Property taxes work differently for homes that are not your primary residence, since the homestead exemption generally applies only to a home you live in; see [Texas homestead exemption](/blog/texas-homestead-exemption-new-braunfels) and the [property tax guide](/blog/new-braunfels-property-tax-guide).",
+        bulletPoints: [
+          "Mortgage, taxes, and insurance, which may all be higher than for a primary home",
+          "HOA dues and special rules, including any rental restrictions; see [HOA Communities in New Braunfels](/blog/hoa-communities-new-braunfels)",
+          "Utilities and a plan for caretaking while you are away",
+          "A repair and replacement reserve",
+        ],
+      },
+      {
+        eyebrow: "RENTING IT OUT",
+        heading: "If You Plan to Rent It Part of the Time",
+        body: "Renting a second home can offset costs, but check the rules first. HOAs and local ordinances may limit or regulate short-term rentals, and your insurance and loan terms may be affected. Run realistic numbers that include vacancy, cleaning, management, and wear and tear. Our guides to [short-term rentals](/blog/short-term-rental-investment-new-braunfels) and [long-term rental investment](/blog/long-term-rental-investment-new-braunfels) go further into both approaches.",
+      },
+      {
+        eyebrow: "BEFORE YOU OFFER",
+        heading: "Do the Same Homework You Would for Any Home",
+        body: "Second homes are often bought on emotion, so give the practical steps their full weight. Order the inspection, review the survey and title work, and understand the option period; see [Texas Option Period and Earnest Money](/blog/texas-option-period-earnest-money-guide) and [Title Insurance and Surveys](/blog/title-insurance-survey-new-braunfels). If you live far away, our guide to [buying from out of state](/blog/buying-a-home-from-out-of-state-new-braunfels) explains how a long-distance purchase works.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Make It a Plan, Not Just a Dream",
+        body: "Todd Spencer can help you compare areas, estimate the true cost of ownership, and think through use and rental plans before you make an offer. Start with the [buying guide](/buying-a-home-in-new-braunfels).",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is it harder to get a loan for a second home?",
+        answer: "It can be. Lenders often ask for a larger down payment and stronger reserves than for a primary residence. Ask your lender to compare the terms for your plans before you decide.",
+      },
+      {
+        question: "Does the homestead exemption apply to a second home?",
+        answer: "Generally, the Texas homestead exemption applies only to your primary residence. A second home usually does not qualify, so plan for the higher property tax.",
+      },
+      {
+        question: "Can I rent out my second home?",
+        answer: "Often, but check HOA rules, local regulations, your insurance, and your loan terms first. Some communities restrict short-term rentals.",
+      },
+      {
+        question: "Is a second home in New Braunfels a good investment?",
+        answer: "That depends on the property, the price, and how you use it. Treat enjoyment and income as separate goals, run conservative numbers, and avoid relying on rental income you are not sure of.",
+      },
+      {
+        question: "Who looks after the home when I am away?",
+        answer: "Many owners arrange for a property manager, caretaker, or trusted neighbor to check on the home regularly. Ask your agent for local recommendations.",
+      },
+    ],
+  },
+  {
+    slug: "freeze-protection-new-braunfels-homes",
+    eyebrow: "HOMEOWNER GUIDE",
+    title: "Protecting Your New Braunfels Home From a Hard Freeze: A Practical Checklist",
+    dek: "What to do before, during, and after a freeze to protect pipes, irrigation, and outdoor equipment, and how to handle a burst pipe if one happens.",
+    metaTitle: "Freeze Protection for New Braunfels Homes | Homeowner Checklist",
+    metaDescription: "A practical checklist for protecting a Texas Hill Country home from a hard freeze: pipes, irrigation, water shutoff, outdoor faucets, pets, and what to do if a pipe bursts.",
+    imageSrc: "/images/website-blog-home-insurance-new-braunfels.webp",
+    imageAlt: "Frost covering the edge of a Texas Hill Country home with an outdoor faucet and garden hose bib in early morning light",
+    category: "Homeowner Guide",
+    publishDate: "December 17, 2026",
+    intro: "Hard freezes are rare in New Braunfels, which is exactly why they cause so much damage when they arrive. Many homes here were not built with the same cold-weather protection as homes farther north, and plenty of owners have never had to deal with frozen pipes. A little preparation goes a long way. This checklist covers what to do before a freeze, during one, and afterward, including what to do if a pipe bursts. It is general guidance, so check your insurance policy and ask a licensed plumber about your own home's weak spots.",
+    sections: [
+      {
+        eyebrow: "BEFORE",
+        heading: "Know Your Water Shutoff",
+        body: "The most useful thing you can do is find your main water shutoff before you need it. Make sure everyone in the home knows where it is and how to turn it. Check that it actually moves, since valves that have not been turned in years can stick. If a pipe bursts, shutting off the water quickly limits the damage.",
+      },
+      {
+        eyebrow: "BEFORE",
+        heading: "Protect the Exposed Parts",
+        body: "Pipes in attics, exterior walls, garages, and crawl spaces are the most exposed. Outdoor faucets and irrigation lines are the usual first casualties.",
+        bulletPoints: [
+          "Disconnect hoses and cover outdoor faucets with insulated covers",
+          "Insulate exposed pipes with foam sleeves where you can reach them",
+          "Open cabinet doors under sinks on exterior walls so warm air can reach the pipes",
+          "Know where your irrigation backflow device is, and protect or cover it as recommended for your system",
+          "Consider your pool equipment and ask your pool service what they recommend",
+        ],
+      },
+      {
+        eyebrow: "DURING",
+        heading: "When Temperatures Drop",
+        body: "On the coldest nights, let faucets drip slowly, especially on exterior walls, since moving water is harder to freeze. Keep your thermostat set at a steady temperature rather than turning it way down, and leave garage doors closed. Bring in pets and sensitive plants, and avoid running space heaters unattended or using them in ways the manufacturer does not allow. If the power goes out, follow your utility's guidance and keep an eye on the home's temperature.",
+      },
+      {
+        eyebrow: "IF THE WORST HAPPENS",
+        heading: "What to Do If a Pipe Bursts",
+        body: "Turn off the main water at once. If it is safe, turn off power to affected areas, especially if water is near outlets or the electrical panel, and call an electrician if you are unsure. Take photos and video of the damage before cleanup, and move valuables out of the water's path. Then call your insurance company and a licensed plumber. Keep receipts for emergency repairs and temporary living costs in case your policy covers them; see [Home Insurance in New Braunfels](/blog/home-insurance-new-braunfels-texas).",
+      },
+      {
+        eyebrow: "AFTER",
+        heading: "Check Before You Relax",
+        body: "After a freeze, check for leaks even if everything seems fine, because frozen pipes can crack and only show it once they thaw. Look at ceilings, walls, and under sinks, and check your water meter for movement when no water is in use. Water in an attic can drip for a long time before it shows, and moisture left behind can lead to mold. If you find damage you did not expect, report it promptly.",
+      },
+      {
+        eyebrow: "BUYERS AND SELLERS",
+        heading: "Freeze Damage and a Real Estate Transaction",
+        body: "If you are buying, ask whether a home has had freeze damage or past claims, and have an inspector look for signs of repairs; see [home inspections in Texas](/blog/home-inspection-new-braunfels-texas). If you are selling, remember that the seller's disclosure covers conditions you know about; see [the Texas Seller's Disclosure Notice](/blog/texas-seller-disclosure-notice-new-braunfels). Our [fall maintenance checklist](/blog/fall-home-maintenance-checklist-new-braunfels) covers other seasonal upkeep.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Get Local Help When You Need It",
+        body: "Todd Spencer can connect you with trusted local plumbers, inspectors, and contractors, whether you are caring for a home you own or evaluating one you want to buy. Start with the [New Braunfels real estate agent page](/new-braunfels-real-estate-agent) to reach out.",
+      },
+    ],
+    faqs: [
+      {
+        question: "How cold does it need to get for pipes to freeze?",
+        answer: "Pipes in exposed areas can be at risk when temperatures stay below freezing for an extended period, and the risk rises as the temperature falls. Pay particular attention to pipes in attics, garages, and exterior walls.",
+      },
+      {
+        question: "Should I let my faucets drip?",
+        answer: "Many plumbers suggest letting faucets drip slowly during a hard freeze, especially those on exterior walls, because moving water is harder to freeze. Ask a plumber what is best for your home.",
+      },
+      {
+        question: "Does homeowners insurance cover burst pipes?",
+        answer: "Many policies cover sudden water damage, but the terms differ. Read your policy or ask your agent about covered causes, deductibles, and what you must do to protect the home.",
+      },
+      {
+        question: "What should I do with my irrigation system?",
+        answer: "Exposed parts, like the backflow device, are often vulnerable. Ask your irrigation provider how to protect your specific system and when to shut it off.",
+      },
+      {
+        question: "How can I tell if a pipe has frozen?",
+        answer: "A faucet that produces little or no water, frost on exposed pipes, or unusual odors can be signs. If you suspect a frozen pipe, turn off the water supply and call a licensed plumber.",
+      },
+    ],
+  },
+  {
+    slug: "cash-offers-vs-financing-new-braunfels",
+    eyebrow: "BUYER GUIDE",
+    title: "Cash Offers vs. Financing in New Braunfels: How to Compete When You Need a Loan",
+    dek: "Why cash offers look strong to sellers, where they really have the edge, and the practical ways a financed buyer can write an offer that holds up.",
+    metaTitle: "Cash Offers vs. Financing in New Braunfels | Buyer Guide",
+    metaDescription: "How cash offers compare with financed offers in New Braunfels, what sellers actually weigh, and how loan buyers can compete with strong pre-approvals, clean terms, and a solid option period plan.",
+    imageSrc: "/images/website-blog-first-time-homebuyer.webp",
+    imageAlt: "Young couple reviewing paperwork at a kitchen table with a laptop and coffee in a bright Texas home",
+    category: "Buyer Guide",
+    publishDate: "December 15, 2026",
+    intro: "If you have ever lost a home to a cash offer, you know how discouraging it feels. Cash has real advantages, but it is not an automatic win, and most buyers in New Braunfels use a loan. What sellers really want is certainty: a buyer who will close, on time, at the agreed price. This guide explains where cash has the edge, what a financed buyer can do to look just as dependable, and how to decide how much to stretch. Your lender and agent set the specifics for your situation, so use this as a framework for the conversation.",
+    sections: [
+      {
+        eyebrow: "WHAT SELLERS WEIGH",
+        heading: "Why Cash Looks Strong",
+        body: "A cash buyer has no loan approval to wait on, no appraisal to clear, and fewer parties who can delay the closing. That means a shorter, simpler path to the finish line and fewer ways for the contract to fall apart. Sellers who need a quick move, or who are worried about a low appraisal, may value that certainty highly. For how appraisals can affect a sale, see [Low Appraisals in New Braunfels](/blog/low-appraisal-new-braunfels).",
+      },
+      {
+        eyebrow: "THE REALITY",
+        heading: "Where Financed Offers Can Still Win",
+        body: "Price still matters, and so do the terms around it. A well-prepared financed offer from a strong buyer can beat a cash offer that is lower or has more conditions. Sellers compare the whole package: price, closing date, the option period, how much earnest money is at stake, and the strength of the buyer's approval. Our guide to [writing a winning offer](/blog/winning-offer-new-braunfels-texas) covers how those pieces fit together.",
+      },
+      {
+        eyebrow: "LOOK RELIABLE",
+        heading: "Make a Financed Offer Look Dependable",
+        body: "The goal is to remove the doubts a seller might have about a loan. Start with a full pre-approval, not just a pre-qualification, from a lender who can show a record of closing on time.",
+        bulletPoints: [
+          "Ask your lender for a strong pre-approval letter and be ready to share it with your offer",
+          "Ask how quickly they can order the appraisal and how they handle underwriting",
+          "Consider a closing date that fits the seller's plans, within what your lender can meet",
+          "Think about earnest money that shows commitment, as long as you understand the risk to it; see [Texas Option Period and Earnest Money](/blog/texas-option-period-earnest-money-guide)",
+          "Keep your offer clean, with few extra requests, when the home has strong interest",
+        ],
+      },
+      {
+        eyebrow: "THE APPRAISAL",
+        heading: "Plan for the Appraisal Gap",
+        body: "If the appraisal comes in below the price, a financed buyer may need to cover the difference, renegotiate, or walk away depending on the contract. Some buyers decide in advance how much extra cash they could contribute if that happens. That is a real commitment, so only choose a number you can afford. Talk through the options with your agent before you write the offer, not after the appraisal arrives.",
+      },
+      {
+        eyebrow: "BUDGET FIRST",
+        heading: "Do Not Stretch Past Your Comfort Zone",
+        body: "It is tempting to waive protections to compete, but each one carries risk. Shortening the option period or giving up inspection rights can leave you with a problem you cannot walk away from; see our guide to [home inspections in Texas](/blog/home-inspection-new-braunfels-texas). Decide your limits ahead of time, based on the monthly payment you are comfortable with and the reserves you want left after closing; see [How Much House Can You Afford](/blog/how-much-house-can-you-afford-new-braunfels).",
+      },
+      {
+        eyebrow: "OTHER TOOLS",
+        heading: "Alternatives That Can Help",
+        body: "If cash is not an option, ask a lender about choices that can improve your position, such as a larger down payment or seller-paid costs structured in a way that works for you; see [Rate Buydowns and Seller Concessions](/blog/rate-buydowns-seller-concessions-new-braunfels). Some loan types, including [FHA loans](/blog/fha-loans-new-braunfels) and [VA loans](/blog/va-home-loans-new-braunfels), have their own property requirements, which is worth knowing before you choose a home.",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Compete With a Plan",
+        body: "Todd Spencer helps buyers write offers that match both the home and their finances, and he can explain how a listing agent is likely to view each term. Start with the [buying guide](/buying-a-home-in-new-braunfels) and bring your pre-approval to the conversation.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do cash offers always win in New Braunfels?",
+        answer: "No. Cash can be attractive because it is simpler and more certain, but price and terms matter too. A strong financed offer can beat a weaker cash offer.",
+      },
+      {
+        question: "What makes a financed offer more competitive?",
+        answer: "A full pre-approval, a lender with a reliable record, a realistic closing date, meaningful earnest money, and a clean offer with few conditions all help a seller feel confident.",
+      },
+      {
+        question: "What happens if the appraisal is lower than my offer?",
+        answer: "It depends on your contract. You may negotiate the price, bring extra cash to cover the difference, or end the contract if your agreement allows it. Discuss this with your agent before you make the offer.",
+      },
+      {
+        question: "Should I waive the inspection to compete?",
+        answer: "It carries real risk, because you may be unable to walk away from a problem you discover later. Many buyers keep their inspection rights and look for other ways to strengthen their offers.",
+      },
+      {
+        question: "Can I use a loan and still close quickly?",
+        answer: "Often, yes. A prepared buyer with a responsive lender can close in a timeframe that suits many sellers. Ask your lender what timeline they can reliably meet.",
+      },
+    ],
+  },
+  {
+    slug: "pre-listing-home-inspection-new-braunfels",
+    eyebrow: "SELLER GUIDE",
+    title: "Should You Get a Pre-Listing Home Inspection Before Selling in New Braunfels?",
+    dek: "What a pre-listing inspection costs you, what it can save you, when it makes sense, and how to use the report once you have it.",
+    metaTitle: "Pre-Listing Home Inspection: Is It Worth It? | New Braunfels",
+    metaDescription: "Should you get a home inspection before listing in New Braunfels? How a pre-listing inspection works, the pros and cons, what to do with the findings, and how it fits with Texas disclosure rules.",
+    imageSrc: "/images/website-blog-home-inspection-new-braunfels.webp",
+    imageAlt: "Home inspector examining the exterior and roofline of a Texas Hill Country home with a clipboard on a clear day",
+    category: "Seller Guide",
+    publishDate: "December 10, 2026",
+    intro: "Most sellers expect the buyer's inspection and plan around it. A growing number of sellers go one step earlier and hire their own inspector before the home ever hits the market. The idea is simple: find out what a buyer's inspector will find, while you still have time and control. It is not right for every home, and it is not free, so this guide covers what a pre-listing inspection is, what it can and cannot do for you, and how to decide. Costs, timelines, and legal duties vary, so confirm specifics with your inspector and an attorney where it matters.",
+    sections: [
+      {
+        eyebrow: "THE BASICS",
+        heading: "What a Pre-Listing Inspection Is",
+        body: "A pre-listing inspection is the same kind of inspection a buyer would order, paid for by the seller before the home is listed. A licensed inspector looks at the structure, roof, electrical, plumbing, heating and cooling, and the major systems, then writes a report. Buyers' inspectors will still do their own work later, so the report does not replace theirs. What it gives you is a preview of what is likely to come up. For a refresher on what an inspector covers, see our guide to [home inspections in Texas](/blog/home-inspection-new-braunfels-texas).",
+      },
+      {
+        eyebrow: "THE CASE FOR IT",
+        heading: "Why Some Sellers Do It",
+        body: "Surprises are what hurt a sale. A problem found for the first time during the buyer's option period can lead to a repair request, a price negotiation, or a canceled contract, and by then you have less time and less leverage. Finding it first lets you choose how to handle it.",
+        bulletPoints: [
+          "You can fix issues on your schedule and compare repair quotes, instead of reacting under a deadline",
+          "You can price the home with the real condition in mind; see [How to Price Your Home](/blog/price-your-home-new-braunfels)",
+          "Fewer surprises can mean fewer renegotiations and fewer terminated contracts",
+          "A clean report can reassure buyers, especially on an older home",
+          "It can help you fill out the seller's disclosure accurately; see [the Texas Seller's Disclosure Notice](/blog/texas-seller-disclosure-notice-new-braunfels)",
+        ],
+      },
+      {
+        eyebrow: "THE CASE AGAINST",
+        heading: "Why Some Sellers Skip It",
+        body: "A pre-listing inspection costs money up front, and it can turn up things you did not want to know. In most situations a seller is not required to fix what the report finds, but what you learn can affect what you must disclose to buyers, which is worth discussing with your agent or an attorney before you order one. Buyers also usually order their own inspection anyway, so you may pay for a report that only partly reduces what they find.",
+        bulletPoints: [
+          "You pay for the inspection whether or not the home sells",
+          "Findings may need to be disclosed, so ask how that works before you order",
+          "A hot market with strong demand can make it less necessary",
+          "A newer home in good condition may have little to find",
+        ],
+      },
+      {
+        eyebrow: "WHEN IT MAKES SENSE",
+        heading: "Homes Where It Tends to Pay Off",
+        body: "The value of a pre-listing inspection rises with the age of the home and the amount of uncertainty about its condition. It is worth a serious look if the home is older, if you have not lived there long, or if you suspect something is wrong but have not confirmed it. Homes with private systems deserve extra attention: see [septic systems and private wells](/blog/septic-systems-private-wells-comal-county). So do homes with signs of movement, such as sticking doors or cracking; see [foundation problems](/blog/foundation-problems-new-braunfels-buyers). If the home is selling as is, a report can still help you price it and explain it to buyers; see [Repair or Sell As Is?](/blog/repair-or-sell-as-is-new-braunfels).",
+      },
+      {
+        eyebrow: "USING THE REPORT",
+        heading: "What to Do With the Findings",
+        body: "Do not treat the report as a to-do list that must be completed. Sort the findings into groups: safety problems and major systems, items that affect value, and cosmetic or minor items. Safety and major-system problems usually deserve attention first, since they are the ones that scare buyers and appraisers. Get quotes before you decide, because some repairs cost less than the price reduction a buyer would ask for, and some cost more. Your agent can help you decide which are worth doing before you list; our [staging and prep checklist](/blog/home-staging-prep-checklist-new-braunfels) covers the cosmetic side.",
+      },
+      {
+        eyebrow: "HOW IT FITS",
+        heading: "Pre-Listing Inspection, Disclosure, and the Buyer's Option Period",
+        body: "A pre-listing inspection works alongside, not in place of, the usual Texas steps. You still complete the seller's disclosure about what you know, and the buyer still has the right to inspect during their option period; see [Texas Option Period and Earnest Money](/blog/texas-option-period-earnest-money-guide). Many sellers choose to share the report or the repair records with buyers. Whether to do so is a decision to make with your agent, since it affects both disclosure and negotiation.",
+      },
+      {
+        eyebrow: "AFFECTING YOUR PRICE",
+        heading: "Repairs, Credits, and Appraisals",
+        body: "Fixing something yourself, offering a repair credit, or lowering the price are three different ways to deal with the same problem, and each lands differently with buyers and lenders. Unresolved condition issues can also come up in the appraisal; see [Low Appraisals in New Braunfels](/blog/low-appraisal-new-braunfels). If a buyer's lender will require certain repairs, knowing that beforehand helps you plan. Remember to include the cost of repairs when you estimate what you will net at closing; see [seller closing costs](/blog/seller-closing-costs-new-braunfels).",
+      },
+      {
+        eyebrow: "NEXT STEP",
+        heading: "Decide Before You List",
+        body: "The best time to decide is before photos are taken and the price is set, while there is still room to act on what you learn. Todd Spencer can walk the home with you, tell you honestly whether an inspection is likely to help, and connect you with trusted local inspectors if you decide to move forward. Start with the [selling guide](/blog/selling-home-new-braunfels-guide) or the [selling page](/selling-a-home-in-new-braunfels).",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is a pre-listing inspection required in Texas?",
+        answer: "No. Texas does not require a seller to get an inspection before listing. Sellers do have disclosure responsibilities about what they know, so ask your agent how an inspection affects them.",
+      },
+      {
+        question: "Who pays for a pre-listing inspection?",
+        answer: "The seller pays, and it is paid whether or not the home sells. The cost depends on the home's size and the inspector, so get a quote before you book.",
+      },
+      {
+        question: "Do I have to fix everything the inspection finds?",
+        answer: "Generally no. Repairs are a business decision. Many sellers fix safety issues and larger problems, and leave minor items alone or offer a price adjustment instead.",
+      },
+      {
+        question: "Will buyers still inspect the home after I do?",
+        answer: "Most will. Buyers usually want their own inspector's opinion during the option period, so a pre-listing report reduces surprises but does not replace the buyer's inspection.",
+      },
+      {
+        question: "Do I have to disclose what a pre-listing inspection finds?",
+        answer: "It can affect what you need to disclose, because the seller's disclosure covers conditions you know about. Talk with your agent or an attorney before you order a report so you understand how it works.",
+      },
+      {
+        question: "Is a pre-listing inspection worth it for a newer home?",
+        answer: "Often less so. A newer home in good condition may have little to find, though it can still help if you want extra confidence in your pricing or reassurance for buyers.",
+      },
+    ],
+  },
+  {
     slug: "buying-a-home-from-out-of-state-new-braunfels",
     eyebrow: "RELOCATION GUIDE",
     title: "Buying a Home in New Braunfels From Out of State: How a Long-Distance Purchase Works",
@@ -87,7 +497,6 @@ const allJournalPosts: JournalPost[] = [
     imageAlt: "Wide editorial photograph of New Braunfels Hill Country at golden hour with river bend in foreground.",
     category: "Relocation",
     publishDate: "December 8, 2026",
-    isNew: true,
     intro: "Many of the people who buy in New Braunfels are not local yet. They are moving from another part of Texas or from another state, often for work, family, or retirement, and they usually cannot fly in for every showing. Buying a home from a distance is very doable, and plenty of buyers do it well. It does ask for more planning, a few extra safeguards, and a good deal of trust in the people on the ground. This guide walks through how a long-distance purchase works, where it differs from a local one, and what to confirm before you commit. Your lender and title company set the real requirements, so use this as a framework and ask them for specifics.",
     sections: [
       {
@@ -186,7 +595,6 @@ const allJournalPosts: JournalPost[] = [
     imageAlt: "Close-up of a hand signing a real estate contract on a wooden desk with a pen, house keys, and natural window light in a Texas home",
     category: "Buyer Guide",
     publishDate: "December 4, 2026",
-    isNew: true,
     intro: "If you have started working with a real estate agent recently, you may have been asked to sign a buyer representation agreement before seeing your first home. That is a change from how many buyers remember the process, and it has raised a lot of questions: Do I have to sign? What does it cost? Can I back out? This guide explains what the agreement is, why agents now ask for it up front, how compensation works, and what to read before you sign. It is general information, not legal advice, and the details vary by agent and brokerage, so ask questions and read the document yourself before you sign.",
     sections: [
       {
@@ -5833,7 +6241,7 @@ const allJournalPosts: JournalPost[] = [
           },
           {
             heading: "Central and Eastern New Braunfels: NBHS Corridor",
-            body: "Established neighborhoods closer to downtown New Braunfels, Landa Park, River Chase, and areas east of I-35 typically feed into New Braunfels High School. These areas include some of the city's most desirable legacy subdivisions with mature trees, larger lots, and walkable proximity to the Comal River and Landa Park. River Chase, where Todd Spencer lives and specializes, falls within this corridor — giving families there access to the NBHS feeder pattern and a tight-knit neighborhood community.",
+            body: "Established neighborhoods closer to downtown New Braunfels, Landa Park, and areas east of I-35 typically feed into New Braunfels High School. These areas include some of the city's most desirable legacy subdivisions with mature trees, larger lots, and walkable proximity to the Comal River and Landa Park. River Chase, where Todd Spencer lives and specializes, is a tight-knit neighborhood community. River Chase is served by Comal ISD. Confirm assigned schools directly with the district using the property's address and applicable school year.",
           },
           {
             heading: "How School Zones Affect Home Values",
@@ -8208,7 +8616,7 @@ const allJournalPosts: JournalPost[] = [
       {
         heading: "Schools and Educational Resources",
         eyebrow: "Education",
-        body: "The River Chase area is served by well-regarded local schools within the New Braunfels Independent School District. Beyond primary and secondary schooling, residents have access to tutoring services, recreational programs, and extracurricular activities. These resources enhance the educational experience while promoting community involvement.",
+        body: "River Chase is located within Comal Independent School District (Comal ISD). Individual school assignments may vary by property address and school year. Buyers should confirm assigned campuses directly with Comal ISD before making a purchase decision. Beyond primary and secondary schooling, residents have access to tutoring services, recreational programs, and extracurricular activities. These resources enhance the educational experience while promoting community involvement.",
       },
     ],
     faqs: [
@@ -8226,7 +8634,7 @@ const allJournalPosts: JournalPost[] = [
       },
       {
         question: "What school district serves River Chase?",
-        answer: "River Chase is served by the New Braunfels Independent School District (NBISD). The district has a strong reputation for academic performance and extracurricular programming, which is a meaningful draw for families relocating to the area. Buyers with school-age children should verify the specific school assignments for any address they are considering, as attendance boundaries within NBISD can vary by street and parcel location.",
+        answer: "River Chase is located within Comal Independent School District (Comal ISD). Individual school assignments may vary by property address and school year. Buyers should confirm assigned campuses directly with Comal ISD before making a purchase decision.",
       },
     ],
   },
@@ -8288,7 +8696,7 @@ const allJournalPosts: JournalPost[] = [
         subsections: [
           {
             heading: "Schools and healthcare",
-            body: "River Chase's proximity to reputable schools within the New Braunfels Independent School District and several nearby hospitals and clinics provides peace of mind for families and individuals alike. Quality services are accessible without requiring a drive into a larger city.",
+            body: "River Chase is served by Comal ISD. Confirm assigned schools directly with the district using the property's address and applicable school year. Several nearby hospitals and clinics also provide peace of mind for families and individuals alike. Quality services are accessible without requiring a drive into a larger city.",
           },
           {
             heading: "Tips for settling in",
