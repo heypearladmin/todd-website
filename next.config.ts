@@ -54,6 +54,16 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
+  async redirects() {
+    return [
+      {
+        // FAQ question was corrected (New Braunfels High is NBISD, not Comal ISD).
+        source: "/faq/what-is-the-difference-between-canyon-high-and-new-braunfels-high-school",
+        destination: "/faq/is-new-braunfels-high-school-in-comal-isd",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {
