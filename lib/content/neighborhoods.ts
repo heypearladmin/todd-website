@@ -147,7 +147,7 @@ export const neighborhoods: Neighborhood[] = [
       commute:
         "Downtown New Braunfels sits at a genuine geographic sweet spot between Texas's two largest metro areas. San Antonio is approximately 30 minutes south via IH-35, making a downtown commute realistic for most professional roles. Austin runs closer to 50 minutes under normal conditions, though peak-hour traffic on IH-35 through San Marcos and Kyle can stretch that to 70 minutes or more — something Austin-bound commuters should test drive on a Tuesday morning before committing. The New Braunfels area does not currently have commuter rail, so driving is the primary option. Within the neighborhood itself, a car is often unnecessary for daily errands, dining, and recreation.",
       schools:
-        "Downtown New Braunfels is served by Comal Independent School District, one of the consistently higher-performing districts in the greater San Antonio region. Walnut Springs Elementary and New Braunfels Middle School serve the immediate downtown area, with New Braunfels High School as the primary high school. Comal ISD has received strong marks for academic performance and extracurricular programming, and the district's growth has prompted ongoing investment in facilities. Families with school-age children should confirm current attendance boundaries directly with Comal ISD, as boundary adjustments have occurred in recent years to manage enrollment growth across the district.",
+        "Downtown New Braunfels is served by New Braunfels Independent School District (NBISD). NBISD campuses near downtown include Walnut Springs Elementary, New Braunfels Middle School, and New Braunfels High School. Assignments vary by property address and school year, so confirm the assigned campuses directly with the district before making a purchase decision.",
       prosAndCons: {
         pros: [
           "Genuine walkability rare in Central Texas — coffee, dinner, and the farmers market without a car",
@@ -155,7 +155,7 @@ export const neighborhoods: Neighborhood[] = [
           "Strong short-term rental demand driven by consistent tourist traffic to Schlitterbahn and the river",
           "Historic character and architectural variety that newer developments cannot replicate",
           "Active community calendar — plaza events, Wurstfest, farmers markets — creates real neighborhood energy",
-          "Comal ISD is a well-regarded district with strong academic performance",
+          "New Braunfels ISD campuses close to the city center",
         ],
         cons: [
           "IH-35 traffic to Austin can be significant during peak hours, making that commute less predictable",
@@ -377,8 +377,8 @@ export const neighborhoods: Neighborhood[] = [
     dek: "A master planned community shaped by the land it sits on. Trails, water, and a fresh take on neighborhood life.",
     vibe: "New and considered",
     href: "/neighborhoods/veramendi",
-    seoTitle: "Veramendi New Braunfels — Homes from the $300Ks, Comal ISD, Resort Pool",
-    seoDescription: "Veramendi is New Braunfels's fastest-growing master-planned community — homes from the low $300Ks, resort pool, 20+ miles of trails, and Comal ISD schools.",
+    seoTitle: "Veramendi New Braunfels — Homes from the $300Ks, NBISD, Resort Pool",
+    seoDescription: "Veramendi is New Braunfels's fastest-growing master-planned community — homes from the low $300Ks, resort pool, 20+ miles of trails, and New Braunfels ISD schools.",
     imageSrc: "/images/neighborhood-veramendi-aerial.webp",
     imageAlt:
       "Aerial photograph of Veramendi development in New Braunfels with rolling Hill Country terrain and trail network.",
@@ -388,7 +388,7 @@ export const neighborhoods: Neighborhood[] = [
       overview:
         "Veramendi sits on the northwest edge of New Braunfels, carved out of the rolling Hill Country terrain that has made this corridor one of the fastest-growing in Texas. The community takes its name from Juan Martin de Veramendi, a prominent figure in early Texas history and the father-in-law of Jim Bowie — a nod to the deep roots this region carries even as it grows forward.\n\nWhat sets Veramendi apart from many master-planned developments is the intentionality behind the land plan. Rather than clearing everything flat, the developers worked around existing creek corridors, natural draws, and native vegetation to create a community that actually feels like it belongs to the Hill Country. Trails wind through the development and connect to open space, making it easy to walk or bike without ever loading into a car.\n\nThe homes here are newer construction — most built within the last several years — with multiple builders represented across different sections. Buyers can find everything from production homes with good standard finishes to more customized spec builds, depending on which phase and builder they are looking at. The price range generally sits between the low $300Ks and the mid-$600Ks, which makes Veramendi one of the more accessible entry points into the New Braunfels market without sacrificing quality or location.\n\nThe community is still actively developing, which means buyers who get in now are purchasing into a neighborhood that will continue to mature and appreciate as infrastructure and amenities come fully online.",
       bestFor: [
-        "Families with school-age children looking for newer construction in Comal ISD",
+        "Families with school-age children looking for newer construction in New Braunfels ISD",
         "First-time buyers seeking Hill Country lifestyle at a more accessible price point",
         "San Antonio commuters who want suburban space without a grueling drive",
         "Remote workers who need a comfortable home base with outdoor access close by",
@@ -402,14 +402,14 @@ export const neighborhoods: Neighborhood[] = [
       commute:
         "Veramendi's location on the northwest side of New Braunfels puts it in a strong position for commuters in both directions. San Antonio is approximately 30 minutes south via IH-35, making it realistic for daily office commutes without the kind of soul-crushing traffic that plagues larger metros. Austin runs about 50 minutes north under normal conditions — longer during peak hours, but manageable for hybrid schedules. New Braunfels itself sits near the midpoint of the Austin-San Antonio corridor, which also means residents have flexibility if their job situation changes or they work with clients in both cities.",
       schools:
-        "Veramendi is served by Comal ISD, one of the more consistently well-regarded school districts in the greater San Antonio region. The district has expanded its facilities in step with New Braunfels's growth, adding campuses and programs to keep pace with incoming families. Elementary, middle, and high school assignments for Veramendi homes generally fall within newer facilities that reflect the district's investment in the northwest growth corridor. Comal ISD also offers a range of specialty programs and extracurriculars that give families options beyond the standard track. Buyers should confirm current campus assignments directly with the district, as zoning in active-growth areas can shift as new schools open.",
+        "Veramendi is in New Braunfels Independent School District (NBISD). The community lists Veramendi Elementary and Lamar Elementary among its onsite schools, with Oak Run Middle School nearby. Assignments vary by property address and school year, so confirm the assigned campuses directly with the district before making a purchase decision.",
       prosAndCons: {
         pros: [
           "Newer construction with modern layouts and current building standards",
           "More affordable entry point than comparable Hill Country communities",
           "Thoughtful land plan that preserves natural creek corridors and green space",
           "Strong trail and parks infrastructure built into the community from the start",
-          "Comal ISD schools with newer facilities serving the northwest corridor",
+          "New Braunfels ISD, with elementary campuses within the community",
           "Convenient location — close to downtown New Braunfels and manageable commutes both directions",
           "Active community with a resort pool and growing social infrastructure",
           "Multiple builders present, giving buyers comparison options and some customization potential",

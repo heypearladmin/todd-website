@@ -4278,7 +4278,7 @@ const allJournalPosts: JournalPost[] = [
       },
       {
         question: "What neighborhoods in New Braunfels are best for families?",
-        answer: "River Chase (where Todd Spencer lives) is consistently popular with families for its tight-knit community feel, neighborhood pool, and access to outdoor recreation. Vintage Oaks appeals to families who want more space and Hill Country views. The Kinder Ranch area and Veramendi offer newer construction with strong Comal ISD school assignments. For families who want walkability to Landa Park and the downtown, neighborhoods near the historic core offer character and proximity at a range of price points. Todd maps school district boundaries and playground proximity for every buyer with school-age children.",
+        answer: "River Chase (where Todd Spencer lives) is consistently popular with families for its tight-knit community feel, neighborhood pool, and access to outdoor recreation. Vintage Oaks appeals to families who want more space and Hill Country views. The Kinder Ranch area and Veramendi offer newer construction, though they are not all in the same school district, so check each address. For families who want walkability to Landa Park and the downtown, neighborhoods near the historic core offer character and proximity at a range of price points. Todd maps school district boundaries and playground proximity for every buyer with school-age children.",
       },
     ],
   },
@@ -5922,7 +5922,7 @@ const allJournalPosts: JournalPost[] = [
     slug: "veramendi-neighborhood-guide",
     eyebrow: "NEIGHBORHOOD GUIDE",
     title: "Veramendi New Braunfels: Prices, HOA & Buyer's Guide (2026)",
-    dek: "New construction from ~$380K, HOA from $110/mo, Comal ISD schools, and a resale market that's starting to mature. What buyers — and resale shoppers — need to know before choosing Veramendi.",
+    dek: "New construction from ~$380K, HOA from $110/mo, New Braunfels ISD schools, and a resale market that's starting to mature. What buyers — and resale shoppers — need to know before choosing Veramendi.",
     imageSrc: "/images/website-blog-veramendi-neighborhood.webp",
     imageAlt: "Aerial view of Veramendi master-planned community in New Braunfels, Texas, showing tree-lined streets, resort-style pool, and Hill Country landscape at golden hour",
     category: "Neighborhood Guide",
@@ -5980,16 +5980,16 @@ const allJournalPosts: JournalPost[] = [
       },
       {
         eyebrow: "SCHOOLS",
-        heading: "Comal ISD: What Veramendi Families Need to Know",
-        body: "Veramendi falls within the Comal Independent School District, one of the fastest-growing and most consistently well-regarded school districts in the greater San Antonio metro. For families relocating from Austin or San Antonio, Comal ISD is often a pleasant surprise — the district has invested aggressively in new facilities to keep pace with population growth, and its academic metrics compare favorably with much larger suburban districts.",
+        heading: "New Braunfels ISD: What Veramendi Families Need to Know",
+        body: "Veramendi is in New Braunfels Independent School District (NBISD), not Comal ISD. That matters because the two districts have different campuses and attendance zones, and nearby communities are not all in the same one.",
         subsections: [
           {
             heading: "Assigned Schools",
-            body: "Students in Veramendi are currently zoned to Veramendi Elementary, a newer campus built specifically to serve the community, along with Canyon Middle School and Canyon High School. Canyon High School is one of Comal ISD's flagship campuses, offering a strong dual-enrollment program with Texas A&M San Antonio, a robust athletics program, and a well-funded fine arts department. Boundary assignments can shift as the district continues to add capacity, so buyers should always confirm current zoning directly with Comal ISD before closing.",
+            body: "The community's developer lists Veramendi Elementary and Lamar Elementary as onsite schools, along with nearby Oak Run Middle School. NBISD has more than one high school, including New Braunfels High School and Long Creek High School, so check the attendance zone for the specific address. Assignments vary by property address and school year, so confirm the assigned campuses directly with the district before making a purchase decision.",
           },
           {
             heading: "District Growth and Trajectory",
-            body: "Comal ISD has added multiple new campuses in recent years and passed bond measures to fund continued expansion. The district serves roughly 30,000 students across Comal County and has maintained strong ratings from the Texas Education Agency even as enrollment has surged. For families who prioritize school district quality as part of their relocation decision, Veramendi's position within Comal ISD — rather than neighboring Guadalupe County districts — is a meaningful advantage worth understanding before drawing neighborhood boundaries in your search.",
+            body: "Growth in this part of New Braunfels means attendance zones can change. For families who prioritize schools as part of a relocation decision, confirm the district and campuses for any address before drawing neighborhood boundaries in your search.",
           },
         ],
       },
@@ -6031,7 +6031,7 @@ const allJournalPosts: JournalPost[] = [
       },
       {
         question: "What are property taxes like in Veramendi?",
-        answer: "Veramendi sits within Comal County, and the combined property tax rate for homes there — including city, county, Comal ISD, and any applicable special district levies — typically runs in the range of 2.0% to 2.4% of assessed value as of 2026. New construction homes are often assessed below market value in their first year, which can make the initial tax bill look attractively low — but buyers should model taxes based on the purchase price rather than the builder's projected assessed value to avoid budget surprises. Texas does not have a state income tax, which offsets the property tax rate somewhat for buyers relocating from states with both. Todd Spencer can walk buyers through how to read a tax certificate and what to expect after the first full year of ownership.",
+        answer: "Veramendi sits within Comal County, and the combined property tax rate for homes there — including city, county, New Braunfels ISD, and any applicable special district levies — typically runs in the range of 2.0% to 2.4% of assessed value as of 2026. New construction homes are often assessed below market value in their first year, which can make the initial tax bill look attractively low — but buyers should model taxes based on the purchase price rather than the builder's projected assessed value to avoid budget surprises. Texas does not have a state income tax, which offsets the property tax rate somewhat for buyers relocating from states with both. Todd Spencer can walk buyers through how to read a tax certificate and what to expect after the first full year of ownership.",
       },
       {
         question: "Can I negotiate with builders in Veramendi, or is the price set?",
@@ -6043,11 +6043,11 @@ const allJournalPosts: JournalPost[] = [
       },
       {
         question: "How does Veramendi compare to other master-planned communities near New Braunfels?",
-        answer: "The New Braunfels market has several master-planned communities in various stages of development, including Vintage Oaks (more rural, acreage-oriented, north toward Canyon Lake), Sundance (closer to IH-35 and more modestly priced), and smaller planned neighborhoods throughout Comal County. Veramendi stands out for the scale and quality of its amenity package, its Comal ISD school assignments, and its village-center concept — it's the closest thing the New Braunfels market has to the large suburban master-planned communities that are common in the Austin and San Antonio metros. The tradeoff is HOA costs that are higher than in unplanned neighborhoods and a location that's not within walking distance of the Hill Country's most scenic amenities. I'd encourage any buyer comparing communities to visit each one in person rather than rely on brochures — the feel of a neighborhood at street level tells you things the marketing materials don't.",
+        answer: "The New Braunfels market has several master-planned communities in various stages of development, including Vintage Oaks (more rural, acreage-oriented, north toward Canyon Lake), Sundance (closer to IH-35 and more modestly priced), and smaller planned neighborhoods throughout Comal County. Veramendi stands out for the scale and quality of its amenity package, its New Braunfels ISD schools, and its village-center concept — it's the closest thing the New Braunfels market has to the large suburban master-planned communities that are common in the Austin and San Antonio metros. The tradeoff is HOA costs that are higher than in unplanned neighborhoods and a location that's not within walking distance of the Hill Country's most scenic amenities. I'd encourage any buyer comparing communities to visit each one in person rather than rely on brochures — the feel of a neighborhood at street level tells you things the marketing materials don't.",
       },
       {
         question: "Is Veramendi a good investment, or should I be concerned about the pace of development?",
-        answer: "Veramendi's long build-out timeline is a genuine consideration for buyers who are thinking about resale within a three-to-five-year window — new phases of construction mean ongoing competition from builder inventory, which can limit price appreciation in the near term compared to established neighborhoods with no new supply. That said, the fundamentals supporting Veramendi's long-term value are strong: Comal County population growth, Comal ISD quality, the community's amenity infrastructure, and New Braunfels's continued emergence as a destination city. Buyers who plan to hold the home for seven or more years are generally less exposed to the new-construction-competition dynamic and are buying into a community that should look quite different — and quite mature — by the time they're ready to sell. As with any real estate purchase, the right holding period and honest buy-price discipline matter more than the community name on the sign.",
+        answer: "Veramendi's long build-out timeline is a genuine consideration for buyers who are thinking about resale within a three-to-five-year window — new phases of construction mean ongoing competition from builder inventory, which can limit price appreciation in the near term compared to established neighborhoods with no new supply. That said, the fundamentals supporting Veramendi's long-term value are strong: Comal County population growth, local schools, the community's amenity infrastructure, and New Braunfels's continued emergence as a destination city. Buyers who plan to hold the home for seven or more years are generally less exposed to the new-construction-competition dynamic and are buying into a community that should look quite different — and quite mature — by the time they're ready to sell. As with any real estate purchase, the right holding period and honest buy-price discipline matter more than the community name on the sign.",
       },
     ],
   },
@@ -6177,18 +6177,18 @@ const allJournalPosts: JournalPost[] = [
   {
     slug: "new-braunfels-school-districts-guide",
     eyebrow: "BUYER GUIDE",
-    title: "New Braunfels School Districts: Comal ISD Buyer Guide",
+    title: "New Braunfels School Districts: Comal ISD and NBISD Buyer Guide",
     dek: "Comal ISD or New Braunfels ISD depends on your address — sometimes your side of the street. School zone maps, campus ratings, and which neighborhoods feed the top-ranked schools.",
     imageSrc: "/images/website-blog-school-districts-guide.webp",
     imageAlt: "Modern elementary school building in New Braunfels Texas with green landscaping and a bright blue sky, reflecting the growing community",
     category: "Buyer Guide",
     publishDate: "May 27, 2026",
-    intro: "For families relocating to New Braunfels, the school district question comes up in almost every conversation — and for good reason. Where your kids go to school is often just as important as the house itself, and in New Braunfels, the school zone your home sits in can meaningfully affect both your daily life and your home's resale value. This guide breaks down what you actually need to know about Comal ISD, the campuses serving New Braunfels, and how school zones factor into buying decisions across different parts of the city.",
+    intro: "For families relocating to New Braunfels, the school district question comes up in almost every conversation — and for good reason. Where your kids go to school is often just as important as the house itself, and in New Braunfels, the district and school zone your home sits in can meaningfully affect both your daily life and your home's resale value. The city is served mainly by two districts, Comal ISD and New Braunfels ISD, and this guide breaks down what you need to know about both and how school zones factor into buying decisions.",
     sections: [
       {
         eyebrow: "DISTRICT OVERVIEW",
-        heading: "Comal ISD: The District Serving Most of New Braunfels",
-        body: "The vast majority of New Braunfels proper falls within Comal Independent School District, one of the fastest-growing school districts in Texas. Comal ISD serves not just New Braunfels but also Canyon Lake, Bulverde, Spring Branch, and surrounding unincorporated Comal County — a sprawling footprint that reflects how rapidly this corner of the Texas Hill Country has grown. As of 2026, the district enrolls more than 30,000 students across its campuses, and it continues to open new schools to keep pace with residential development.",
+        heading: "Two Main Districts: Comal ISD and New Braunfels ISD",
+        body: "Addresses in New Braunfels mostly fall within either Comal Independent School District or New Braunfels Independent School District (NBISD), and the line between them does not follow city limits or ZIP codes. Comal ISD is a large, fast-growing district that also serves Canyon Lake, Bulverde, Spring Branch, and much of the surrounding county. NBISD is the district of New Braunfels High School and many of the campuses in and around the central city. As of 2026, Comal ISD enrolls more than 30,000 students across its campuses, and it continues to open new schools to keep pace with residential development.",
         subsections: [
           {
             heading: "Growth and Funding",
@@ -6202,46 +6202,46 @@ const allJournalPosts: JournalPost[] = [
       },
       {
         eyebrow: "HIGH SCHOOLS",
-        heading: "Canyon High and New Braunfels High: What Families Should Know",
-        body: "New Braunfels is primarily served by two Comal ISD high schools: Canyon High School and New Braunfels High School. Which campus a student attends depends entirely on which side of the city — and which elementary and middle school feeder pattern — their address falls within. Both schools offer robust academic and extracurricular programs, but they have distinct cultures, campus sizes, and histories that matter to families doing their homework.",
+        heading: "High Schools in Each District",
+        body: "Which high school a student attends depends first on the district and then on the attendance zone for the address. Each district has its own campuses, and they are not interchangeable.",
         subsections: [
           {
-            heading: "Canyon High School",
-            body: "Canyon High School serves the newer, faster-growing western and northwestern sections of New Braunfels, including many of the master-planned communities and newer subdivisions. It consistently earns strong TEA ratings and has developed a reputation for competitive athletics, strong fine arts programs, and a well-supported AP course catalog. Students from communities like Vintage Oaks, Veramendi, and portions of the growing 46 North corridor typically feed into Canyon High.",
+            heading: "Comal ISD High Schools",
+            body: "Comal ISD's traditional high schools are Canyon High School, Canyon Lake High School, Davenport High School, Pieper High School, and Smithson Valley High School. The district also offers early college high schools of choice. Check the district's high school attendance zone maps to see which campus serves a given address.",
           },
           {
-            heading: "New Braunfels High School",
-            body: "New Braunfels High School is the legacy campus with deep roots in the community. It serves the more established eastern and central portions of the city, including neighborhoods closer to downtown, Landa Park, and areas east of I-35. NBHS carries strong community pride, a storied athletics tradition, and offers the same core academic programs as Canyon High. Families relocating to the older, more established parts of New Braunfels will most often be zoned to NBHS.",
+            heading: "New Braunfels ISD High Schools",
+            body: "New Braunfels High School and Long Creek High School are both New Braunfels ISD campuses, and the district also operates Two Rivers High School. New Braunfels High is the long-established campus with deep roots and strong community pride, while Long Creek is a newer campus. Use NBISD's attendance zone lookup to see which one serves a given address.",
           },
         ],
       },
       {
         eyebrow: "ELEMENTARY AND MIDDLE SCHOOLS",
         heading: "Elementary and Middle School Feeder Patterns Across New Braunfels",
-        body: "Understanding the feeder pattern — which elementary school feeds into which middle school, and which middle school feeds into which high school — matters almost as much as knowing the high school zone. Comal ISD operates multiple elementary campuses within New Braunfels city limits, and the middle schools sit in between, creating a pipeline that shapes a student's entire K-12 experience in the district.",
+        body: "Understanding the feeder pattern — which elementary school feeds into which middle school, and which middle school feeds into which high school — matters almost as much as knowing the high school zone. Both districts operate elementary and middle schools that serve New Braunfels addresses, so start by confirming the district, then trace the full chain for your address.",
         subsections: [
           {
-            heading: "Elementary Campuses in the New Braunfels Area",
-            body: "Comal ISD elementary schools serving New Braunfels include Walnut Springs Elementary, Morningside Elementary, Seele Elementary, Danville Middle School's feeder elementaries, and several newer campuses opened to serve growing subdivisions on the city's western edge. Ratings and academic profiles vary by campus, with newer schools sometimes starting with less historical data but benefiting from modern facilities and updated curriculum resources. Families should look up individual campus TEA report cards, which are publicly available and provide data on student achievement, demographics, and year-over-year progress.",
+            heading: "Elementary Campuses",
+            body: "New Braunfels ISD elementary schools include Carl Schurz, Klein Road, Lamar, Legend Point, Memorial, Seele, Veramendi, Voss Farms, Walnut Springs, and CREATE at County Line. Comal ISD also operates elementary schools serving parts of New Braunfels; see its attendance zone maps for the campus tied to an address. Families can compare campuses using the Texas Education Agency (TEA) report cards, which are publicly available.",
           },
           {
             heading: "Middle Schools and the Transition Years",
-            body: "Comal ISD operates several middle schools in the New Braunfels area, including Oak Run Middle School and Canyon Middle School, each aligned to a high school feeder zone. Middle school years are where students begin accessing dual language continuation programs, pre-AP coursework, and competitive fine arts ensembles. Families with students in middle school should confirm not just the elementary zone but the full feeder chain for any address they are considering purchasing, as the middle school experience often shapes course trajectory heading into high school.",
+            body: "New Braunfels ISD's middle schools are New Braunfels Middle School and Oak Run Middle School. Comal ISD's include Canyon Middle School and Church Hill Middle School, among others. Middle school years are where students begin accessing advanced coursework and competitive fine arts ensembles, so confirm the full feeder chain for any address you are considering, not just the elementary zone.",
           },
         ],
       },
       {
         eyebrow: "NEIGHBORHOODS AND SCHOOL ZONES",
         heading: "Which New Braunfels Neighborhoods Feed Which Schools",
-        body: "In a city growing as fast as New Braunfels, school zone boundaries are not static — Comal ISD redraws them periodically to balance enrollment across campuses as new neighborhoods come online. That said, there are general patterns that hold steady and that buyers can use as a starting framework when evaluating neighborhoods.",
+        body: "In a city growing as fast as New Braunfels, school zone boundaries are not static, and both districts adjust them as new neighborhoods come online. The notes below are a starting point only. Always check the specific address.",
         subsections: [
           {
-            heading: "Western New Braunfels: Canyon High Corridor",
-            body: "Neighborhoods and master-planned communities in the western portions of New Braunfels — including Veramendi, 46 North, Copper Ridge, and areas along FM 306 toward Canyon Lake — generally feed into Canyon High School. This corridor has seen explosive growth and is where most of the new construction inventory sits. School zones here are among the most actively monitored for boundary changes, so buyers purchasing in a newly platted section should confirm zoning directly with Comal ISD rather than relying on listing data alone.",
+            heading: "Master-Planned Communities",
+            body: "Do not assume that newer communities on the same side of town share a district. Veramendi, for example, is in New Braunfels ISD, while other communities farther west and north fall within Comal ISD. In a newly platted section, confirm the district and campuses directly rather than relying on listing data alone.",
           },
           {
-            heading: "Central and Eastern New Braunfels: NBHS Corridor",
-            body: "Established neighborhoods closer to downtown New Braunfels, Landa Park, and areas east of I-35 typically feed into New Braunfels High School. These areas include some of the city's most desirable legacy subdivisions with mature trees, larger lots, and walkable proximity to the Comal River and Landa Park. River Chase, where Todd Spencer lives and specializes, is a tight-knit neighborhood community. River Chase is served by Comal ISD. Confirm assigned schools directly with the district using the property's address and applicable school year.",
+            heading: "Central New Braunfels and River Chase",
+            body: "Established neighborhoods near downtown New Braunfels and Landa Park are generally associated with New Braunfels ISD. River Chase, where Todd Spencer lives and specializes, is different: River Chase is served by Comal ISD. Confirm assigned schools directly with the district using the property's address and applicable school year.",
           },
           {
             heading: "How School Zones Affect Home Values",
@@ -6260,46 +6260,46 @@ const allJournalPosts: JournalPost[] = [
           },
           {
             heading: "Advanced Academics and CTE Pathways",
-            body: "Gifted and talented identification begins in elementary school across Comal ISD, with services embedded at every campus rather than concentrated at magnet schools. High school students have access to a full suite of AP courses, dual credit partnerships with local community colleges, and career and technical education pathways in fields including healthcare, technology, agriculture, and skilled trades. For families with academically driven students, both Canyon High and New Braunfels High offer the coursework needed to build a competitive college application.",
+            body: "Gifted and talented identification begins in elementary school across Comal ISD, with services embedded at every campus rather than concentrated at magnet schools. High school students have access to a full suite of AP courses, dual credit partnerships with local community colleges, and career and technical education pathways in fields including healthcare, technology, agriculture, and skilled trades. If your address is in NBISD, ask that district about its own advanced academic and career programs.",
           },
         ],
       },
       {
         eyebrow: "GUADALUPE COUNTY",
         heading: "A Note on Seguin ISD for Buyers in Guadalupe County Areas",
-        body: "While Comal ISD serves the heart of New Braunfels, some addresses within the broader New Braunfels metro area — particularly in Guadalupe County — fall within Seguin Independent School District. This most commonly affects buyers looking at homes in unincorporated areas southeast of the city, near the Guadalupe County line, or in certain rural and semi-rural properties that carry a New Braunfels mailing address but sit outside Comal County.",
+        body: "While Comal ISD and New Braunfels ISD serve much of New Braunfels, some addresses within the broader metro area — particularly in Guadalupe County — fall within Seguin Independent School District or another district. This most commonly affects buyers looking at homes in unincorporated areas southeast of the city, near the Guadalupe County line, or in certain rural and semi-rural properties that carry a New Braunfels mailing address but sit outside Comal County.",
         subsections: [
           {
             heading: "Why This Matters for Buyers",
-            body: "A New Braunfels mailing address does not guarantee Comal ISD enrollment. In Texas, school district boundaries follow county and district survey lines, not city limits or ZIP codes — meaning a home listed as 'New Braunfels' could technically be zoned for Seguin ISD depending on its precise location. Buyers should verify the school district for any property they are seriously considering by looking up the specific address on Comal ISD's or Seguin ISD's boundary tools, or by contacting the respective district directly.",
+            body: "A New Braunfels mailing address does not tell you the school district. In Texas, school district boundaries follow district lines, not city limits or ZIP codes — meaning a home listed as 'New Braunfels' could be zoned for Comal ISD, New Braunfels ISD, Seguin ISD, or another district depending on its precise location. Buyers should verify the district for any property they are seriously considering by checking the specific address with the district's boundary maps or by contacting the district directly.",
           },
           {
             heading: "Seguin ISD at a Glance",
-            body: "Seguin ISD serves the city of Seguin and surrounding Guadalupe County communities. While Seguin is a different community with its own identity and market dynamics, buyers whose search extends toward the eastern edge of the New Braunfels market should evaluate Seguin ISD on its own merits rather than assuming equivalency with Comal ISD. Both districts have dedicated educators and improving programs, but they serve different communities with different growth trajectories and tax bases.",
+            body: "Seguin ISD serves the city of Seguin and surrounding Guadalupe County communities. While Seguin is a different community with its own identity and market dynamics, buyers whose search extends toward the eastern edge of the New Braunfels market should evaluate Seguin ISD on its own merits rather than assuming it matches another district. Both districts have dedicated educators and improving programs, but they serve different communities with different growth trajectories and tax bases.",
           },
         ],
       },
     ],
     faqs: [
       {
-        question: "How do I find out which school my specific address is zoned for in Comal ISD?",
-        answer: "The most reliable method is to use Comal ISD's official school locator tool on their website, which allows you to enter a specific street address and see the assigned elementary, middle, and high school. Real estate listings and neighborhood marketing materials sometimes display school information, but these can be outdated — particularly in rapidly growing areas where boundaries shift. Todd Spencer recommends always verifying directly with the district before making a final purchase decision if school zoning is a priority. If you're touring homes and want help checking zones on the spot, Todd can walk you through the process.",
+        question: "How do I find out which school my specific address is zoned for?",
+        answer: "First confirm whether the address is in Comal ISD or New Braunfels ISD. NBISD offers an online attendance zone lookup, and Comal ISD publishes attendance zone maps on its website. You can also call the district. Real estate listings and neighborhood marketing materials sometimes display school information, but these can be outdated — particularly in rapidly growing areas where boundaries shift. Todd Spencer recommends verifying directly with the district before making a final purchase decision if school zoning is a priority.",
       },
       {
         question: "Do school zones change in New Braunfels, and how often?",
-        answer: "Yes, Comal ISD does adjust school boundaries periodically — typically every few years — to manage enrollment as new subdivisions come online and population shifts across the district. Western New Braunfels in particular has seen boundary adjustments as master-planned communities like Veramendi and 46 North have grown rapidly. When a boundary change occurs, it generally applies to incoming students rather than disrupting existing enrollments mid-year, but it can affect younger siblings or future children. Buyers in newly platted neighborhoods or areas near boundary edges should pay extra attention and ask the district directly about anticipated changes.",
+        answer: "Yes. Both Comal ISD and New Braunfels ISD adjust school boundaries from time to time to manage enrollment as new subdivisions come online and population shifts. A boundary change can affect which campus a current or future student attends. Buyers in newly platted neighborhoods or areas near boundary edges should ask the district directly about current zones and anticipated changes.",
       },
       {
         question: "Does buying in a better school zone actually increase home value in New Braunfels?",
         answer: "It does, and this is a real factor in the New Braunfels market. Homes in zones served by highly-rated elementary campuses or in stable, well-regarded feeder patterns tend to sell faster and at a higher price per square foot compared to similar homes in less sought-after zones. This pattern mirrors what happens in Austin, San Antonio, and most major Texas metros. Even buyers without school-age children benefit from this dynamic at resale — school zone quality is a factor that future buyers will evaluate. It's one reason why Todd always discusses school zoning as part of the broader investment picture, not just a lifestyle consideration.",
       },
       {
-        question: "What is the difference between Canyon High and New Braunfels High School?",
-        answer: "Both are Comal ISD high schools offering comparable academic programs, AP coursework, athletics, and extracurricular options — so families should not assume one is categorically better than the other. Canyon High tends to serve the newer, faster-growing western side of the city and has a more recently built campus, while New Braunfels High School is the established legacy campus serving central and eastern parts of the city with deep community roots. Culture, athletics traditions, and campus environments differ in ways that some families care about. The best approach is to tour both campuses, talk to parents in each zone, and evaluate fit for your specific student's needs.",
+        question: "Is New Braunfels High School in Comal ISD?",
+        answer: "No. New Braunfels High School is a New Braunfels ISD campus. Canyon High School, another well-known high school serving New Braunfels addresses, is in Comal ISD. The two schools are in different districts, so which one a student can attend depends on the home's address. Confirm the assignment with the district before you buy.",
       },
       {
         question: "My prospective home has a New Braunfels address — does that mean it's in Comal ISD?",
-        answer: "Not necessarily, and this is an important nuance for buyers searching in the New Braunfels area. In Texas, school district boundaries follow county and district survey lines rather than city limits or mailing addresses, so a home with a New Braunfels ZIP code could be zoned for Comal ISD, Seguin ISD, or in rare cases another district depending on its precise location. This most commonly affects properties in unincorporated Guadalupe County areas southeast of the city. Always verify the school district for any specific address using the district's online boundary tool or by calling the district office directly — do not rely on the listing agent's representation alone.",
+        answer: "Not necessarily. School district boundaries follow district lines rather than city limits or mailing addresses, so a home with a New Braunfels ZIP code could be zoned for Comal ISD, New Braunfels ISD, Seguin ISD, or another district depending on its precise location. Always verify the district for a specific address using the district's boundary maps or by calling the district office — do not rely on a listing alone.",
       },
       {
         question: "Does Comal ISD offer any programs for gifted students or those with specific academic interests?",
@@ -8352,7 +8352,7 @@ const allJournalPosts: JournalPost[] = [
           },
           {
             heading: "Schools and parks",
-            body: "The New Braunfels Independent School District oversees local educational institutions rated favorably for academic achievement and extracurricular engagement. For recreation, Landa Park and Cypress Bend Park feature playgrounds, walking trails, and picnic areas for families to enjoy throughout the year.",
+            body: "New Braunfels is served mainly by two districts, New Braunfels ISD and Comal ISD, and which one applies depends on the address. For recreation, Landa Park and Cypress Bend Park feature playgrounds, walking trails, and picnic areas for families to enjoy throughout the year.",
           },
         ],
       },
@@ -8397,7 +8397,7 @@ const allJournalPosts: JournalPost[] = [
           "Gather important documents: identification, medical records, school transcripts",
           "Schedule utility installations in advance for a seamless arrival",
           "Connect with emergency services, fire department, and hospitals in New Braunfels",
-          "Reach out to schools for enrollment processes within NBISD",
+          "Reach out to schools for enrollment processes within the district that serves your address (New Braunfels ISD or Comal ISD)",
           "Identify health service providers and community programs ahead of time",
         ],
       },
@@ -8422,7 +8422,7 @@ const allJournalPosts: JournalPost[] = [
         question:
           "Which neighborhoods are best for families, retirees, and commuters?",
         answer:
-          "Families tend to gravitate toward Veramendi and Vintage Oaks for their newer construction, community amenities, and proximity to top-rated Comal ISD schools. Retirees often prefer the quieter, established feel of River Chase or the canyon views around Canyon Lake, where the pace is slower and the scenery does a lot of the heavy lifting. Commuters typically land in neighborhoods along the US-46 or IH-35 corridors — Veramendi and sections of central New Braunfels put you roughly 45 minutes from downtown Austin and 30 minutes from San Antonio without fighting the worst of the traffic.",
+          "Families tend to gravitate toward Veramendi and Vintage Oaks for their newer construction, community amenities, and proximity to local schools. Veramendi is in New Braunfels ISD, so confirm the district for any address. Retirees often prefer the quieter, established feel of River Chase or the canyon views around Canyon Lake, where the pace is slower and the scenery does a lot of the heavy lifting. Commuters typically land in neighborhoods along the US-46 or IH-35 corridors — Veramendi and sections of central New Braunfels put you roughly 45 minutes from downtown Austin and 30 minutes from San Antonio without fighting the worst of the traffic.",
       },
       {
         question:
@@ -8498,7 +8498,7 @@ const allJournalPosts: JournalPost[] = [
       {
         heading: "Schools",
         eyebrow: "Education",
-        body: "New Braunfels is served primarily by the New Braunfels Independent School District, which has a strong reputation for academic excellence. Schools focus on delivering quality education supported by various extracurricular activities that enhance student engagement. The community's school-age population is diverse, enriching the educational experience for families from all backgrounds.",
+        body: "New Braunfels is served mainly by two school districts, New Braunfels ISD and Comal ISD, and which one applies depends on the address. Schools offer a range of extracurricular activities that enhance student engagement. Confirm the district and assigned campuses for any home you are considering.",
       },
       {
         heading: "Lifestyle",
@@ -8535,7 +8535,7 @@ const allJournalPosts: JournalPost[] = [
     faqs: [
       {
         question: "What are the best neighborhoods in New Braunfels for families?",
-        answer: "Families consistently gravitate toward neighborhoods in the Comal ISD attendance zone — one of the highest-rated school districts in the Texas Hill Country region. Within that zone, Veramendi offers newer construction with community amenities at accessible price points, Vintage Oaks provides larger lots and top-tier custom homes, and Gruene offers walkability and historic character with strong school access. The right neighborhood depends heavily on commute, budget, and lifestyle priorities — a brief conversation with a local agent narrows the field quickly.",
+        answer: "It depends on which district you want and what kind of home you're after. Veramendi, which is in New Braunfels ISD, offers newer construction with community amenities. Vintage Oaks, in Comal ISD, provides larger lots and custom homes, and Gruene offers walkability and historic character. Confirm the district and assigned campuses for any address before you buy.",
       },
       {
         question: "How long does it typically take to relocate to New Braunfels from out of state?",

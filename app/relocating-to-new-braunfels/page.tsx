@@ -98,7 +98,7 @@ const faqs = [
   {
     question: "Which neighborhoods are best for families with school-age children?",
     answer:
-      "Comal ISD serves much of the New Braunfels area and has a strong local reputation. Communities like Veramendi, River Chase, and established in-town neighborhoods are popular with families. Canyon Lake area schools fall under Comal ISD as well. If Guadalupe County is on your radar, Guadalupe ISD is worth researching separately. Todd can help you map school zones to specific neighborhoods based on your children's ages and what you're looking for in a campus.",
+      "New Braunfels is served mainly by two districts, Comal ISD and New Braunfels ISD, and the address decides which. River Chase is in Comal ISD, while Veramendi is in New Braunfels ISD. Canyon Lake area schools fall under Comal ISD as well. If Guadalupe County is on your radar, confirm the district by address, since it may be a different one such as Seguin ISD. Todd can help you map school zones to specific neighborhoods based on your children's ages and what you're looking for in a campus.",
   },
   {
     question: "Is New Braunfels realistic as a commute base for Austin or San Antonio?",
